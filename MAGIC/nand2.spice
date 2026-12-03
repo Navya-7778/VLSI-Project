@@ -1,0 +1,29 @@
+* NGSPICE file created from nand2.ext - technology: scmos
+
+M1000 vdd a y vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1001 vdd b y vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1002 a_99_173# a y gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1003 gnd b a_99_173# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+C0 vdd y 0.19634f
+C1 b a_99_173# 0.25584f
+C2 gnd y 0.00973f
+C3 a a_99_173# 0.10575f
+C4 b a 0.12703f
+C5 vdd b 0.3242f
+C6 gnd a_99_173# 0.30867f
+C7 vdd a 0.3534f
+C8 gnd b 0.20474f
+C9 b y 0.24913f
+C10 gnd a 0.02322f
+C11 vdd gnd 0.09738f
+C12 a y 0.42815f
+C13 y 0 1.1061f
+C14 a 0 0.84004f
+C15 b 0 0.96219f
+C16 vdd 0 5.11548f
+C17 gnd 0 2.50794f
+C18 a_99_173# 0 1.25584f ; **FLOATING

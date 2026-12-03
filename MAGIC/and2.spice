@@ -1,0 +1,39 @@
+* NGSPICE file created from and2.ext - technology: scmos
+
+M1000 gnd a_110_24# y gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1001 a_272_24# a a_110_24# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1002 gnd b a_272_24# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1003 vdd a a_110_24# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1004 vdd a_110_24# y vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1005 vdd b a_110_24# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+C0 vdd a 0.36389f
+C1 a a_272_24# 0.10575f
+C2 y b 0.03578f
+C3 a_110_24# gnd 0.24717f
+C4 b gnd 0.16595f
+C5 y vdd 0.08767f
+C6 a_110_24# b 0.12214f
+C7 vdd gnd 0.2207f
+C8 a gnd 0.02322f
+C9 a_272_24# gnd 0.28313f
+C10 vdd a_110_24# 0.33549f
+C11 a_110_24# a 0.40681f
+C12 a_110_24# a_272_24# 0.00478f
+C13 vdd b 0.34985f
+C14 a b 0.1348f
+C15 b a_272_24# 0.4058f
+C16 y gnd 0.02409f
+C17 y a_110_24# 0.34865f
+C18 b 0 1.04121f
+C19 a 0 0.86286f
+C20 y 0 0.72805f
+C21 gnd 0 4.67554f
+C22 vdd 0 7.72321f
+C23 a_272_24# 0 1.4485f ; **FLOATING
+C24 a_110_24# 0 1.749f ; **FLOATING

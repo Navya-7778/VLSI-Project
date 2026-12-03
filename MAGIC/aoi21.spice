@@ -1,0 +1,45 @@
+* NGSPICE file created from aoi21.ext - technology: scmos
+
+M1000 a_121_24# c y vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1001 a_137_192# a y gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1002 gnd b a_137_192# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1003 gnd c y gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1004 vdd a a_121_24# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1005 vdd b a_121_24# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+C0 b vdd 0.335f
+C1 b a 0.15239f
+C2 b a_121_24# 0.10768f
+C3 b a_137_192# 0.11723f
+C4 gnd vdd 0.11362f
+C5 gnd a 0.03764f
+C6 a_137_192# gnd 0.14415f
+C7 y vdd 0.18114f
+C8 y a 0.19068f
+C9 y a_121_24# 0.01402f
+C10 b gnd 0.32126f
+C11 y b 0.17726f
+C12 c vdd 0.05166f
+C13 c a 0.01442f
+C14 a_121_24# c 0.10768f
+C15 y gnd 0.03382f
+C16 b c 0.1358f
+C17 vdd a 0.22573f
+C18 a_121_24# vdd 0.08617f
+C19 a_121_24# a 0.16908f
+C20 a_137_192# a 0.15696f
+C21 c gnd 0.49133f
+C22 y c 0.75619f
+C23 c 0 1.16636f
+C24 y 0 1.78842f
+C25 b 0 1.20431f
+C26 a 0 0.91612f
+C27 vdd 0 8.81973f
+C28 gnd 0 4.51962f
+C29 a_121_24# 0 1.07881f ; **FLOATING
+C30 a_137_192# 0 0.95866f ; **FLOATING

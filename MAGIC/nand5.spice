@@ -1,0 +1,74 @@
+* NGSPICE file created from nand5.ext - technology: scmos
+
+M1000 a_181_378# d a_165_378# gnd nfet w=1.8u l=0.18u
++  ad=2.43p pd=6.3u as=2.268p ps=6.12u
+M1001 vdd a y vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1002 a_165_378# c a_327_173# gnd nfet w=1.8u l=0.18u
++  ad=2.43p pd=6.3u as=2.268p ps=6.12u
+M1003 vdd b y vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1004 vdd c y vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1005 a_254_173# a y gnd nfet w=1.8u l=0.18u
++  ad=2.43p pd=6.3u as=2.268p ps=6.12u
+M1006 a_327_173# b a_254_173# gnd nfet w=1.8u l=0.18u
++  ad=2.43p pd=6.3u as=2.268p ps=6.12u
+M1007 vdd d y vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1008 vdd e y vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1009 gnd e a_181_378# gnd nfet w=1.8u l=0.18u
++  ad=2.43p pd=6.3u as=2.268p ps=6.12u
+C0 a_181_378# gnd 0.14441f
+C1 gnd c 0.05171f
+C2 gnd a 0.02322f
+C3 gnd a_327_173# 0.04777f
+C4 a a_254_173# 0.28105f
+C5 a_165_378# gnd 0.03374f
+C6 gnd b 0.28348f
+C7 b a_254_173# 0.1402f
+C8 d vdd 0.183f
+C9 y gnd 0.00988f
+C10 gnd e 0.34225f
+C11 d a_181_378# 0.15696f
+C12 d c 0.56264f
+C13 d a 0.01442f
+C14 c vdd 0.18265f
+C15 a vdd 0.37933f
+C16 a_165_378# d 0.14548f
+C17 d b 0.01442f
+C18 b vdd 0.35563f
+C19 d y 0.1231f
+C20 d e 0.20184f
+C21 gnd a_254_173# 0.24554f
+C22 y vdd 0.4746f
+C23 e vdd 0.29613f
+C24 c a 0.01442f
+C25 c a_327_173# 0.44559f
+C26 a_165_378# c 0.45677f
+C27 c b 0.51161f
+C28 b a 0.30442f
+C29 a_181_378# e 0.11723f
+C30 b a_327_173# 0.37465f
+C31 y c 0.13616f
+C32 y a 0.34465f
+C33 c e 0.01442f
+C34 a e 0.01442f
+C35 y b 0.13652f
+C36 d gnd 0.03799f
+C37 b e 0.01442f
+C38 gnd vdd 0.15494f
+C39 y e 0.47175f
+C40 y 0 2.40752f
+C41 c 0 1.53349f
+C42 b 0 1.36234f
+C43 a 0 1.32935f
+C44 e 0 1.03052f
+C45 d 0 1.58437f
+C46 vdd 0 12.9784f
+C47 gnd 0 5.84312f
+C48 a_327_173# 0 1.77382f ; **FLOATING
+C49 a_254_173# 0 1.3218f ; **FLOATING
+C50 a_181_378# 0 0.98194f ; **FLOATING
+C51 a_165_378# 0 1.65983f ; **FLOATING

@@ -1,0 +1,103 @@
+* NGSPICE file created from pg.ext - technology: scmos
+
+M1000 gnd a_189_577# r gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1001 vdd a_189_577# r vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1002 gnd a a_189_577# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1003 gnd b a_189_577# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1004 gnd a_189_398# g gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1005 vdd a_189_398# g vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1006 vdd a a_322_382# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1007 a_322_382# b a_189_577# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1008 a_484_192# a a_189_398# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1009 gnd b a_484_192# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1010 b a_176_24# p gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1011 vdd a a_176_24# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1012 gnd a a_176_24# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1013 b a p vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1014 a_192_192# a p gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1015 a_192_192# a_176_24# p vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1016 vdd a a_189_398# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1017 vdd b a_189_398# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1018 vdd b a_192_192# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1019 gnd b a_192_192# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+C0 vdd gnd 1.5318f
+C1 g p 0.16197f
+C2 a_484_192# gnd 0.04781f
+C3 b gnd 0.6969f
+C4 a_176_24# gnd 0.44079f
+C5 a_322_382# a_189_577# 0.01342f
+C6 vdd p 0.07624f
+C7 g vdd 0.05225f
+C8 a_189_398# gnd 0.21637f
+C9 a_192_192# gnd 0.52551f
+C10 a_322_382# vdd 0.04707f
+C11 a gnd 0.53471f
+C12 b p 0.92954f
+C13 b g 0.01477f
+C14 vdd a_189_577# 0.25918f
+C15 a_176_24# p 0.25364f
+C16 b a_322_382# 0.153f
+C17 b a_189_577# 0.77875f
+C18 g a_189_398# 0.41712f
+C19 a_192_192# p 0.04256f
+C20 r gnd 0.02444f
+C21 b vdd 0.51995f
+C22 a p 0.50792f
+C23 g a 0.01477f
+C24 vdd a_176_24# 0.27619f
+C25 a_322_382# a 0.43474f
+C26 b a_484_192# 0.63558f
+C27 a_189_577# a 0.54395f
+C28 b a_176_24# 0.15873f
+C29 vdd a_189_398# 0.70067f
+C30 a_192_192# vdd 0.04637f
+C31 vdd a 1.10921f
+C32 g r 0.03578f
+C33 a_189_398# a_484_192# 0.00478f
+C34 b a_189_398# 0.56564f
+C35 b a_192_192# 0.65806f
+C36 p gnd 0.07565f
+C37 g gnd 0.02444f
+C38 a a_484_192# 0.12931f
+C39 b a 0.58826f
+C40 a_189_577# r 0.33851f
+C41 a_192_192# a_176_24# 0.27066f
+C42 a_322_382# gnd 0.30827f
+C43 a_176_24# a 0.69838f
+C44 a_189_577# gnd 0.2012f
+C45 vdd r 0.08767f
+C46 a a_189_398# 0.30008f
+C47 a_192_192# a 0.37002f
+C48 p 0 3.49657f
+C49 g 0 0.94361f
+C50 b 0 6.04932f
+C51 a 0 3.90437f
+C52 r 0 0.7787f
+C53 gnd 0 13.5405f
+C54 vdd 0 28.7005f
+C55 a_484_192# 0 2.46743f ; **FLOATING
+C56 a_192_192# 0 2.44825f ; **FLOATING
+C57 a_176_24# 0 1.90531f ; **FLOATING
+C58 a_322_382# 0 1.31136f ; **FLOATING
+C59 a_189_398# 0 3.67096f ; **FLOATING
+C60 a_189_577# 0 3.17003f ; **FLOATING

@@ -1,0 +1,30 @@
+* NGSPICE file created from nor2.ext - technology: scmos
+
+M1000 vdd a a_99_24# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1001 a_99_24# b y vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1002 gnd a y gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1003 gnd b y gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+C0 gnd vdd 0.09443f
+C1 b a_99_24# 0.10737f
+C2 b vdd 0.06512f
+C3 a_99_24# y 0.01372f
+C4 vdd y 0.33207f
+C5 a gnd 0.16396f
+C6 a b 0.11596f
+C7 a y 0.16823f
+C8 b gnd 0.3354f
+C9 gnd y 0.03375f
+C10 vdd a_99_24# 0.04738f
+C11 b y 0.59026f
+C12 a a_99_24# 0.23903f
+C13 a vdd 0.34029f
+C14 a 0 0.83744f
+C15 y 0 1.65559f
+C16 b 0 1.0042f
+C17 vdd 0 5.71859f
+C18 gnd 0 3.41921f
+C19 a_99_24# 0 0.69111f ; **FLOATING

@@ -1,0 +1,2593 @@
+* NGSPICE file created from cla8_simd.ext - technology: scmos
+
+M1000 xcla0/a_1372_3501# xcla0/a_1296_3525# s0 gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1001 vdd xcla0/a_1223_1758# xcla0/a_1369_2471# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1002 gnd cin xcla0/a_1372_3501# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1003 xcla0/a_1299_2447# xcla0/a_1296_2471# xcla0/a_1226_2447# gnd nfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1004 vdd b0 xcla0/a_1223_230# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1005 vdd xcla0/a_1223_230# xcla0/a_1210_214# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1006 gnd xcla0/a_1296_3960# xcla0/a_1223_3952# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1007 xcla0/a_1299_2725# xcla0/a_1223_2986# xcla0/a_1210_2725# gnd nfet w=1.08u l=0.18u
++  ad=1.458p pd=4.86u as=1.3608p ps=4.68u
+M1008 vdd xcla0/a_1502_883# xcla0/a_1223_2471# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1009 xcla0/a_1648_671# a2 xcla0/a_1223_3740# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1010 gnd a3 xcla0/a_1210_1084# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1011 gnd xcla0/a_1210_2202# xcla0/a_1372_2447# gnd nfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1012 vdd a3 xcla0/a_1223_1290# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1013 gnd xcla0/a_1223_2741# xcla0/a_1372_2725# gnd nfet w=1.08u l=0.18u
++  ad=1.458p pd=4.86u as=1.3608p ps=4.68u
+M1014 vdd xcla0/a_1223_2218# xcla0/a_1210_2202# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1015 b2 a2 xcla0/a_1223_3740# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1016 vdd xcla0/a_1223_2986# xcla0/a_1210_2970# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1017 vdd xcla0/a_1223_2218# xcla0/a_1296_2471# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1018 gnd xcla0/a_1210_2447# xcla0/a_1372_3936# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1019 gnd b3 xcla0/a_1356_1084# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1020 gnd a2 xcla0/a_1721_883# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1021 xcla0/a_1518_2202# xcla0/a_1223_2218# xcla0/a_1210_2202# gnd nfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1022 vdd xcla0/a_1502_1508# xcla0/a_1648_3501# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1023 xcla0/a_1956_24# a0 xcla0/a_1223_230# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1024 xcla0/a_1648_883# b2 xcla0/a_1721_883# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1025 vdd a2 xcla0/a_1648_883# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1026 gnd xcla0/a_1223_2741# xcla0/a_1661_1758# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1027 vdd xcla0/a_1223_2218# xcla0/a_1296_3246# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1028 xcla0/a_1356_24# a0 xcla0/a_1296_3525# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1029 gnd xcla0/a_1210_883# xcla0/a_1502_883# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1030 gnd a1 xcla0/a_1223_464# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1031 xcla0/a_1502_1508# xcla0/a_1210_448# s1 gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1032 vdd cin xcla0/a_1210_2970# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1033 vdd xcla0/a_1223_2218# xcla0/a_1369_2471# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1034 b3 a3 xcla0/a_1296_3960# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1035 vdd xcla0/a_1502_883# xcla0/a_1515_3258# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1036 gnd xcla0/a_1372_3936# xcla0/a_1226_3936# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1037 vdd xcla0/a_1210_214# xcla0/a_1296_3246# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1038 vdd b1 xcla0/a_1372_448# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1039 xcla0/a_1810_2970# xcla0/a_1296_1758# xcla0/a_1737_2970# gnd nfet w=1.8u l=0.18u
++  ad=2.43p pd=6.3u as=2.268p ps=6.12u
+M1040 xcla0/a_1956_1972# xcla0/a_1223_1758# xcla0/a_1883_1972# gnd nfet w=1.08u l=0.18u
++  ad=1.458p pd=4.86u as=1.3608p ps=4.68u
+M1041 vdd b0 xcla0/a_1356_24# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1042 xcla0/a_1356_1084# xcla0/a_1210_1084# xcla0/a_1296_3960# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1043 xcla0/a_1372_2447# xcla0/a_1369_2471# xcla0/a_1299_2447# gnd nfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1044 xcla0/a_1372_2725# xcla0/a_1223_2218# xcla0/a_1299_2725# gnd nfet w=1.08u l=0.18u
++  ad=1.458p pd=4.86u as=1.3608p ps=4.68u
+M1045 vdd xcla0/a_1223_2471# xcla0/a_1210_2447# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1046 vdd xcla0/a_1223_1758# xcla0/a_1210_2202# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1047 vdd xcla0/a_1210_1274# xcla0/a_1210_1508# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1048 vdd xcla0/a_1223_2218# xcla0/a_1210_2970# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1049 vdd b3 xcla0/a_1356_1084# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1050 xcla0/a_1591_2202# xcla0/a_1223_1758# xcla0/a_1518_2202# gnd nfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1051 gnd xcla0/a_1502_883# xcla0/a_1223_2471# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1052 vdd cin xcla0/a_1210_2202# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1053 gnd b0 xcla0/a_1356_24# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1054 xcla0/a_1664_448# a1 xcla0/a_1502_448# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1055 vdd xcla0/a_1296_1758# xcla0/a_1210_2970# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1056 xcla0/a_1591_2970# xcla0/a_1223_2986# xcla0/a_1210_2970# gnd nfet w=1.8u l=0.18u
++  ad=2.43p pd=6.3u as=2.268p ps=6.12u
+M1057 gnd b1 xcla0/a_1664_448# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1058 xcla0/a_1356_24# xcla0/a_1210_24# xcla0/a_1296_3525# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1059 xcla0/a_1356_1084# a3 xcla0/a_1296_3960# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1060 vdd xcla0/a_1223_2986# xcla0/a_1515_3258# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1061 vdd xcla0/a_1223_1758# xcla0/a_1296_3246# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1062 gnd cin xcla0/a_1664_2202# gnd nfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1063 xcla0/a_1356_1508# xcla0/a_1210_214# xcla0/a_1502_1508# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1064 xcla0/a_1226_3936# xcla0/a_1223_3952# s3 gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1065 xcla0/a_1648_3501# xcla0/a_1210_448# s1 vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1066 xcla0/a_1737_2970# xcla0/a_1223_1758# xcla0/a_1664_2970# gnd nfet w=1.8u l=0.18u
++  ad=2.43p pd=6.3u as=2.268p ps=6.12u
+M1067 xcla0/a_1883_1972# xcla0/a_1223_2218# xcla0/a_1369_2471# gnd nfet w=1.08u l=0.18u
++  ad=1.458p pd=4.86u as=1.3608p ps=4.68u
+M1068 vdd xcla0/a_1502_448# xcla0/a_1223_2741# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1069 xcla0/a_1956_2725# xcla0/a_1223_1758# xcla0/a_1883_2725# gnd nfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1070 vdd b1 xcla0/a_1502_448# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1071 vdd xcla0/a_1223_2986# xcla0/a_1210_2725# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1072 xcla0/a_1956_1084# a3 xcla0/a_1223_1290# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1073 vdd xcla0/a_1223_1758# xcla0/a_1734_1758# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1074 gnd xcla0/a_1210_1274# xcla0/a_1210_1508# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1075 vdd xcla0/a_1223_1758# xcla0/a_1210_1742# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1076 b2 xcla0/a_1502_671# xcla0/a_1223_3740# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1077 gnd b2 xcla0/a_1648_671# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1078 vdd xcla0/a_1296_1758# xcla0/a_1210_2202# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1079 b0 xcla0/a_1210_24# xcla0/a_1296_3525# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1080 vdd a0 xcla0/a_1223_230# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1081 vdd b2 xcla0/a_1648_671# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1082 vdd xcla0/a_1223_1758# xcla0/a_1210_2970# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1083 xcla0/a_1518_1742# xcla0/a_1296_1758# xcla0/a_1445_1742# gnd nfet w=1.08u l=0.18u
++  ad=1.458p pd=4.86u as=1.3608p ps=4.68u
+M1084 gnd a2 xcla0/a_1502_671# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1085 xcla0/a_1372_883# a2 xcla0/a_1210_883# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1086 gnd b2 xcla0/a_1372_883# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1087 xcla0/a_1664_2202# xcla0/a_1296_1758# xcla0/a_1591_2202# gnd nfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1088 gnd xcla0/a_1210_214# xcla0/a_1502_1508# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1089 vdd cin xcla0/a_1356_1508# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1090 xcla0/a_1502_1508# xcla0/a_1502_3501# s1 vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1091 vdd a0 xcla0/a_1210_24# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1092 xcla0/a_1664_2970# xcla0/a_1223_2218# xcla0/a_1591_2970# gnd nfet w=1.8u l=0.18u
++  ad=2.43p pd=6.3u as=2.268p ps=6.12u
+M1093 gnd xcla0/a_1210_214# xcla0/a_1956_1972# gnd nfet w=1.08u l=0.18u
++  ad=1.458p pd=4.86u as=1.3608p ps=4.68u
+M1094 gnd xcla0/a_1502_883# xcla0/a_1810_2447# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1095 vdd xcla0/a_1210_883# xcla0/a_1502_883# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1096 xcla0/a_1883_2725# xcla0/a_1223_2218# xcla0/a_1810_2725# gnd nfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1097 gnd cin xcla0/a_1664_1508# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1098 vdd xcla0/a_1210_2725# c4 vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1099 gnd xcla0/a_1429_214# xcla0/a_1296_1758# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1100 vdd b2 xcla0/a_1210_883# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1101 xcla0/a_1226_3936# xcla0/a_1296_3960# s3 vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1102 vdd xcla0/a_1210_1742# xcla0/a_1223_1988# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1103 vdd xcla0/a_1429_214# xcla0/a_1296_1758# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1104 xcla0/a_1518_3230# xcla0/a_1515_3258# xcla0/a_1445_3230# gnd nfet w=1.8u l=0.18u
++  ad=2.43p pd=6.3u as=2.268p ps=6.12u
+M1105 vdd a1 xcla0/a_1223_464# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1106 gnd b0 xcla0/a_1429_214# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1107 vdd b3 xcla0/a_1223_1290# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1108 vdd xcla0/a_1369_2471# xcla0/a_1210_2447# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1109 vdd xcla0/a_1296_1758# xcla0/a_1210_1742# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1110 gnd b0 xcla0/a_1956_24# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1111 xcla0/a_1445_1742# xcla0/a_1223_1758# xcla0/a_1210_1742# gnd nfet w=1.08u l=0.18u
++  ad=1.458p pd=4.86u as=1.3608p ps=4.68u
+M1112 xcla0/a_1372_3936# xcla0/a_1223_3952# s3 vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1113 vdd xcla0/a_1210_1508# c4 vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1114 gnd cin xcla0/a_1518_1742# gnd nfet w=1.08u l=0.18u
++  ad=1.458p pd=4.86u as=1.3608p ps=4.68u
+M1115 vdd xcla0/a_1296_1758# xcla0/a_1356_1508# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1116 gnd a0 xcla0/a_1210_24# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1117 b0 a0 xcla0/a_1296_3525# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1118 gnd xcla0/a_1210_214# xcla0/a_1956_2725# gnd nfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1119 xcla0/a_1372_448# a1 xcla0/a_1210_448# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1120 xcla0/a_1664_1508# xcla0/a_1296_1758# xcla0/a_1502_1508# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1121 vdd xcla0/a_1296_3525# xcla0/a_1223_3517# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1122 vdd xcla0/a_1223_2218# xcla0/a_1210_2725# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1123 gnd b3 xcla0/a_1956_1084# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1124 vdd xcla0/a_1223_3740# xcla0/a_1210_3724# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1125 gnd xcla0/a_1721_883# xcla0/a_1223_2218# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1126 xcla0/a_1372_3936# xcla0/a_1296_3960# s3 gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1127 vdd xcla0/a_1734_1758# xcla0/a_1223_1988# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1128 vdd a1 xcla0/a_1502_448# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1129 xcla0/a_1372_448# xcla0/a_1223_464# xcla0/a_1210_448# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1130 vdd xcla0/a_1296_3246# c4 vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1131 gnd cin xcla0/a_1810_2970# gnd nfet w=1.8u l=0.18u
++  ad=2.43p pd=6.3u as=2.268p ps=6.12u
+M1132 xcla0/a_1445_3230# xcla0/a_1210_1508# c4 gnd nfet w=1.8u l=0.18u
++  ad=2.43p pd=6.3u as=2.268p ps=6.12u
+M1133 vdd xcla0/a_1296_2471# xcla0/a_1210_2447# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1134 xcla0/a_1356_3724# xcla0/a_1210_3724# s2 gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1135 xcla0/a_1956_1508# xcla0/a_1223_1758# xcla0/a_1734_1758# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1136 b1 a1 xcla0/a_1210_448# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1137 xcla0/a_1591_3230# xcla0/a_1210_2725# xcla0/a_1518_3230# gnd nfet w=1.8u l=0.18u
++  ad=2.43p pd=6.3u as=2.268p ps=6.12u
+M1138 vdd cin xcla0/a_1210_1742# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1139 gnd xcla0/a_1210_671# xcla0/a_1223_1758# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1140 gnd xcla0/a_1210_2970# xcla0/a_1664_3230# gnd nfet w=1.8u l=0.18u
++  ad=2.43p pd=6.3u as=2.268p ps=6.12u
+M1141 vdd xcla0/a_1223_1290# xcla0/a_1210_1274# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1142 vdd xcla0/a_1210_671# xcla0/a_1223_1758# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1143 vdd a2 xcla0/a_1502_671# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1144 gnd b1 xcla0/a_1210_671# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1145 gnd xcla0/a_1223_3740# xcla0/a_1210_3724# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1146 gnd a3 xcla0/a_1429_1274# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1147 vdd xcla0/a_1296_3960# xcla0/a_1223_3952# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1148 vdd xcla0/a_1661_1758# xcla0/a_1223_1988# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1149 vdd a2 xcla0/a_1210_883# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1150 gnd xcla0/a_1210_1972# xcla0/a_1356_3724# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1151 vdd xcla0/a_1210_2202# xcla0/a_1210_2447# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1152 xcla0/a_1956_1742# xcla0/a_1734_1758# xcla0/a_1883_1742# gnd nfet w=1.08u l=0.18u
++  ad=1.458p pd=4.86u as=1.3608p ps=4.68u
+M1153 vdd xcla0/a_1515_3258# c4 vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1154 vdd xcla0/a_1210_2970# c4 vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1155 gnd a0 xcla0/a_1429_214# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1156 vdd xcla0/a_1210_214# xcla0/a_1734_1758# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1157 vdd a0 xcla0/a_1356_214# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1158 cin xcla0/a_1223_3517# s0 gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1159 xcla0/a_1356_214# b0 xcla0/a_1429_214# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1160 gnd xcla0/a_1223_230# xcla0/a_1210_214# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1161 xcla0/a_1940_448# b1 xcla0/a_1210_671# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1162 gnd xcla0/a_1223_1290# xcla0/a_1210_1274# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1163 xcla0/a_1356_3724# xcla0/a_1223_3740# s2 vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1164 xcla0/a_1664_3230# xcla0/a_1296_3246# xcla0/a_1591_3230# gnd nfet w=1.8u l=0.18u
++  ad=2.43p pd=6.3u as=2.268p ps=6.12u
+M1165 vdd xcla0/a_1223_2741# xcla0/a_1661_1758# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1166 xcla0/a_1210_1972# xcla0/a_1210_3724# s2 vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1167 vdd xcla0/a_1223_1988# xcla0/a_1210_1972# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1168 gnd b2 xcla0/a_1721_883# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1169 gnd b3 xcla0/a_1429_1274# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1170 xcla0/a_1356_1274# b3 xcla0/a_1429_1274# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1171 gnd xcla0/a_1210_214# xcla0/a_1956_1508# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1172 xcla0/a_1883_1742# xcla0/a_1661_1758# xcla0/a_1223_1988# gnd nfet w=1.08u l=0.18u
++  ad=1.458p pd=4.86u as=1.3608p ps=4.68u
+M1173 b1 xcla0/a_1223_464# xcla0/a_1210_448# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1174 vdd xcla0/a_1210_448# xcla0/a_1502_3501# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1175 xcla0/a_1518_1972# xcla0/a_1223_2218# xcla0/a_1296_2471# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1176 xcla0/a_1648_671# xcla0/a_1502_671# xcla0/a_1223_3740# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1177 vdd xcla0/a_1721_883# xcla0/a_1223_2218# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1178 vdd xcla0/a_1210_1972# xcla0/a_1356_3724# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1179 vdd cin xcla0/a_1372_3501# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1180 gnd xcla0/a_1429_1274# xcla0/a_1223_2986# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1181 xcla0/a_1648_3501# xcla0/a_1502_3501# s1 gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1182 xcla0/a_1210_1972# xcla0/a_1223_3740# s2 gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1183 xcla0/a_1226_2447# xcla0/a_1223_2471# xcla0/a_1210_2447# gnd nfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1184 gnd b1 xcla0/a_1372_448# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1185 cin xcla0/a_1296_3525# s0 vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1186 gnd xcla0/a_1223_1988# xcla0/a_1210_1972# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1187 gnd a1 xcla0/a_1210_671# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1188 vdd xcla0/a_1210_214# xcla0/a_1369_2471# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1189 gnd xcla0/a_1296_3525# xcla0/a_1223_3517# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1190 vdd a3 xcla0/a_1356_1274# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1191 vdd xcla0/a_1223_2741# xcla0/a_1210_2725# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1192 gnd xcla0/a_1210_1742# xcla0/a_1956_1742# gnd nfet w=1.08u l=0.18u
++  ad=1.458p pd=4.86u as=1.3608p ps=4.68u
+M1193 xcla0/a_1372_3501# xcla0/a_1223_3517# s0 vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1194 gnd xcla0/a_1210_448# xcla0/a_1502_3501# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1195 vdd a3 xcla0/a_1210_1084# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1196 vdd xcla0/a_1372_3936# xcla0/a_1226_3936# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1197 gnd xcla0/a_1502_448# xcla0/a_1223_2741# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1198 gnd xcla0/a_1223_2741# xcla0/a_1518_1972# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1199 gnd xcla0/a_1502_1508# xcla0/a_1648_3501# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1200 vdd xcla0/a_1223_2741# xcla0/a_1296_2471# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1201 vdd xcla0/a_1210_2447# xcla0/a_1372_3936# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1202 b3 xcla0/a_1210_1084# xcla0/a_1296_3960# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1203 vdd xcla0/a_1429_1274# xcla0/a_1223_2986# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1204 vdd xcla0/a_1223_2986# xcla0/a_1296_3246# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1205 vdd a1 xcla0/a_1940_448# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1206 xcla0/a_1810_2447# xcla0/a_1223_2986# xcla0/a_1515_3258# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1207 xcla0/a_1810_2725# xcla0/a_1223_2986# xcla0/a_1296_3246# gnd nfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1208 xcla1/a_1372_3501# xcla1/a_1296_3525# s4 gnd nfet w=0.72u l=0.18u
++  ad=1.4256p pd=7.38u as=1.8144p ps=7.92u
+M1209 vdd xcla1/a_1223_1758# xcla1/a_1369_2471# vdd pfet w=0.72u l=0.18u
++  ad=0.1769n pd=0.72108m as=2.7216p ps=11.88u
+M1210 gnd xgate/cg xcla1/a_1372_3501# gnd nfet w=0.36u l=0.18u
++  ad=88.45201p pd=0.43614m as=0 ps=0
+M1211 xcla1/a_1299_2447# xcla1/a_1296_2471# xcla1/a_1226_2447# gnd nfet w=1.44u l=0.18u
++  ad=3.7584p pd=10.98u as=3.7584p ps=10.98u
+M1212 vdd b4 xcla1/a_1223_230# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=1.8144p ps=7.92u
+M1213 vdd xcla1/a_1223_230# xcla1/a_1210_214# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1214 gnd xcla1/a_1296_3960# xcla1/a_1223_3952# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.4536p ps=3.24u
+M1215 xcla1/a_1299_2725# xcla1/a_1223_2986# xcla1/a_1210_2725# gnd nfet w=1.08u l=0.18u
++  ad=2.8188p pd=9.54u as=1.3608p ps=4.68u
+M1216 vdd xcla1/a_1502_883# xcla1/a_1223_2471# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1217 xcla1/a_1648_671# a6 xcla1/a_1223_3740# gnd nfet w=0.72u l=0.18u
++  ad=1.4256p pd=7.38u as=1.8144p ps=7.92u
+M1218 gnd a7 xcla1/a_1210_1084# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.4536p ps=3.24u
+M1219 gnd xcla1/a_1210_2202# xcla1/a_1372_2447# gnd nfet w=1.44u l=0.18u
++  ad=0 pd=0 as=3.7584p ps=10.98u
+M1220 vdd a7 xcla1/a_1223_1290# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=1.8144p ps=7.92u
+M1221 gnd xcla1/a_1223_2741# xcla1/a_1372_2725# gnd nfet w=1.08u l=0.18u
++  ad=0 pd=0 as=2.8188p ps=9.54u
+M1222 vdd xcla1/a_1223_2218# xcla1/a_1210_2202# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=3.6288p ps=15.84u
+M1223 b6 a6 xcla1/a_1223_3740# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=3.6288p ps=10.8u
+M1224 vdd xcla1/a_1223_2986# xcla1/a_1210_2970# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=4.536p ps=19.8u
+M1225 vdd xcla1/a_1223_2218# xcla1/a_1296_2471# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=1.8144p ps=7.92u
+M1226 gnd xcla1/a_1210_2447# xcla1/a_1372_3936# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=1.4256p ps=7.38u
+M1227 gnd b7 xcla1/a_1356_1084# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=1.4256p ps=7.38u
+M1228 gnd a6 xcla1/a_1721_883# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=6.48u
+M1229 xcla1/a_1518_2202# xcla1/a_1223_2218# xcla1/a_1210_2202# gnd nfet w=1.44u l=0.18u
++  ad=3.7584p pd=10.98u as=1.8144p ps=5.4u
+M1230 vdd xcla1/a_1502_1508# xcla1/a_1648_3501# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=2.8512p ps=9.54u
+M1231 xcla1/a_1956_24# a4 xcla1/a_1223_230# gnd nfet w=0.72u l=0.18u
++  ad=1.8792p pd=8.1u as=0.9072p ps=3.96u
+M1232 xcla1/a_1648_883# b6 xcla1/a_1721_883# vdd pfet w=1.44u l=0.18u
++  ad=3.7584p pd=10.98u as=1.8144p ps=5.4u
+M1233 vdd a6 xcla1/a_1648_883# vdd pfet w=1.44u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1234 gnd xcla1/a_1223_2741# xcla1/a_1661_1758# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.4536p ps=3.24u
+M1235 vdd xcla1/a_1223_2218# xcla1/a_1296_3246# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=3.6288p ps=15.84u
+M1236 xcla1/a_1356_24# a4 xcla1/a_1296_3525# gnd nfet w=0.72u l=0.18u
++  ad=1.4256p pd=7.38u as=1.8144p ps=7.92u
+M1237 gnd xcla1/a_1210_883# xcla1/a_1502_883# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.4536p ps=3.24u
+M1238 gnd a5 xcla1/a_1223_464# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.4536p ps=3.24u
+M1239 xcla1/a_1502_1508# xcla1/a_1210_448# s5 gnd nfet w=0.72u l=0.18u
++  ad=2.3328p pd=11.34u as=1.8144p ps=7.92u
+M1240 vdd xgate/cg xcla1/a_1210_2970# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1241 vdd xcla1/a_1223_2218# xcla1/a_1369_2471# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1242 b7 a7 xcla1/a_1296_3960# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=3.6288p ps=10.8u
+M1243 vdd xcla1/a_1502_883# xcla1/a_1515_3258# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=1.8144p ps=7.92u
+M1244 gnd xcla1/a_1372_3936# xcla1/a_1226_3936# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=1.4256p ps=7.38u
+M1245 vdd xcla1/a_1210_214# xcla1/a_1296_3246# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1246 vdd b5 xcla1/a_1372_448# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=2.8512p ps=9.54u
+M1247 xcla1/a_1810_2970# xcla1/a_1296_1758# xcla1/a_1737_2970# gnd nfet w=1.8u l=0.18u
++  ad=4.698p pd=12.42u as=4.698p ps=12.42u
+M1248 xcla1/a_1956_1972# xcla1/a_1223_1758# xcla1/a_1883_1972# gnd nfet w=1.08u l=0.18u
++  ad=2.8188p pd=9.54u as=2.8188p ps=9.54u
+M1249 vdd b4 xcla1/a_1356_24# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=2.8512p ps=9.54u
+M1250 xcla1/a_1356_1084# xcla1/a_1210_1084# xcla1/a_1296_3960# vdd pfet w=1.44u l=0.18u
++  ad=2.8512p pd=9.54u as=0 ps=0
+M1251 xcla1/a_1372_2447# xcla1/a_1369_2471# xcla1/a_1299_2447# gnd nfet w=1.44u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1252 xcla1/a_1372_2725# xcla1/a_1223_2218# xcla1/a_1299_2725# gnd nfet w=1.08u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1253 vdd xcla1/a_1223_2471# xcla1/a_1210_2447# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=3.6288p ps=15.84u
+M1254 vdd xcla1/a_1223_1758# xcla1/a_1210_2202# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1255 vdd xcla1/a_1210_1274# xcla1/a_1210_1508# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1256 vdd xcla1/a_1223_2218# xcla1/a_1210_2970# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1257 vdd b7 xcla1/a_1356_1084# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1258 xcla1/a_1591_2202# xcla1/a_1223_1758# xcla1/a_1518_2202# gnd nfet w=1.44u l=0.18u
++  ad=3.7584p pd=10.98u as=0 ps=0
+M1259 gnd xcla1/a_1502_883# xcla1/a_1223_2471# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.4536p ps=3.24u
+M1260 vdd xgate/cg xcla1/a_1210_2202# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1261 gnd b4 xcla1/a_1356_24# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1262 xcla1/a_1664_448# a5 xcla1/a_1502_448# gnd nfet w=0.72u l=0.18u
++  ad=1.8792p pd=8.1u as=0.9072p ps=3.96u
+M1263 vdd xcla1/a_1296_1758# xcla1/a_1210_2970# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1264 xcla1/a_1591_2970# xcla1/a_1223_2986# xcla1/a_1210_2970# gnd nfet w=1.8u l=0.18u
++  ad=4.698p pd=12.42u as=2.268p ps=6.12u
+M1265 gnd b5 xcla1/a_1664_448# gnd nfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1266 xcla1/a_1356_24# xcla1/a_1210_24# xcla1/a_1296_3525# vdd pfet w=1.44u l=0.18u
++  ad=0 pd=0 as=3.6288p ps=10.8u
+M1267 xcla1/a_1356_1084# a7 xcla1/a_1296_3960# gnd nfet w=0.72u l=0.18u
++  ad=0 pd=0 as=1.8144p ps=7.92u
+M1268 vdd xcla1/a_1223_2986# xcla1/a_1515_3258# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1269 vdd xcla1/a_1223_1758# xcla1/a_1296_3246# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1270 gnd xgate/cg xcla1/a_1664_2202# gnd nfet w=1.44u l=0.18u
++  ad=0 pd=0 as=3.7584p ps=10.98u
+M1271 xcla1/a_1356_1508# xcla1/a_1210_214# xcla1/a_1502_1508# vdd pfet w=1.44u l=0.18u
++  ad=5.5728p pd=16.38u as=3.7584p ps=10.98u
+M1272 xcla1/a_1226_3936# xcla1/a_1223_3952# s7 gnd nfet w=0.72u l=0.18u
++  ad=0 pd=0 as=1.8144p ps=7.92u
+M1273 xcla1/a_1648_3501# xcla1/a_1210_448# s5 vdd pfet w=1.44u l=0.18u
++  ad=0 pd=0 as=3.6288p ps=10.8u
+M1274 xcla1/a_1737_2970# xcla1/a_1223_1758# xcla1/a_1664_2970# gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=4.698p ps=12.42u
+M1275 xcla1/a_1883_1972# xcla1/a_1223_2218# xcla1/a_1369_2471# gnd nfet w=1.08u l=0.18u
++  ad=0 pd=0 as=1.3608p ps=4.68u
+M1276 vdd xcla1/a_1502_448# xcla1/a_1223_2741# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1277 xcla1/a_1956_2725# xcla1/a_1223_1758# xcla1/a_1883_2725# gnd nfet w=1.44u l=0.18u
++  ad=3.7584p pd=10.98u as=3.7584p ps=10.98u
+M1278 vdd b5 xcla1/a_1502_448# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=1.8144p ps=7.92u
+M1279 vdd xcla1/a_1223_2986# xcla1/a_1210_2725# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=2.7216p ps=11.88u
+M1280 xcla1/a_1956_1084# a7 xcla1/a_1223_1290# gnd nfet w=0.72u l=0.18u
++  ad=1.8792p pd=8.1u as=0.9072p ps=3.96u
+M1281 vdd xcla1/a_1223_1758# xcla1/a_1734_1758# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=1.8144p ps=7.92u
+M1282 gnd xcla1/a_1210_1274# xcla1/a_1210_1508# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.4536p ps=3.24u
+M1283 vdd xcla1/a_1223_1758# xcla1/a_1210_1742# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=2.7216p ps=11.88u
+M1284 b6 xcla1/a_1502_671# xcla1/a_1223_3740# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0 ps=0
+M1285 gnd b6 xcla1/a_1648_671# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1286 vdd xcla1/a_1296_1758# xcla1/a_1210_2202# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1287 b4 xcla1/a_1210_24# xcla1/a_1296_3525# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0 ps=0
+M1288 vdd a4 xcla1/a_1223_230# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1289 vdd b6 xcla1/a_1648_671# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=2.8512p ps=9.54u
+M1290 vdd xcla1/a_1223_1758# xcla1/a_1210_2970# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1291 xcla1/a_1518_1742# xcla1/a_1296_1758# xcla1/a_1445_1742# gnd nfet w=1.08u l=0.18u
++  ad=2.8188p pd=9.54u as=2.8188p ps=9.54u
+M1292 gnd a6 xcla1/a_1502_671# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.4536p ps=3.24u
+M1293 xcla1/a_1372_883# a6 xcla1/a_1210_883# gnd nfet w=0.72u l=0.18u
++  ad=1.8792p pd=8.1u as=0.9072p ps=3.96u
+M1294 gnd b6 xcla1/a_1372_883# gnd nfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1295 xcla1/a_1664_2202# xcla1/a_1296_1758# xcla1/a_1591_2202# gnd nfet w=1.44u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1296 gnd xcla1/a_1210_214# xcla1/a_1502_1508# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1297 vdd xgate/cg xcla1/a_1356_1508# vdd pfet w=1.44u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1298 xcla1/a_1502_1508# xcla1/a_1502_3501# s5 vdd pfet w=1.44u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1299 vdd a4 xcla1/a_1210_24# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1300 xcla1/a_1664_2970# xcla1/a_1223_2218# xcla1/a_1591_2970# gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1301 gnd xcla1/a_1210_214# xcla1/a_1956_1972# gnd nfet w=1.08u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1302 gnd xcla1/a_1502_883# xcla1/a_1810_2447# gnd nfet w=0.72u l=0.18u
++  ad=0 pd=0 as=1.8792p ps=8.1u
+M1303 vdd xcla1/a_1210_883# xcla1/a_1502_883# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1304 xcla1/a_1883_2725# xcla1/a_1223_2218# xcla1/a_1810_2725# gnd nfet w=1.44u l=0.18u
++  ad=0 pd=0 as=3.7584p ps=10.98u
+M1305 gnd xgate/cg xcla1/a_1664_1508# gnd nfet w=0.72u l=0.18u
++  ad=0 pd=0 as=1.8792p ps=8.1u
+M1306 vdd xcla1/a_1210_2725# cout vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=4.536p ps=19.8u
+M1307 gnd xcla1/a_1429_214# xcla1/a_1296_1758# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.4536p ps=3.24u
+M1308 vdd b6 xcla1/a_1210_883# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=1.8144p ps=7.92u
+M1309 xcla1/a_1226_3936# xcla1/a_1296_3960# s7 vdd pfet w=1.44u l=0.18u
++  ad=2.8512p pd=9.54u as=3.6288p ps=10.8u
+M1310 vdd xcla1/a_1210_1742# xcla1/a_1223_1988# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=2.7216p ps=11.88u
+M1311 vdd xcla1/a_1429_214# xcla1/a_1296_1758# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1312 xcla1/a_1518_3230# xcla1/a_1515_3258# xcla1/a_1445_3230# gnd nfet w=1.8u l=0.18u
++  ad=4.698p pd=12.42u as=4.698p ps=12.42u
+M1313 vdd a5 xcla1/a_1223_464# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1314 gnd b4 xcla1/a_1429_214# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=6.48u
+M1315 vdd b7 xcla1/a_1223_1290# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1316 vdd xcla1/a_1369_2471# xcla1/a_1210_2447# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1317 vdd xcla1/a_1296_1758# xcla1/a_1210_1742# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1318 gnd b4 xcla1/a_1956_24# gnd nfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1319 xcla1/a_1445_1742# xcla1/a_1223_1758# xcla1/a_1210_1742# gnd nfet w=1.08u l=0.18u
++  ad=0 pd=0 as=1.3608p ps=4.68u
+M1320 xcla1/a_1372_3936# xcla1/a_1223_3952# s7 vdd pfet w=1.44u l=0.18u
++  ad=2.8512p pd=9.54u as=0 ps=0
+M1321 vdd xcla1/a_1210_1508# cout vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1322 gnd xgate/cg xcla1/a_1518_1742# gnd nfet w=1.08u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1323 vdd xcla1/a_1296_1758# xcla1/a_1356_1508# vdd pfet w=1.44u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1324 gnd a4 xcla1/a_1210_24# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.4536p ps=3.24u
+M1325 b4 a4 xcla1/a_1296_3525# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=0 ps=0
+M1326 gnd xcla1/a_1210_214# xcla1/a_1956_2725# gnd nfet w=1.44u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1327 xcla1/a_1372_448# a5 xcla1/a_1210_448# gnd nfet w=0.72u l=0.18u
++  ad=1.4256p pd=7.38u as=1.8144p ps=7.92u
+M1328 xcla1/a_1664_1508# xcla1/a_1296_1758# xcla1/a_1502_1508# gnd nfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1329 vdd xcla1/a_1296_3525# xcla1/a_1223_3517# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1330 vdd xcla1/a_1223_2218# xcla1/a_1210_2725# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1331 gnd b7 xcla1/a_1956_1084# gnd nfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1332 vdd xcla1/a_1223_3740# xcla1/a_1210_3724# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1333 gnd xcla1/a_1721_883# xcla1/a_1223_2218# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.4536p ps=3.24u
+M1334 xcla1/a_1372_3936# xcla1/a_1296_3960# s7 gnd nfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1335 vdd xcla1/a_1734_1758# xcla1/a_1223_1988# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1336 vdd a5 xcla1/a_1502_448# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1337 xcla1/a_1372_448# xcla1/a_1223_464# xcla1/a_1210_448# vdd pfet w=1.44u l=0.18u
++  ad=0 pd=0 as=3.6288p ps=10.8u
+M1338 vdd xcla1/a_1296_3246# cout vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1339 gnd xgate/cg xcla1/a_1810_2970# gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1340 xcla1/a_1445_3230# xcla1/a_1210_1508# cout gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=2.268p ps=6.12u
+M1341 vdd xcla1/a_1296_2471# xcla1/a_1210_2447# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1342 xcla1/a_1356_3724# xcla1/a_1210_3724# s6 gnd nfet w=0.72u l=0.18u
++  ad=1.4256p pd=7.38u as=1.8144p ps=7.92u
+M1343 xcla1/a_1956_1508# xcla1/a_1223_1758# xcla1/a_1734_1758# gnd nfet w=0.72u l=0.18u
++  ad=1.8792p pd=8.1u as=0.9072p ps=3.96u
+M1344 b5 a5 xcla1/a_1210_448# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=0 ps=0
+M1345 xcla1/a_1591_3230# xcla1/a_1210_2725# xcla1/a_1518_3230# gnd nfet w=1.8u l=0.18u
++  ad=4.698p pd=12.42u as=0 ps=0
+M1346 vdd xgate/cg xcla1/a_1210_1742# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1347 gnd xcla1/a_1210_671# xcla1/a_1223_1758# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.4536p ps=3.24u
+M1348 gnd xcla1/a_1210_2970# xcla1/a_1664_3230# gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=4.698p ps=12.42u
+M1349 vdd xcla1/a_1223_1290# xcla1/a_1210_1274# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1350 vdd xcla1/a_1210_671# xcla1/a_1223_1758# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1351 vdd a6 xcla1/a_1502_671# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1352 gnd b5 xcla1/a_1210_671# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=6.48u
+M1353 gnd xcla1/a_1223_3740# xcla1/a_1210_3724# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.4536p ps=3.24u
+M1354 gnd a7 xcla1/a_1429_1274# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=6.48u
+M1355 vdd xcla1/a_1296_3960# xcla1/a_1223_3952# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1356 vdd xcla1/a_1661_1758# xcla1/a_1223_1988# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1357 vdd a6 xcla1/a_1210_883# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1358 gnd xcla1/a_1210_1972# xcla1/a_1356_3724# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1359 vdd xcla1/a_1210_2202# xcla1/a_1210_2447# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1360 xcla1/a_1956_1742# xcla1/a_1734_1758# xcla1/a_1883_1742# gnd nfet w=1.08u l=0.18u
++  ad=2.8188p pd=9.54u as=2.8188p ps=9.54u
+M1361 vdd xcla1/a_1515_3258# cout vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1362 vdd xcla1/a_1210_2970# cout vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1363 gnd a4 xcla1/a_1429_214# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1364 vdd xcla1/a_1210_214# xcla1/a_1734_1758# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1365 vdd a4 xcla1/a_1356_214# vdd pfet w=1.44u l=0.18u
++  ad=0 pd=0 as=3.7584p ps=10.98u
+M1366 xgate/cg xcla1/a_1223_3517# s4 gnd nfet w=0.72u l=0.18u
++  ad=2.3328p pd=8.82u as=0 ps=0
+M1367 xcla1/a_1356_214# b4 xcla1/a_1429_214# vdd pfet w=1.44u l=0.18u
++  ad=0 pd=0 as=1.8144p ps=5.4u
+M1368 gnd xcla1/a_1223_230# xcla1/a_1210_214# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.4536p ps=3.24u
+M1369 xcla1/a_1940_448# b5 xcla1/a_1210_671# vdd pfet w=1.44u l=0.18u
++  ad=3.7584p pd=10.98u as=1.8144p ps=5.4u
+M1370 gnd xcla1/a_1223_1290# xcla1/a_1210_1274# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.4536p ps=3.24u
+M1371 xcla1/a_1356_3724# xcla1/a_1223_3740# s6 vdd pfet w=1.44u l=0.18u
++  ad=2.8512p pd=9.54u as=3.6288p ps=10.8u
+M1372 xcla1/a_1664_3230# xcla1/a_1296_3246# xcla1/a_1591_3230# gnd nfet w=1.8u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1373 vdd xcla1/a_1223_2741# xcla1/a_1661_1758# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1374 xcla1/a_1210_1972# xcla1/a_1210_3724# s6 vdd pfet w=1.44u l=0.18u
++  ad=2.8512p pd=9.54u as=0 ps=0
+M1375 vdd xcla1/a_1223_1988# xcla1/a_1210_1972# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1376 gnd b6 xcla1/a_1721_883# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1377 gnd b7 xcla1/a_1429_1274# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1378 xcla1/a_1356_1274# b7 xcla1/a_1429_1274# vdd pfet w=1.44u l=0.18u
++  ad=3.7584p pd=10.98u as=1.8144p ps=5.4u
+M1379 gnd xcla1/a_1210_214# xcla1/a_1956_1508# gnd nfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1380 xcla1/a_1883_1742# xcla1/a_1661_1758# xcla1/a_1223_1988# gnd nfet w=1.08u l=0.18u
++  ad=0 pd=0 as=1.3608p ps=4.68u
+M1381 b5 xcla1/a_1223_464# xcla1/a_1210_448# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0 ps=0
+M1382 vdd xcla1/a_1210_448# xcla1/a_1502_3501# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1383 xcla1/a_1518_1972# xcla1/a_1223_2218# xcla1/a_1296_2471# gnd nfet w=0.72u l=0.18u
++  ad=1.8792p pd=8.1u as=0.9072p ps=3.96u
+M1384 xcla1/a_1648_671# xcla1/a_1502_671# xcla1/a_1223_3740# vdd pfet w=1.44u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1385 vdd xcla1/a_1721_883# xcla1/a_1223_2218# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1386 vdd xcla1/a_1210_1972# xcla1/a_1356_3724# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1387 vdd xgate/cg xcla1/a_1372_3501# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=2.8512p ps=9.54u
+M1388 gnd xcla1/a_1429_1274# xcla1/a_1223_2986# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.4536p ps=3.24u
+M1389 xcla1/a_1648_3501# xcla1/a_1502_3501# s5 gnd nfet w=0.72u l=0.18u
++  ad=1.4256p pd=7.38u as=0 ps=0
+M1390 xcla1/a_1210_1972# xcla1/a_1223_3740# s6 gnd nfet w=0.72u l=0.18u
++  ad=1.4256p pd=7.38u as=0 ps=0
+M1391 xcla1/a_1226_2447# xcla1/a_1223_2471# xcla1/a_1210_2447# gnd nfet w=1.44u l=0.18u
++  ad=0 pd=0 as=1.8144p ps=5.4u
+M1392 gnd b5 xcla1/a_1372_448# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1393 xgate/cg xcla1/a_1296_3525# s4 vdd pfet w=1.44u l=0.18u
++  ad=2.8512p pd=9.54u as=3.6288p ps=10.8u
+M1394 gnd xcla1/a_1223_1988# xcla1/a_1210_1972# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1395 gnd a5 xcla1/a_1210_671# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1396 vdd xcla1/a_1210_214# xcla1/a_1369_2471# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1397 gnd xcla1/a_1296_3525# xcla1/a_1223_3517# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.4536p ps=3.24u
+M1398 vdd a7 xcla1/a_1356_1274# vdd pfet w=1.44u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1399 vdd xcla1/a_1223_2741# xcla1/a_1210_2725# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1400 gnd xcla1/a_1210_1742# xcla1/a_1956_1742# gnd nfet w=1.08u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1401 xcla1/a_1372_3501# xcla1/a_1223_3517# s4 vdd pfet w=1.44u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1402 gnd xcla1/a_1210_448# xcla1/a_1502_3501# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.4536p ps=3.24u
+M1403 vdd a7 xcla1/a_1210_1084# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1404 vdd xcla1/a_1372_3936# xcla1/a_1226_3936# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1405 gnd xcla1/a_1502_448# xcla1/a_1223_2741# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.4536p ps=3.24u
+M1406 gnd xcla1/a_1223_2741# xcla1/a_1518_1972# gnd nfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1407 gnd xcla1/a_1502_1508# xcla1/a_1648_3501# gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1408 vdd xcla1/a_1223_2741# xcla1/a_1296_2471# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1409 vdd xcla1/a_1210_2447# xcla1/a_1372_3936# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1410 b7 xcla1/a_1210_1084# xcla1/a_1296_3960# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0 ps=0
+M1411 vdd xcla1/a_1429_1274# xcla1/a_1223_2986# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1412 vdd xcla1/a_1223_2986# xcla1/a_1296_3246# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1413 vdd a5 xcla1/a_1940_448# vdd pfet w=1.44u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1414 xcla1/a_1810_2447# xcla1/a_1223_2986# xcla1/a_1515_3258# gnd nfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.9072p ps=3.96u
+M1415 xcla1/a_1810_2725# xcla1/a_1223_2986# xcla1/a_1296_3246# gnd nfet w=1.44u l=0.18u
++  ad=0 pd=0 as=1.8144p ps=5.4u
+M1416 vdd c4 xgate/a_121_173# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1417 xgate/a_137_173# c4 xgate/a_121_173# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1418 gnd xgate/a_121_24# xgate/a_137_173# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1419 vdd xgate/a_121_24# xgate/a_121_173# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1420 vdd mode xgate/a_121_24# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1421 gnd mode xgate/a_121_24# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1422 gnd xgate/a_121_173# xgate/cg gnd nfet w=1.08u l=0.18u
++  ad=1.458p pd=4.86u as=1.3608p ps=4.68u
+M1423 vdd xgate/a_121_173# xgate/cg vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+C0 xcla0/a_1591_2202# xcla0/a_1296_1758# 0.16764f
+C1 gnd xcla0/a_1210_1972# 0.37911f
+C2 s1 xcla0/a_1210_1972# 0.01477f
+C3 xcla1/a_1664_448# vdd 0.02805f
+C4 gnd xcla0/a_1210_2725# 0.09094f
+C5 b0 xcla0/a_1210_214# 0.01512f
+C6 xcla0/a_1223_230# a0 0.29948f
+C7 c4 xgate/a_137_173# 0.16874f
+C8 xcla1/a_1223_3952# gnd 0.08807f
+C9 xcla1/a_1210_448# a6 0.02989f
+C10 vdd xcla1/a_1356_1274# 0.04707f
+C11 xcla0/a_1664_1508# gnd 0.04689f
+C12 xgate/cg xcla1/a_1223_3517# 0.37542f
+C13 vdd xcla0/a_1223_3517# 0.07502f
+C14 gnd xcla1/a_1223_2218# 1.75556f
+C15 xcla1/a_1210_448# cout 0.03024f
+C16 a7 xcla1/a_1223_3740# 0.02989f
+C17 xcla1/a_1883_2725# xcla1/a_1956_2725# 0.91585f
+C18 xcla0/a_1515_3258# gnd 0.72414f
+C19 xcla0/a_1502_883# a2 0.02744f
+C20 xcla0/a_1883_2725# xcla0/a_1956_2725# 0.91585f
+C21 a2 xcla0/a_1223_1758# 0.02989f
+C22 xcla1/a_1296_2471# xcla1/a_1296_1758# 0.01407f
+C23 xcla1/a_1502_883# xcla1/a_1372_3936# 0.01442f
+C24 xcla0/a_1296_3960# xcla0/a_1296_3525# 0.02954f
+C25 xcla0/a_1296_2471# cin 0.01442f
+C26 b1 xcla0/a_1223_1758# 0.88692f
+C27 xcla0/a_1502_3501# xcla0/a_1210_448# 1.26259f
+C28 a0 xcla0/a_1210_214# 0.01512f
+C29 xcla1/a_1296_3960# gnd 1.3477f
+C30 a6 xcla1/a_1223_3740# 0.42758f
+C31 xcla0/a_1648_883# gnd 0.02866f
+C32 xcla0/a_1223_2986# xcla0/a_1296_3246# 0.36406f
+C33 xgate/cg xcla1/a_1296_3525# 0.22072f
+C34 xcla1/a_1502_1508# xcla1/a_1223_2471# 0.03024f
+C35 xcla0/a_1223_3740# xcla0/a_1223_1758# 0.08863f
+C36 cout xcla1/a_1223_3740# 0.03024f
+C37 gnd xcla1/a_1223_2986# 0.30218f
+C38 xcla1/a_1734_1758# gnd 0.11728f
+C39 b0 a1 0.04466f
+C40 a6 xcla1/a_1721_883# 0.16823f
+C41 xcla0/a_1223_3952# xcla0/a_1226_3936# 0.3972f
+C42 xcla1/a_1210_1508# xcla1/a_1296_1758# 0.05698f
+C43 xcla0/a_1591_3230# xcla0/a_1664_3230# 0.54283f
+C44 xcla0/a_1210_214# xcla0/a_1372_3936# 0.01442f
+C45 xcla1/a_1518_1742# gnd 0.89857f
+C46 xcla1/a_1296_2471# xcla1/a_1223_1758# 0.02849f
+C47 xcla1/a_1210_2202# xcla1/a_1372_3936# 0.53299f
+C48 xgate/cg xcla1/a_1296_1758# 5.41767f
+C49 a7 b4 3.26398f
+C50 xcla0/a_1502_883# xcla0/a_1210_1972# 0.01477f
+C51 gnd xcla0/a_1956_2725# 0.04768f
+C52 xcla1/a_1956_24# gnd 0.04781f
+C53 xcla0/a_1210_214# xcla0/a_1883_1972# 1.14237f
+C54 xcla0/a_1210_1972# xcla0/a_1223_1758# 0.05768f
+C55 xcla0/a_1296_3246# xcla0/a_1223_2218# 0.27005f
+C56 xcla0/a_1210_2725# xcla0/a_1223_1758# 0.02919f
+C57 a0 a1 2.74775f
+C58 xcla0/a_1502_883# xcla0/a_1515_3258# 0.27168f
+C59 xcla1/a_1210_1508# xcla1/a_1223_1758# 0.08687f
+C60 xcla1/a_1356_214# gnd 1.17927f
+C61 xcla0/a_1210_2970# vdd 0.41884f
+C62 c4 xcla0/a_1210_2970# 0.17226f
+C63 a6 b4 0.02954f
+C64 xcla0/a_1515_3258# xcla0/a_1223_1758# 0.02849f
+C65 xcla1/a_1661_1758# xcla1/a_1223_2471# 0.34539f
+C66 vdd s6 0.10345f
+C67 xgate/cg xcla1/a_1223_1758# 0.08517f
+C68 xcla1/a_1369_2471# xcla1/a_1883_1972# 0.00478f
+C69 xcla0/a_1223_3740# cin 0.08898f
+C70 xcla0/a_1210_214# xcla0/a_1210_1508# 0.04396f
+C71 xcla1/a_1296_1758# xcla1/a_1210_2970# 0.15714f
+C72 xcla1/a_1210_448# xcla1/a_1502_3501# 1.26259f
+C73 xcla0/a_1502_883# xcla0/a_1648_883# 1.08662f
+C74 xcla0/a_1296_1758# vdd 2.14613f
+C75 xcla0/a_1210_2202# xcla0/a_1664_2202# 0.02805f
+C76 xcla0/a_1734_1758# xcla0/a_1664_1508# 1.03223f
+C77 xcla0/a_1210_1084# xcla0/a_1356_1084# 0.13542f
+C78 xcla0/a_1664_448# b1 0.16793f
+C79 xcla1/a_1369_2471# xcla1/a_1223_2218# 0.3854f
+C80 xcla0/a_1956_1084# xcla0/a_1223_1290# 1.36168f
+C81 b6 b5 3.50099f
+C82 cin xcla0/a_1210_1972# 0.05908f
+C83 xcla0/a_1502_1508# xcla0/a_1296_1758# 0.25906f
+C84 xcla0/a_1210_2447# xcla0/a_1369_2471# 0.27488f
+C85 cin xcla0/a_1210_2725# 0.01477f
+C86 xcla1/a_1502_883# xcla1/a_1223_2218# 0.03024f
+C87 xcla0/a_1664_2970# xcla0/a_1737_2970# 0.66494f
+C88 xcla0/a_1210_2725# xcla0/a_1299_2725# 0.00478f
+C89 xcla0/a_1369_2471# xcla0/a_1223_2218# 0.3854f
+C90 xcla0/a_1664_1508# cin 0.21478f
+C91 xcla1/a_1296_1758# xcla1/a_1296_3246# 0.01442f
+C92 xcla1/a_1223_1758# xcla1/a_1210_2970# 0.15714f
+C93 xcla1/a_1223_2741# xcla1/a_1296_2471# 0.17951f
+C94 xcla0/a_1956_2725# xcla0/a_1223_1758# 0.19762f
+C95 a4 gnd 0.53457f
+C96 vdd xcla1/a_1210_1084# 0.10246f
+C97 xcla0/a_1515_3258# cin 0.01442f
+C98 xcla0/a_1445_3230# xcla0/a_1296_3246# 0.02683f
+C99 cout xcla1/a_1372_3936# 0.02919f
+C100 xcla1/a_1296_3960# xcla1/a_1502_883# 0.03024f
+C101 xcla0/a_1210_214# xcla0/a_1883_2725# 0.02805f
+C102 xcla1/a_1210_2202# xcla1/a_1223_2218# 0.94018f
+C103 xcla1/a_1502_883# xcla1/a_1223_2986# 1.3121f
+C104 xcla0/a_1591_3230# xcla0/a_1210_2970# 0.02805f
+C105 xcla1/a_1210_1508# xcla1/a_1210_2725# 0.02814f
+C106 xcla1/a_1223_230# b4 0.21762f
+C107 xcla1/a_1223_2741# xcla1/a_1210_1508# 0.02919f
+C108 xcla1/a_1223_1758# xcla1/a_1296_3246# 1.06056f
+C109 xcla1/a_1210_214# xcla1/a_1296_2471# 0.01442f
+C110 xcla1/a_1223_3740# xcla1/a_1210_3724# 0.80165f
+C111 xcla1/a_1210_448# xcla1/a_1223_3740# 0.01512f
+C112 xcla1/a_1223_2471# gnd 0.11831f
+C113 xcla0/a_1210_214# xcla0/a_1810_2725# 0.89433f
+C114 xgate/cg xcla1/a_1210_2725# 0.01477f
+C115 xcla0/a_1518_1972# xcla0/a_1223_2218# 0.1906f
+C116 xcla0/a_1223_230# gnd 0.21577f
+C117 xcla1/a_1591_2202# gnd 0.84237f
+C118 xgate/cg xcla1/a_1223_2741# 0.04431f
+C119 b5 gnd 3.46901f
+C120 xcla0/a_1223_2471# xcla0/a_1296_1758# 0.04185f
+C121 gnd xcla0/a_1648_3501# 0.07549f
+C122 s1 xcla0/a_1648_3501# 0.02744f
+C123 xcla0/a_1502_448# xcla0/a_1372_448# 1.08947f
+C124 xcla1/a_1296_2471# xcla1/a_1210_1972# 0.35898f
+C125 b0 xcla0/a_1296_1758# 1.26024f
+C126 xcla1/a_1210_214# xcla1/a_1210_1508# 0.04396f
+C127 xcla1/a_1210_1508# xcla1/a_1515_3258# 1.03848f
+C128 xcla1/a_1223_1290# vdd 0.97676f
+C129 xcla0/a_1956_1742# gnd 0.0479f
+C130 xgate/cg xcla1/a_1210_214# 0.0722f
+C131 xgate/cg xcla1/a_1515_3258# 0.01442f
+C132 xcla0/a_1210_214# gnd 0.98485f
+C133 xcla0/a_1210_1084# vdd 0.10246f
+C134 a6 xcla1/a_1502_671# 1.9415f
+C135 vdd xcla0/a_1429_1274# 0.24152f
+C136 a2 b2 0.28303f
+C137 xcla0/a_1223_3952# vdd 0.07441f
+C138 xcla1/a_1210_1508# xcla1/a_1210_1972# 0.02989f
+C139 b7 xcla1/a_1356_1274# 0.153f
+C140 xgate/cg xcla1/a_1210_1742# 0.13287f
+C141 cout s5 0.01477f
+C142 xcla1/a_1223_2986# xcla1/a_1429_1274# 0.41268f
+C143 xcla1/a_1210_2725# xcla1/a_1210_2970# 0.02784f
+C144 xcla0/a_1210_1742# gnd 0.21292f
+C145 xcla1/a_1518_1972# vdd 0.02744f
+C146 a7 xcla1/a_1223_2218# 0.02989f
+C147 xcla0/a_1210_2202# xcla0/a_1296_1758# 0.15908f
+C148 xgate/cg xcla1/a_1210_1972# 0.05908f
+C149 b2 b1 2.4815f
+C150 xcla0/a_1223_2741# xcla0/a_1518_1972# 0.98948f
+C151 b2 xcla0/a_1223_3740# 1.46619f
+C152 xcla0/a_1210_671# b1 0.27397f
+C153 gnd xcla1/a_1664_2970# 0.72321f
+C154 xcla0/a_1223_2986# xcla0/a_1372_2725# 0.02774f
+C155 xcla1/a_1226_2447# gnd 0.44865f
+C156 xcla0/a_1372_3936# xcla0/a_1296_1758# 0.01407f
+C157 xcla0/a_1296_3960# s2 0.01512f
+C158 a7 xcla1/a_1296_3960# 0.30384f
+C159 xcla1/a_1372_883# vdd 0.02714f
+C160 a1 gnd 3.18964f
+C161 xcla1/a_1515_3258# xcla1/a_1210_2970# 0.02819f
+C162 xcla1/a_1210_2725# xcla1/a_1296_3246# 0.02784f
+C163 xcla0/a_1518_1742# vdd 0.02805f
+C164 vdd xcla0/a_1664_2970# 0.02805f
+C165 xcla1/a_1372_2725# xcla1/a_1223_2218# 0.6718f
+C166 s4 vdd 0.06229f
+C167 gnd xcla1/a_1591_2970# 0.64973f
+C168 xcla1/a_1372_448# gnd 0.08834f
+C169 xcla0/a_1518_2202# vdd 0.02774f
+C170 xcla0/a_1664_3230# gnd 0.04838f
+C171 xcla1/a_1210_2447# gnd 0.23364f
+C172 xcla0/a_1502_883# xcla0/a_1210_214# 0.02989f
+C173 xcla0/a_1372_2725# xcla0/a_1223_2218# 0.6718f
+C174 b1 xcla0/a_1223_464# 1.28072f
+C175 xcla1/a_1369_2471# xcla1/a_1223_2471# 0.02989f
+C176 xcla0/a_1296_3960# s3 0.25343f
+C177 xcla1/a_1210_448# xcla1/a_1372_3936# 0.01512f
+C178 cout xcla1/a_1296_3960# 0.03024f
+C179 xcla0/a_1210_2447# xcla0/a_1226_2447# 0.02805f
+C180 xcla0/a_1210_214# xcla0/a_1223_1758# 3.12715f
+C181 gnd xcla0/a_1664_2202# 0.04829f
+C182 xcla0/a_1210_1508# xcla0/a_1210_2970# 0.45588f
+C183 xcla0/a_1502_448# vdd 0.28683f
+C184 xcla1/a_1296_3525# a5 0.04431f
+C185 xcla1/a_1210_214# xcla1/a_1296_3246# 0.23788f
+C186 xcla1/a_1515_3258# xcla1/a_1296_3246# 0.02788f
+C187 xcla1/a_1299_2725# xcla1/a_1210_2725# 0.00478f
+C188 xcla1/a_1299_2725# xcla1/a_1223_2741# 0.02744f
+C189 xcla0/a_1883_1742# xcla0/a_1956_1742# 1.1677f
+C190 xcla1/a_1502_883# xcla1/a_1223_2471# 1.89084f
+C191 xcla1/a_1940_448# xcla1/a_1210_671# 1.59737f
+C192 xcla1/a_1664_448# gnd 0.04659f
+C193 xgate/a_137_173# gnd 0.14415f
+C194 xcla1/a_1372_2725# xcla1/a_1223_2986# 0.02774f
+C195 xcla0/a_1210_1508# xcla0/a_1296_1758# 0.05698f
+C196 vdd xcla0/a_1296_3525# 1.63723f
+C197 xcla0/a_1210_1742# xcla0/a_1223_1758# 0.97031f
+C198 c4 xcla0/a_1296_3525# 0.03024f
+C199 gnd xcla1/a_1356_1274# 0.89593f
+C200 gnd xcla0/a_1223_3517# 0.08868f
+C201 a5 xcla1/a_1296_1758# 0.04396f
+C202 xcla0/a_1883_1742# xcla0/a_1210_1742# 0.02805f
+C203 xcla0/a_1956_1742# xcla0/a_1734_1758# 0.2091f
+C204 xcla1/a_1223_3517# vdd 0.07502f
+C205 xcla0/a_1734_1758# xcla0/a_1210_214# 0.25147f
+C206 b2 xcla0/a_1648_883# 0.15615f
+C207 xcla1/a_1223_3740# xcla1/a_1372_3936# 0.01477f
+C208 xcla1/a_1502_3501# s5 0.42744f
+C209 xgate/cg xcla1/a_1664_2202# 0.17973f
+C210 xcla0/a_1502_1508# xcla0/a_1296_3525# 0.02954f
+C211 xcla1/a_1296_3525# xcla1/a_1356_24# 0.05488f
+C212 xcla0/a_1734_1758# xcla0/a_1210_1742# 0.02744f
+C213 xcla1/a_1210_2202# xcla1/a_1223_2471# 0.04361f
+C214 b5 xcla1/a_1502_448# 0.20848f
+C215 xcla1/a_1210_2202# xcla1/a_1591_2202# 0.02805f
+C216 xcla0/a_1223_2986# b3 0.9769f
+C217 xcla0/a_1372_2725# xcla0/a_1223_2741# 0.14466f
+C218 xcla0/a_1210_214# cin 0.0722f
+C219 xcla1/a_1296_3525# vdd 1.63723f
+C220 xcla1/a_1210_448# s5 0.43608f
+C221 xcla0/a_1223_2986# xcla0/a_1223_2218# 0.09999f
+C222 xcla0/a_1210_1742# cin 0.13287f
+C223 vdd xcla0/a_1210_883# 0.24343f
+C224 xcla1/a_1223_2741# xcla1/a_1940_448# 1.45963f
+C225 xcla0/a_1223_3952# xcla0/a_1372_3936# 0.13424f
+C226 xcla1/a_1429_214# xcla1/a_1296_1758# 0.41268f
+C227 a5 xcla1/a_1210_671# 0.97049f
+C228 vdd xcla1/a_1296_1758# 2.14613f
+C229 b3 xcla0/a_1210_448# 0.03024f
+C230 b7 xcla1/a_1210_1084# 0.17179f
+C231 xcla0/a_1210_24# xcla0/a_1296_3525# 0.26636f
+C232 xcla1/a_1296_1758# xcla1/a_1810_2970# 0.15168f
+C233 xcla0/a_1372_3501# xcla0/a_1223_3517# 0.22983f
+C234 b3 xcla0/a_1223_2218# 0.03024f
+C235 xcla1/a_1223_3740# xcla1/a_1502_671# 0.40325f
+C236 xcla1/a_1210_2447# xcla1/a_1369_2471# 0.27488f
+C237 s5 xcla1/a_1223_3740# 0.01512f
+C238 a3 b3 0.2004f
+C239 b0 xcla0/a_1296_3525# 1.52261f
+C240 xcla0/a_1226_3936# s3 0.04186f
+C241 xcla0/a_1210_2970# gnd 0.24481f
+C242 xcla1/a_1210_1274# xcla1/a_1223_2986# 0.01442f
+C243 gnd s6 0.10391f
+C244 vdd s7 0.06229f
+C245 xcla0/a_1210_2202# xcla0/a_1518_2202# 0.03283f
+C246 xcla1/a_1518_2202# xcla1/a_1223_2218# 0.10575f
+C247 a7 b5 0.02884f
+C248 xcla1/a_1223_230# xcla1/a_1956_24# 1.64502f
+C249 vdd xcla1/a_1223_1758# 4.54359f
+C250 a3 xcla0/a_1210_448# 0.02989f
+C251 xcla0/a_1223_3740# s0 0.01512f
+C252 xcla1/a_1372_3501# s4 0.02814f
+C253 xcla1/a_1296_1758# xcla1/a_1737_2970# 0.17912f
+C254 a3 xcla0/a_1223_2218# 0.02989f
+C255 xcla0/a_1296_1758# gnd 0.40327f
+C256 xcla1/a_1956_1742# xcla1/a_1883_1742# 1.1677f
+C257 xcla0/a_1223_2986# xcla0/a_1223_2741# 0.05803f
+C258 xcla0/a_1502_3501# vdd 0.08844f
+C259 xcla1/a_1356_1508# xcla1/a_1296_1758# 1.02939f
+C260 xcla0/a_1664_448# a1 0.19059f
+C261 xcla1/a_1210_448# xcla1/a_1296_3960# 0.01512f
+C262 cin xcla0/a_1664_2202# 0.17973f
+C263 xcla1/a_1810_2447# xcla1/a_1210_2725# 0.90917f
+C264 vdd xcla1/a_1210_671# 0.19325f
+C265 a0 xcla0/a_1296_3525# 0.30384f
+C266 xcla1/a_1223_1290# b7 0.21762f
+C267 a6 b5 0.02919f
+C268 xcla1/a_1956_1508# xcla1/a_1734_1758# 0.00478f
+C269 xcla1/a_1210_1742# xcla1/a_1956_1742# 0.12201f
+C270 xcla1/a_1223_2741# a5 0.0416f
+C271 xcla1/a_1502_448# xcla1/a_1372_448# 1.08947f
+C272 s0 xcla0/a_1210_1972# 0.01512f
+C273 xcla0/a_1356_24# vdd 0.07381f
+C274 b3 xcla0/a_1223_2741# 0.03024f
+C275 xcla0/a_1502_3501# xcla0/a_1502_1508# 0.21611f
+C276 xcla1/a_1223_1758# xcla1/a_1737_2970# 0.1402f
+C277 xcla1/a_1210_2202# xcla1/a_1210_2447# 0.18734f
+C278 xcla1/a_1502_1508# s4 0.01512f
+C279 cin xcla0/a_1223_3517# 0.37542f
+C280 xcla1/a_1721_883# xcla1/a_1223_2218# 1.93732f
+C281 xcla1/a_1372_3501# xcla1/a_1223_3517# 0.22983f
+C282 xcla0/a_1223_3740# xcla0/a_1356_3724# 0.15941f
+C283 xcla0/a_1372_3936# xcla0/a_1296_3525# 0.02954f
+C284 xcla0/a_1223_2986# xcla0/a_1591_2970# 0.10575f
+C285 xcla1/a_1734_1758# xcla1/a_1223_1988# 0.2261f
+C286 gnd xcla1/a_1210_1084# 0.11642f
+C287 c4 xcla0/a_1296_3246# 0.17226f
+C288 xcla0/a_1223_2741# xcla0/a_1223_2218# 1.15652f
+C289 vdd xcla0/a_1296_3246# 1.00508f
+C290 xcla1/a_1664_448# xcla1/a_1502_448# 1.36491f
+C291 xcla1/a_1296_3960# xcla1/a_1223_3740# 0.01477f
+C292 xcla1/a_1372_2447# gnd 0.04768f
+C293 xcla1/a_1810_2447# xcla1/a_1515_3258# 0.00478f
+C294 xcla0/a_1356_214# vdd 0.04707f
+C295 xcla1/a_1226_3936# xcla1/a_1372_3936# 1.28872f
+C296 xcla1/a_1210_214# a5 0.04431f
+C297 xcla1/a_1223_1988# xcla1/a_1518_1742# 0.84048f
+C298 a3 xcla0/a_1223_2741# 0.02989f
+C299 xcla0/a_1518_3230# vdd 0.02714f
+C300 xcla0/a_1210_2970# xcla0/a_1223_1758# 0.15714f
+C301 xcla0/a_1296_3960# b3 1.23927f
+C302 xcla1/a_1223_230# a4 0.29948f
+C303 xcla0/a_1210_1972# xcla0/a_1356_3724# 0.79735f
+C304 xcla0/a_1502_883# xcla0/a_1296_1758# 0.04361f
+C305 xcla1/a_1372_3501# xcla1/a_1296_3525# 0.91945f
+C306 xgate/a_121_24# xgate/a_137_173# 0.12901f
+C307 vdd xcla1/a_1210_2725# 1.00033f
+C308 xcla0/a_1661_1758# xcla0/a_1210_214# 0.01442f
+C309 xcla0/a_1296_3960# xcla0/a_1210_448# 0.01512f
+C310 xcla1/a_1223_2741# vdd 1.7771f
+C311 xcla0/a_1296_1758# xcla0/a_1223_1758# 2.55499f
+C312 xcla0/a_1591_2970# xcla0/a_1223_2218# 0.15554f
+C313 b2 xcla0/a_1210_214# 0.02989f
+C314 xcla1/a_1429_1274# xcla1/a_1356_1274# 0.01342f
+C315 xcla0/a_1296_3960# xcla0/a_1223_2218# 0.07386f
+C316 b7 s4 0.89206f
+C317 xgate/cg xcla1/a_1296_2471# 0.01442f
+C318 xgate/cg mode 0.17708f
+C319 xcla0/a_1661_1758# xcla0/a_1210_1742# 0.02744f
+C320 xcla0/a_1810_2970# xcla0/a_1296_1758# 0.15168f
+C321 xcla0/a_1356_24# xcla0/a_1210_24# 0.13542f
+C322 s5 xcla1/a_1372_3936# 0.01477f
+C323 vdd xcla1/a_1356_3724# 0.07381f
+C324 b6 xcla1/a_1372_883# 1.14235f
+C325 xcla1/a_1445_1742# xcla1/a_1296_1758# 0.15554f
+C326 xcla0/a_1296_3960# a3 0.30384f
+C327 xcla1/a_1223_1290# gnd 0.21577f
+C328 xcla0/a_1369_2471# vdd 0.2622f
+C329 xcla0/a_1734_1758# xcla0/a_1296_1758# 0.01442f
+C330 xcla1/a_1502_1508# xcla1/a_1296_3525# 0.02954f
+C331 xcla0/a_1210_1084# gnd 0.11642f
+C332 vdd xcla1/a_1515_3258# 1.16758f
+C333 xcla1/a_1210_214# vdd 0.78506f
+C334 gnd xcla0/a_1429_1274# 0.27395f
+C335 a5 xcla1/a_1223_464# 2.02628f
+C336 xcla1/a_1356_24# xcla1/a_1210_24# 0.13542f
+C337 b0 xcla0/a_1356_24# 1.87705f
+C338 xcla0/a_1223_3952# gnd 0.08807f
+C339 a7 xcla1/a_1356_1274# 1.02241f
+C340 xgate/cg xcla1/a_1210_1508# 0.05803f
+C341 xcla0/a_1210_2970# cin 0.15749f
+C342 xcla0/a_1296_2471# xcla0/a_1210_1972# 0.35898f
+C343 xcla1/a_1210_1742# vdd 0.32644f
+C344 xcla1/a_1210_1274# xcla1/a_1223_2471# 0.01407f
+C345 xcla0/a_1591_3230# xcla0/a_1296_3246# 0.15554f
+C346 s2 vdd 0.08926f
+C347 xcla1/a_1518_1972# gnd 0.04689f
+C348 a2 b1 0.02919f
+C349 c4 s2 0.01477f
+C350 xcla1/a_1223_3952# xcla1/a_1372_3936# 0.13424f
+C351 xcla1/a_1210_883# xcla1/a_1372_883# 0.02744f
+C352 xcla1/a_1502_1508# xcla1/a_1296_1758# 0.25906f
+C353 vdd xcla1/a_1210_1972# 0.38202f
+C354 xcla1/a_1445_1742# xcla1/a_1223_1758# 0.10575f
+C355 xcla1/a_1210_24# vdd 0.10246f
+C356 xcla1/a_1372_3936# xcla1/a_1223_2218# 0.04326f
+C357 xcla0/a_1210_2725# xcla0/a_1810_2447# 0.90917f
+C358 a2 xcla0/a_1223_3740# 0.42758f
+C359 xcla0/a_1296_1758# cin 5.41767f
+C360 xcla1/a_1810_2725# xcla1/a_1223_1758# 0.02805f
+C361 xcla0/a_1518_3230# xcla0/a_1591_3230# 0.48368f
+C362 xcla0/a_1210_671# a1 0.97049f
+C363 xcla1/a_1664_1508# xcla1/a_1734_1758# 1.03223f
+C364 b0 xcla0/a_1356_214# 0.153f
+C365 xcla1/a_1956_24# b4 0.20329f
+C366 xcla0/a_1296_3960# xcla0/a_1223_2741# 0.04466f
+C367 vdd xcla0/a_1518_1972# 0.02744f
+C368 a0 xcla0/a_1356_24# 0.18328f
+C369 xcla1/a_1372_883# gnd 0.99672f
+C370 xcla0/a_1518_1742# gnd 0.89857f
+C371 xcla0/a_1515_3258# xcla0/a_1810_2447# 0.00478f
+C372 c4 s3 0.19632f
+C373 s3 vdd 0.0481f
+C374 b4 xcla1/a_1356_214# 0.153f
+C375 xcla1/a_1369_2471# xcla1/a_1372_2447# 0.637f
+C376 gnd xcla0/a_1664_2970# 0.72321f
+C377 xgate/cg xgate/a_121_173# 0.22774f
+C378 xcla1/a_1223_3952# xcla1/a_1226_3936# 0.3972f
+C379 xcla1/a_1296_3525# b7 0.03024f
+C380 xcla1/a_1210_448# b5 0.05628f
+C381 xcla1/a_1502_1508# xcla1/a_1223_1758# 0.08827f
+C382 xcla1/a_1296_3960# xcla1/a_1372_3936# 0.1933f
+C383 xcla1/a_1356_1508# xcla1/a_1210_214# 0.153f
+C384 xcla1/a_1210_1508# xcla1/a_1210_2970# 0.45588f
+C385 s4 gnd 0.07647f
+C386 xcla1/a_1372_3936# xcla1/a_1223_2986# 0.04326f
+C387 xcla0/a_1372_883# xcla0/a_1210_883# 0.02744f
+C388 xcla0/a_1210_671# xcla0/a_1940_448# 1.59737f
+C389 xgate/cg xcla1/a_1210_2970# 0.15749f
+C390 xcla1/a_1223_464# vdd 0.07411f
+C391 xcla0/a_1518_2202# gnd 0.76889f
+C392 a0 xcla0/a_1356_214# 1.30575f
+C393 a1 xcla0/a_1223_464# 2.02628f
+C394 b7 xcla1/a_1296_1758# 0.03024f
+C395 xcla1/a_1661_1758# xcla1/a_1296_1758# 0.02779f
+C396 xcla0/a_1223_3740# xcla0/a_1210_1972# 0.1703f
+C397 xcla0/a_1369_2471# xcla0/a_1223_2471# 0.02989f
+C398 xcla0/a_1502_448# gnd 0.26313f
+C399 xcla1/a_1296_3525# b6 0.02989f
+C400 xcla0/a_1210_214# xcla0/a_1356_1508# 0.153f
+C401 xcla1/a_1296_3960# xcla1/a_1226_3936# 0.80864f
+C402 xcla1/a_1883_2725# xcla1/a_1223_2218# 0.16316f
+C403 xcla1/a_1210_1508# xcla1/a_1296_3246# 0.02784f
+C404 xcla0/a_1369_2471# xcla0/a_1372_2447# 0.637f
+C405 gnd xcla0/a_1296_3525# 1.73368f
+C406 xgate/cg xcla1/a_1296_3246# 0.01477f
+C407 b6 xcla1/a_1296_1758# 0.02989f
+C408 a2 xcla0/a_1648_883# 0.13288f
+C409 xcla1/a_1223_3517# gnd 0.08868f
+C410 xcla1/a_1210_2447# xcla1/a_1299_2447# 0.02805f
+C411 xcla1/a_1210_2202# xcla1/a_1372_2447# 0.70794f
+C412 b7 xcla1/a_1223_1758# 0.03024f
+C413 xcla1/a_1661_1758# xcla1/a_1223_1758# 0.02849f
+C414 a4 b4 0.20075f
+C415 xcla1/a_1883_1972# xcla1/a_1223_2218# 0.15168f
+C416 xcla1/a_1210_2725# xcla1/a_1518_3230# 0.13288f
+C417 xcla0/a_1429_214# vdd 0.24152f
+C418 xcla1/a_1664_2202# vdd 0.02805f
+C419 xcla0/a_1369_2471# xcla0/a_1210_2202# 0.04361f
+C420 xcla1/a_1296_3960# s5 0.01512f
+C421 xcla1/a_1369_2471# xcla1/a_1518_1972# 0.77752f
+C422 xcla0/a_1664_2970# xcla0/a_1223_1758# 0.16764f
+C423 xcla0/a_1515_3258# xcla0/a_1210_2725# 0.02819f
+C424 xcla0/a_1210_1508# xcla0/a_1296_3246# 0.02784f
+C425 xcla1/a_1296_3525# gnd 1.73368f
+C426 b6 xcla1/a_1223_1758# 0.02989f
+C427 xcla1/a_1502_1508# xcla1/a_1223_2741# 0.02954f
+C428 cout s6 0.01477f
+C429 xcla0/a_1356_1084# b3 1.59372f
+C430 xcla0/a_1518_2202# xcla0/a_1223_1758# 0.15554f
+C431 xcla0/a_1372_2725# vdd 0.02714f
+C432 b5 b4 3.8016f
+C433 xcla1/a_1210_1274# xcla1/a_1356_1274# 0.00478f
+C434 xcla1/a_1210_2725# xcla1/a_1445_3230# 0.02744f
+C435 xcla1/a_1515_3258# xcla1/a_1518_3230# 0.62086f
+C436 xcla1/a_1296_3246# xcla1/a_1210_2970# 0.66507f
+C437 xcla0/a_1372_448# xcla0/a_1210_448# 0.08163f
+C438 gnd xcla0/a_1210_883# 0.20398f
+C439 xcla1/a_1210_448# xcla1/a_1372_448# 0.08163f
+C440 xcla1/a_1210_214# xcla1/a_1810_2725# 0.89433f
+C441 xcla0/a_1445_1742# xcla0/a_1210_1742# 0.02805f
+C442 xcla0/a_1223_2986# xcla0/a_1210_1274# 0.01442f
+C443 xcla1/a_1296_3960# xcla1/a_1223_3952# 1.14148f
+C444 xcla1/a_1210_1742# xcla1/a_1445_1742# 0.02805f
+C445 a7 xcla1/a_1210_1084# 1.50123f
+C446 gnd xcla1/a_1296_1758# 0.40327f
+C447 xcla0/a_1296_3525# xcla0/a_1372_3501# 0.91945f
+C448 xcla1/a_1296_3960# xcla1/a_1223_2218# 0.07386f
+C449 xcla0/a_1369_2471# xcla0/a_1883_1972# 0.00478f
+C450 xcla0/a_1372_3936# s2 0.01477f
+C451 xcla0/a_1661_1758# xcla0/a_1296_1758# 0.02779f
+C452 xcla1/a_1223_2986# xcla1/a_1223_2218# 0.09999f
+C453 b2 xcla0/a_1296_1758# 0.02989f
+C454 xcla1/a_1502_1508# xcla1/a_1210_214# 1.43871f
+C455 xcla0/a_1356_1084# a3 0.18328f
+C456 xcla0/a_1210_1274# b3 0.01512f
+C457 xcla1/a_1515_3258# xcla1/a_1445_3230# 0.16316f
+C458 xcla0/a_1518_1742# cin 0.16825f
+C459 cin xcla0/a_1664_2970# 0.02805f
+C460 xcla0/a_1296_3960# xcla0/a_1226_3936# 0.80864f
+C461 gnd s7 0.07647f
+C462 gnd xcla1/a_1223_1758# 0.4361f
+C463 xcla1/a_1223_2741# b7 0.03024f
+C464 xcla1/a_1502_1508# xcla1/a_1210_1972# 0.01477f
+C465 s2 xcla0/a_1210_3724# 0.26666f
+C466 xcla1/a_1223_2741# xcla1/a_1661_1758# 1.71611f
+C467 xcla0/a_1372_3936# s3 0.02884f
+C468 xcla0/a_1518_2202# cin 0.76268f
+C469 xcla0/a_1810_2725# xcla0/a_1296_3246# 0.00478f
+C470 xcla0/a_1502_3501# gnd 0.07465f
+C471 s1 xcla0/a_1502_3501# 0.42744f
+C472 xcla0/a_1429_214# b0 1.65924f
+C473 xcla0/a_1210_1274# a3 0.01512f
+C474 gnd xcla1/a_1210_671# 0.22852f
+C475 xcla1/a_1223_1290# a7 0.29948f
+C476 xcla0/a_1502_883# xcla0/a_1210_883# 0.27427f
+C477 xcla0/a_1223_2986# vdd 3.29006f
+C478 xcla1/a_1223_2741# b6 0.02989f
+C479 xcla1/a_1661_1758# xcla1/a_1883_1742# 0.19762f
+C480 xcla0/a_1356_24# gnd 1.55835f
+C481 xcla0/a_1721_883# xcla0/a_1223_2218# 1.93732f
+C482 xcla0/a_1296_1758# xcla0/a_1223_464# 1.49141f
+C483 cin xcla0/a_1296_3525# 0.22072f
+C484 xcla1/a_1210_214# b7 0.03024f
+C485 xcla1/a_1956_1972# gnd 0.04759f
+C486 xcla1/a_1210_214# xcla1/a_1661_1758# 0.01442f
+C487 xcla0/a_1210_214# xcla0/a_1296_2471# 0.01442f
+C488 vdd xcla0/a_1223_1988# 0.81155f
+C489 s0 xcla0/a_1223_3517# 0.56329f
+C490 xcla0/a_1223_2471# xcla0/a_1226_2447# 0.46129f
+C491 xcla1/a_1210_1742# xcla1/a_1661_1758# 0.02744f
+C492 xcla0/a_1429_214# a0 1.41495f
+C493 vdd b3 0.48358f
+C494 xcla0/a_1223_2986# xcla0/a_1502_1508# 0.04431f
+C495 gnd xcla0/a_1296_3246# 0.15854f
+C496 xcla1/a_1956_2725# xcla1/a_1223_1758# 0.19762f
+C497 xcla0/a_1502_448# xcla0/a_1664_448# 1.36491f
+C498 xcla0/a_1956_1508# gnd 0.0475f
+C499 xcla0/a_1356_214# gnd 1.17927f
+C500 vdd xcla0/a_1210_448# 0.51773f
+C501 xcla0/a_1210_1274# xcla0/a_1223_2741# 0.01512f
+C502 c4 xcla0/a_1210_448# 0.03024f
+C503 xcla0/a_1210_2447# vdd 0.26442f
+C504 xcla1/a_1210_214# b6 0.02989f
+C505 xcla0/a_1296_3960# xcla0/a_1356_1084# 0.05488f
+C506 vdd xcla0/a_1223_2218# 3.56713f
+C507 xcla0/a_1518_3230# gnd 0.04807f
+C508 xcla1/a_1369_2471# xcla1/a_1296_1758# 0.01442f
+C509 xcla0/a_1502_3501# xcla0/a_1372_3501# 0.32341f
+C510 xgate/cg a5 0.01442f
+C511 xcla1/a_1210_3724# s6 0.26666f
+C512 xcla0/a_1502_1508# xcla0/a_1210_448# 0.25165f
+C513 gnd xcla1/a_1210_2725# 0.09094f
+C514 xcla1/a_1223_2741# gnd 0.74328f
+C515 vdd a3 2.33426f
+C516 a2 xcla0/a_1210_214# 0.02989f
+C517 xcla0/a_1502_1508# xcla0/a_1223_2218# 0.07386f
+C518 xcla1/a_1502_883# xcla1/a_1296_1758# 0.04361f
+C519 xcla0/a_1369_2471# xcla0/a_1299_2447# 0.62582f
+C520 xcla0/a_1296_1758# xcla0/a_1356_1508# 1.02939f
+C521 b1 xcla0/a_1210_214# 0.04466f
+C522 xcla1/a_1296_2471# vdd 0.25212f
+C523 mode vdd 0.33347f
+C524 mode c4 0.29262f
+C525 gnd xcla1/a_1356_3724# 0.50579f
+C526 a6 xcla1/a_1372_883# 0.15584f
+C527 xcla0/a_1210_214# xcla0/a_1223_3740# 0.04466f
+C528 xcla1/a_1883_1742# gnd 0.04759f
+C529 xcla1/a_1369_2471# xcla1/a_1223_1758# 1.29651f
+C530 xcla1/a_1223_2471# xcla1/a_1223_2218# 0.02884f
+C531 xcla1/a_1210_2447# xcla1/a_1372_3936# 0.27487f
+C532 xcla0/a_1369_2471# gnd 0.13179f
+C533 xcla1/a_1223_3740# s6 0.275f
+C534 gnd xcla1/a_1515_3258# 0.72414f
+C535 xcla1/a_1210_214# gnd 0.98485f
+C536 xcla1/a_1502_883# xcla1/a_1223_1758# 0.05908f
+C537 xcla1/a_1210_2202# xcla1/a_1296_1758# 0.15908f
+C538 cout s4 0.01477f
+C539 xcla0/a_1296_3246# xcla0/a_1223_1758# 1.06056f
+C540 vdd xcla0/a_1223_2741# 1.7771f
+C541 xcla1/a_1210_1742# gnd 0.21292f
+C542 s2 gnd 0.08972f
+C543 s1 s2 0.31565f
+C544 xcla1/a_1210_1508# vdd 0.35581f
+C545 a2 a1 2.44713f
+C546 xcla0/a_1956_1508# xcla0/a_1223_1758# 1.48531f
+C547 xgate/cg vdd 1.52642f
+C548 gnd xcla1/a_1210_1972# 0.37911f
+C549 xcla0/a_1210_214# xcla0/a_1210_1972# 0.02919f
+C550 xcla0/a_1210_2447# xcla0/a_1223_2471# 1.65673f
+C551 xcla1/a_1210_24# gnd 0.11642f
+C552 xgate/cg xcla1/a_1810_2970# 0.19121f
+C553 a1 b1 0.21385f
+C554 xcla0/a_1210_214# xcla0/a_1210_2725# 0.01477f
+C555 xcla0/a_1445_1742# xcla0/a_1296_1758# 0.15554f
+C556 xcla0/a_1223_2471# xcla0/a_1223_2218# 0.02884f
+C557 xcla0/a_1445_3230# vdd 0.02683f
+C558 xcla0/a_1664_1508# xcla0/a_1210_214# 1.07078f
+C559 xcla1/a_1956_24# a4 0.12931f
+C560 xcla0/a_1502_1508# xcla0/a_1223_2741# 0.02954f
+C561 xcla0/a_1210_2447# xcla0/a_1372_2447# 0.02805f
+C562 gnd xcla0/a_1518_1972# 0.04689f
+C563 xcla1/a_1223_3517# xcla1/a_1664_3230# 0.60198f
+C564 xcla0/a_1502_671# xcla0/a_1648_671# 0.20372f
+C565 xcla0/a_1591_2970# vdd 0.02774f
+C566 xcla0/a_1210_214# xcla0/a_1515_3258# 0.01442f
+C567 xcla1/a_1223_1290# xcla1/a_1210_1274# 0.99394f
+C568 xcla1/a_1210_2202# xcla1/a_1223_1758# 0.15908f
+C569 xcla0/a_1734_1758# xcla0/a_1956_1508# 0.00478f
+C570 xcla1/a_1648_3501# vdd 0.07563f
+C571 s3 gnd 0.06228f
+C572 a4 xcla1/a_1356_214# 1.30575f
+C573 xcla0/a_1296_3960# vdd 1.29508f
+C574 xcla0/a_1296_3960# c4 0.03024f
+C575 xcla1/a_1296_3525# a7 0.02989f
+C576 xgate/a_121_173# vdd 0.20512f
+C577 xcla1/a_1210_214# xcla1/a_1956_2725# 0.23715f
+C578 xcla0/a_1940_448# b1 0.13125f
+C579 c4 xgate/a_121_173# 0.54954f
+C580 b0 a3 2.24449f
+C581 xcla0/a_1372_3936# xcla0/a_1223_2986# 0.04326f
+C582 xgate/cg xcla1/a_1737_2970# 0.02805f
+C583 xcla1/a_1223_464# gnd 0.08776f
+C584 b2 xcla0/a_1296_3525# 0.02989f
+C585 xcla1/a_1356_1508# xcla1/a_1210_1508# 0.00478f
+C586 xcla1/a_1664_2970# xcla1/a_1223_2218# 0.12871f
+C587 xcla0/a_1210_2447# xcla0/a_1210_2202# 0.18734f
+C588 b7 xcla1/a_1956_1084# 0.20329f
+C589 vdd xcla1/a_1210_2970# 0.41884f
+C590 cin xcla0/a_1296_3246# 0.01477f
+C591 xgate/cg xcla1/a_1356_1508# 0.15331f
+C592 a7 xcla1/a_1296_1758# 0.02989f
+C593 xcla0/a_1369_2471# xcla0/a_1223_1758# 1.29651f
+C594 xcla0/a_1210_2202# xcla0/a_1223_2218# 0.94018f
+C595 xcla1/a_1296_3525# a6 0.02989f
+C596 vdd xcla1/a_1356_1084# 0.07381f
+C597 xcla1/a_1296_3525# cout 0.03024f
+C598 xcla0/a_1372_3936# xcla0/a_1210_448# 0.01512f
+C599 xcla0/a_1223_2471# xcla0/a_1223_2741# 1.2489f
+C600 xcla0/a_1210_2447# xcla0/a_1372_3936# 0.27487f
+C601 xcla1/a_1223_2741# xcla1/a_1502_883# 0.03024f
+C602 xcla0/a_1210_214# xcla0/a_1956_2725# 0.23715f
+C603 xcla0/a_1356_1274# xcla0/a_1429_1274# 0.01342f
+C604 xcla0/a_1372_3936# xcla0/a_1223_2218# 0.04326f
+C605 a6 xcla1/a_1296_1758# 0.02989f
+C606 vdd xcla1/a_1296_3246# 1.00508f
+C607 xcla1/a_1591_2970# xcla1/a_1223_2218# 0.15554f
+C608 a7 xcla1/a_1223_1758# 0.02989f
+C609 xcla1/a_1372_3936# s6 0.01477f
+C610 xcla0/a_1223_2986# xcla0/a_1210_1508# 0.04431f
+C611 xcla1/a_1210_214# xcla1/a_1369_2471# 0.2261f
+C612 xcla0/a_1429_214# gnd 0.27395f
+C613 xcla0/a_1883_1972# xcla0/a_1223_2218# 0.15168f
+C614 xcla1/a_1664_2202# gnd 0.04829f
+C615 b2 xcla0/a_1210_883# 0.14435f
+C616 xcla0/a_1296_2471# xcla0/a_1296_1758# 0.01407f
+C617 xcla1/a_1223_2741# xcla1/a_1502_448# 0.43565f
+C618 xcla1/a_1210_214# xcla1/a_1502_883# 0.02989f
+C619 xcla1/a_1502_883# xcla1/a_1515_3258# 0.27168f
+C620 xcla0/a_1369_2471# cin 0.01477f
+C621 a6 xcla1/a_1223_1758# 0.02989f
+C622 xcla1/a_1591_2970# xcla1/a_1223_2986# 0.10575f
+C623 cout s7 1.2579f
+C624 xcla1/a_1299_2725# vdd 0.02683f
+C625 xcla0/a_1372_2725# gnd 0.04729f
+C626 xcla1/a_1210_448# s4 0.01512f
+C627 xcla1/a_1502_883# xcla1/a_1210_1972# 0.01477f
+C628 xcla1/a_1940_448# a5 0.15361f
+C629 xcla0/a_1210_1508# xcla0/a_1223_2218# 0.07315f
+C630 xcla1/a_1956_1084# gnd 0.04781f
+C631 xcla1/a_1372_3501# xgate/cg 1.50451f
+C632 gnd xcla0/a_1226_2447# 0.44865f
+C633 xcla0/a_1372_3936# xcla0/a_1223_2741# 0.01442f
+C634 xcla0/a_1226_3936# vdd 0.03325f
+C635 xgate/cg xcla1/a_1445_1742# 0.81896f
+C636 xcla1/a_1296_3525# xcla1/a_1223_230# 1.53875f
+C637 xcla0/a_1502_671# vdd 1.66189f
+C638 a2 xcla0/a_1296_1758# 0.02989f
+C639 s4 xcla1/a_1223_3740# 0.01512f
+C640 b1 xcla0/a_1296_1758# 0.04431f
+C641 xcla1/a_1502_1508# xcla1/a_1210_1508# 0.02989f
+C642 xcla0/a_1223_2986# xcla0/a_1810_2725# 0.12871f
+C643 s5 s6 1.32628f
+C644 xcla1/a_1502_1508# xgate/cg 1.09803f
+C645 xcla0/a_1223_3740# xcla0/a_1296_1758# 0.05803f
+C646 xcla1/a_1223_2741# a7 0.02989f
+C647 xcla1/a_1210_1508# xcla1/a_1445_3230# 0.52726f
+C648 xcla1/a_1648_883# vdd 0.04677f
+C649 xcla0/a_1296_3960# xcla0/a_1372_3936# 0.1933f
+C650 xcla0/a_1883_2725# xcla0/a_1223_2218# 0.16316f
+C651 vdd xcla0/a_1737_2970# 0.02805f
+C652 xcla0/a_1223_230# xcla0/a_1210_214# 1.27727f
+C653 vdd xcla0/a_1648_671# 0.07472f
+C654 xcla1/a_1940_448# vdd 0.04798f
+C655 xcla0/a_1210_2970# xcla0/a_1210_2725# 0.02784f
+C656 xcla0/a_1210_1508# xcla0/a_1223_2741# 0.02919f
+C657 xcla1/a_1210_2970# xcla1/a_1518_3230# 0.02774f
+C658 xcla1/a_1223_3952# s6 0.53962f
+C659 xcla0/a_1591_2202# vdd 0.02805f
+C660 xcla1/a_1502_1508# xcla1/a_1648_3501# 1.21175f
+C661 xcla0/a_1223_2986# gnd 0.30218f
+C662 xcla1/a_1223_2741# a6 0.02989f
+C663 xcla0/a_1810_2725# xcla0/a_1223_2218# 0.1906f
+C664 xcla1/a_1296_3525# xcla1/a_1210_448# 0.02954f
+C665 xcla0/a_1296_1758# xcla0/a_1210_1972# 0.02849f
+C666 cout xcla1/a_1210_2725# 0.66383f
+C667 s0 xcla0/a_1296_3525# 0.25343f
+C668 xcla0/a_1296_1758# xcla0/a_1210_2725# 0.01442f
+C669 xcla1/a_1210_214# a7 0.02989f
+C670 xcla0/a_1515_3258# xcla0/a_1210_2970# 0.02819f
+C671 xcla0/a_1210_1508# xcla0/a_1445_3230# 0.52726f
+C672 xcla0/a_1356_1084# vdd 0.07381f
+C673 xcla0/a_1210_2447# xcla0/a_1299_2447# 0.02805f
+C674 xcla0/a_1372_448# vdd 1.18457f
+C675 gnd xcla0/a_1223_1988# 0.21836f
+C676 xcla0/a_1664_1508# xcla0/a_1296_1758# 0.17524f
+C677 xcla1/a_1372_2725# xcla1/a_1223_2741# 0.14466f
+C678 xcla1/a_1226_2447# xcla1/a_1223_2471# 0.46129f
+C679 xcla1/a_1661_1758# xcla1/a_1210_1508# 0.01477f
+C680 gnd b3 0.69564f
+C681 xcla1/a_1210_448# xcla1/a_1296_1758# 0.05873f
+C682 xgate/cg b7 1.98551f
+C683 xcla0/a_1515_3258# xcla0/a_1296_1758# 0.01407f
+C684 xcla1/a_1210_2725# xcla1/a_1591_3230# 0.10575f
+C685 xgate/cg xcla1/a_1661_1758# 0.02814f
+C686 xcla1/a_1210_2970# xcla1/a_1445_3230# 0.02744f
+C687 xcla1/a_1296_3246# xcla1/a_1518_3230# 0.02714f
+C688 xcla1/a_1518_2202# xcla1/a_1296_1758# 0.02744f
+C689 xcla1/a_1810_2725# xcla1/a_1296_3246# 0.00478f
+C690 gnd xcla0/a_1210_448# 0.52008f
+C691 s1 xcla0/a_1210_448# 0.43608f
+C692 xcla1/a_1296_3960# s6 0.01512f
+C693 xcla0/a_1956_1742# xcla0/a_1210_1742# 0.12201f
+C694 xcla0/a_1210_2447# gnd 0.23364f
+C695 xcla1/a_1210_214# a6 0.02989f
+C696 xcla1/a_1296_3525# xcla1/a_1223_3740# 0.02954f
+C697 gnd xcla0/a_1223_2218# 1.75556f
+C698 cout xcla1/a_1515_3258# 0.29661f
+C699 vdd xcla0/a_1210_1274# 0.96107f
+C700 xcla1/a_1810_2447# vdd 0.02805f
+C701 xgate/cg b6 0.01442f
+C702 gnd a3 0.53445f
+C703 b5 xcla1/a_1372_448# 2.21568f
+C704 xcla1/a_1210_2447# xcla1/a_1223_2471# 1.65673f
+C705 xcla1/a_1223_2218# xcla1/a_1210_1084# 0.00478f
+C706 xcla1/a_1956_1508# xcla1/a_1223_1758# 1.48531f
+C707 xcla1/a_1223_3740# xcla1/a_1296_1758# 0.05803f
+C708 a5 vdd 2.44509f
+C709 xcla1/a_1210_2202# xcla1/a_1664_2202# 0.02805f
+C710 cout xcla1/a_1210_1972# 0.02989f
+C711 xcla1/a_1296_3246# xcla1/a_1445_3230# 0.02683f
+C712 xcla1/a_1518_2202# xcla1/a_1223_1758# 0.15554f
+C713 a1 xcla0/a_1210_214# 0.04431f
+C714 xcla0/a_1502_883# xcla0/a_1223_2986# 1.3121f
+C715 xcla1/a_1296_2471# gnd 1.37474f
+C716 mode gnd 0.88254f
+C717 s4 xcla1/a_1372_3936# 0.01512f
+C718 xcla0/a_1223_2986# xcla0/a_1223_1758# 0.10029f
+C719 xcla1/a_1664_448# b5 0.16793f
+C720 vdd xcla0/a_1721_883# 0.22811f
+C721 xcla1/a_1296_3960# xcla1/a_1210_1084# 0.26636f
+C722 xcla0/a_1226_3936# xcla0/a_1372_3936# 1.28872f
+C723 b7 xcla1/a_1356_1084# 1.59372f
+C724 xcla1/a_1223_3740# xcla1/a_1223_1758# 0.08863f
+C725 xcla0/a_1502_883# b3 0.03024f
+C726 xcla1/a_1356_24# vdd 0.07381f
+C727 xcla1/a_1296_3525# b4 1.52261f
+C728 xcla0/a_1956_1972# xcla0/a_1883_1972# 1.10474f
+C729 b3 xcla0/a_1223_1758# 0.03024f
+C730 gnd xcla0/a_1223_2741# 0.74328f
+C731 xcla0/a_1883_1742# xcla0/a_1223_1988# 0.00478f
+C732 xcla1/a_1210_1508# gnd 0.13628f
+C733 xgate/cg gnd 2.40458f
+C734 xcla1/a_1210_1274# xcla1/a_1223_2741# 0.01512f
+C735 xcla0/a_1502_883# xcla0/a_1223_2218# 0.03024f
+C736 xcla1/a_1429_214# vdd 0.24152f
+C737 c4 vdd 1.86255f
+C738 b4 xcla1/a_1296_1758# 1.26024f
+C739 xcla0/a_1223_2218# xcla0/a_1223_1758# 1.26973f
+C740 xcla0/a_1734_1758# xcla0/a_1223_1988# 0.2261f
+C741 xcla0/a_1445_3230# gnd 0.46877f
+C742 xcla1/a_1210_214# xcla1/a_1223_230# 1.27727f
+C743 vdd xcla1/a_1810_2970# 0.02805f
+C744 xcla0/a_1210_2202# xcla0/a_1591_2202# 0.02805f
+C745 xcla0/a_1223_2471# xcla0/a_1210_1274# 0.01407f
+C746 xcla0/a_1502_883# a3 0.02989f
+C747 xcla1/a_1210_2447# xcla1/a_1226_2447# 0.02805f
+C748 a3 xcla0/a_1223_1758# 0.02989f
+C749 xcla0/a_1591_2970# gnd 0.64973f
+C750 xcla0/a_1223_2986# cin 0.05703f
+C751 xcla1/a_1648_3501# gnd 0.07549f
+C752 xcla0/a_1502_1508# vdd 0.43221f
+C753 c4 xcla0/a_1502_1508# 0.02989f
+C754 xcla0/a_1223_2986# xcla0/a_1299_2725# 0.5779f
+C755 xcla1/a_1518_1972# xcla1/a_1223_2218# 0.1906f
+C756 xcla0/a_1296_3960# gnd 1.3477f
+C757 xcla0/a_1296_3960# s1 0.01512f
+C758 xcla1/a_1664_1508# xcla1/a_1296_1758# 0.17524f
+C759 xgate/a_121_173# gnd 0.33017f
+C760 xcla0/a_1940_448# a1 0.15361f
+C761 vdd xcla1/a_1648_671# 0.07472f
+C762 xcla1/a_1223_1290# xcla1/a_1296_3960# 1.25541f
+C763 s4 s5 1.43762f
+C764 xcla0/a_1502_448# b1 0.20848f
+C765 xcla1/a_1296_3525# xcla1/a_1372_3936# 0.02954f
+C766 vdd xcla1/a_1737_2970# 0.02805f
+C767 a2 xcla0/a_1296_3525# 0.02989f
+C768 cin b3 1.91486f
+C769 a7 xcla1/a_1956_1084# 0.12931f
+C770 gnd xcla1/a_1210_2970# 0.24481f
+C771 xcla1/a_1737_2970# xcla1/a_1810_2970# 0.72409f
+C772 b1 xcla0/a_1296_3525# 0.04466f
+C773 xcla1/a_1210_3724# xcla1/a_1356_3724# 0.1724f
+C774 xcla1/a_1356_1508# vdd 0.07062f
+C775 cin xcla0/a_1210_448# 0.08898f
+C776 xcla0/a_1502_883# xcla0/a_1223_2741# 0.03024f
+C777 xcla1/a_1372_3936# xcla1/a_1296_1758# 0.01407f
+C778 cin xcla0/a_1223_2218# 0.07145f
+C779 xcla0/a_1223_3740# xcla0/a_1296_3525# 0.02954f
+C780 gnd xcla1/a_1356_1084# 1.27502f
+C781 xcla1/a_1956_1508# xcla1/a_1210_214# 0.23744f
+C782 xcla1/a_1223_2741# xcla1/a_1223_3740# 0.04502f
+C783 xcla1/a_1210_448# xcla1/a_1210_214# 0.04537f
+C784 xcla0/a_1299_2725# xcla0/a_1223_2218# 0.15198f
+C785 xcla0/a_1223_2741# xcla0/a_1223_1758# 0.04502f
+C786 xcla0/a_1210_24# vdd 0.10246f
+C787 xcla1/a_1296_2471# xcla1/a_1369_2471# 1.09511f
+C788 xcla1/a_1223_1988# xcla1/a_1883_1742# 0.00478f
+C789 xcla0/a_1664_3230# xcla0/a_1223_3517# 0.60198f
+C790 gnd xcla1/a_1296_3246# 0.15854f
+C791 xcla0/a_1223_2471# vdd 0.2568f
+C792 xcla0/a_1591_3230# vdd 0.02774f
+C793 xcla1/a_1210_3724# xcla1/a_1210_1972# 0.13512f
+C794 xcla1/a_1223_3740# xcla1/a_1356_3724# 0.15941f
+C795 xcla1/a_1210_448# xcla1/a_1210_1972# 0.01512f
+C796 xcla1/a_1372_3936# s7 0.02884f
+C797 xcla0/a_1210_1972# xcla0/a_1296_3525# 0.02954f
+C798 b0 vdd 0.48358f
+C799 xcla1/a_1372_3936# xcla1/a_1223_1758# 0.02849f
+C800 xcla1/a_1210_1742# xcla1/a_1223_1988# 0.16184f
+C801 a2 xcla0/a_1210_883# 1.3866f
+C802 xcla0/a_1591_2970# xcla0/a_1223_1758# 0.02744f
+C803 xcla0/a_1502_883# xcla0/a_1296_3960# 0.03024f
+C804 xcla1/a_1296_3960# s4 0.01512f
+C805 xcla1/a_1210_214# xcla1/a_1223_3740# 0.04466f
+C806 xcla0/a_1296_3960# xcla0/a_1223_1758# 0.08827f
+C807 xcla1/a_1223_1988# xcla1/a_1210_1972# 0.78148f
+C808 xcla0/a_1223_2471# xcla0/a_1502_1508# 0.03024f
+C809 xgate/cg xcla1/a_1369_2471# 0.01477f
+C810 xcla0/a_1210_214# xcla0/a_1296_1758# 0.0725f
+C811 xcla1/a_1299_2725# gnd 0.44444f
+C812 xcla0/a_1223_3740# xcla0/a_1210_883# 0.00478f
+C813 xcla1/a_1502_883# xcla1/a_1210_1508# 0.01477f
+C814 b6 xcla1/a_1648_883# 0.15615f
+C815 xcla1/a_1223_3740# xcla1/a_1210_1972# 0.1703f
+C816 xcla1/a_1210_2202# xcla1/a_1296_2471# 0.04291f
+C817 cin xcla0/a_1223_2741# 0.04431f
+C818 xcla1/a_1226_3936# s7 0.04186f
+C819 xgate/cg xcla1/a_1502_883# 0.04431f
+C820 xcla0/a_1223_2741# xcla0/a_1299_2725# 0.02744f
+C821 xcla1/a_1210_448# xcla1/a_1223_464# 1.3185f
+C822 xcla0/a_1956_1972# gnd 0.04759f
+C823 a0 vdd 2.32019f
+C824 xcla0/a_1210_1742# xcla0/a_1296_1758# 0.13287f
+C825 xcla0/a_1210_2202# vdd 0.39042f
+C826 xcla0/a_1210_1508# xcla0/a_1210_1274# 0.93062f
+C827 b0 xcla0/a_1956_24# 0.20329f
+C828 xcla0/a_1226_3936# gnd 0.19251f
+C829 xcla1/a_1372_3501# vdd 0.40928f
+C830 xcla1/a_1445_1742# vdd 0.02774f
+C831 xcla0/a_1502_671# gnd 0.07465f
+C832 vdd xcla1/a_1518_3230# 0.02714f
+C833 mode xgate/a_121_24# 0.38275f
+C834 c4 xcla0/a_1372_3936# 0.02919f
+C835 xcla0/a_1372_3936# vdd 1.5589f
+C836 xcla0/a_1664_448# xcla0/a_1223_2741# 1.32607f
+C837 xcla0/a_1591_2970# cin 0.64343f
+C838 xcla1/a_1210_214# b4 0.01512f
+C839 a1 xcla0/a_1296_1758# 0.04396f
+C840 xgate/cg xcla1/a_1210_2202# 0.15943f
+C841 xcla1/a_1883_2725# xcla1/a_1223_1758# 0.22506f
+C842 xcla0/a_1296_3960# cin 0.08898f
+C843 b0 xcla0/a_1210_24# 0.17179f
+C844 xcla0/a_1664_3230# xcla0/a_1210_2970# 0.16825f
+C845 xcla0/a_1661_1758# xcla0/a_1223_2986# 1.44276f
+C846 xcla1/a_1223_1758# xcla1/a_1502_671# 0.00478f
+C847 xcla1/a_1296_1758# xcla1/a_1223_2218# 0.07075f
+C848 a0 xcla0/a_1956_24# 0.12931f
+C849 xcla1/a_1502_1508# vdd 0.43221f
+C850 xcla0/a_1372_3936# xcla0/a_1502_1508# 0.01477f
+C851 xcla1/a_1648_883# gnd 0.02866f
+C852 s2 xcla0/a_1356_3724# 0.02744f
+C853 xcla1/a_1296_3525# xcla1/a_1296_3960# 0.02954f
+C854 xcla0/a_1661_1758# xcla0/a_1223_1988# 1.53119f
+C855 vdd xcla1/a_1445_3230# 0.02683f
+C856 xcla1/a_1223_2741# xcla1/a_1372_3936# 0.01442f
+C857 gnd xcla0/a_1737_2970# 0.04838f
+C858 xgate/cg xgate/a_121_24# 0.14185f
+C859 b4 xcla1/a_1210_24# 0.17179f
+C860 xcla1/a_1883_1972# xcla1/a_1223_1758# 0.22506f
+C861 vdd xcla0/a_1210_3724# 0.10246f
+C862 gnd xcla0/a_1648_671# 0.06146f
+C863 xcla1/a_1664_1508# xcla1/a_1210_214# 1.07078f
+C864 b2 b3 2.22183f
+C865 xcla0/a_1296_1758# xcla0/a_1664_2202# 0.1402f
+C866 xcla1/a_1223_3952# s7 0.50032f
+C867 xcla0/a_1591_2202# gnd 0.84237f
+C868 a0 xcla0/a_1210_24# 1.78457f
+C869 xcla1/a_1296_3960# xcla1/a_1296_1758# 0.05803f
+C870 b2 xcla0/a_1210_448# 0.02989f
+C871 c4 xcla0/a_1210_1508# 1.69796f
+C872 xcla0/a_1210_1508# vdd 0.35581f
+C873 xcla1/a_1223_1758# xcla1/a_1223_2218# 1.26973f
+C874 xcla1/a_1296_1758# xcla1/a_1223_2986# 0.05632f
+C875 xcla1/a_1734_1758# xcla1/a_1296_1758# 0.01442f
+C876 xcla0/a_1210_2202# xcla0/a_1223_2471# 0.04361f
+C877 xcla0/a_1369_2471# xcla0/a_1296_2471# 1.09511f
+C878 xcla0/a_1956_1972# xcla0/a_1223_1758# 0.19762f
+C879 xcla0/a_1356_1084# gnd 1.27502f
+C880 xcla0/a_1372_448# gnd 0.08834f
+C881 xcla1/a_1956_1742# gnd 0.0479f
+C882 xcla1/a_1372_3936# xcla1/a_1515_3258# 0.56193f
+C883 xcla1/a_1210_214# xcla1/a_1372_3936# 0.01442f
+C884 xgate/a_121_173# xgate/a_121_24# 0.2213f
+C885 a0 b0 0.20075f
+C886 xcla1/a_1883_1972# xcla1/a_1956_1972# 1.10474f
+C887 xcla0/a_1210_2202# xcla0/a_1372_2447# 0.70794f
+C888 xgate/cg a7 0.01442f
+C889 xcla1/a_1518_1742# xcla1/a_1296_1758# 0.12871f
+C890 xcla0/a_1502_671# xcla0/a_1223_1758# 0.00478f
+C891 xcla1/a_1502_1508# xcla1/a_1356_1508# 0.01342f
+C892 b2 a3 0.02919f
+C893 xcla0/a_1372_883# vdd 0.02714f
+C894 xcla1/a_1296_3960# s7 0.25343f
+C895 b7 vdd 0.49776f
+C896 xcla0/a_1210_1508# xcla0/a_1502_1508# 0.02989f
+C897 xcla1/a_1661_1758# vdd 0.23025f
+C898 xcla1/a_1296_3960# xcla1/a_1223_1758# 0.08827f
+C899 xcla1/a_1210_2447# xcla1/a_1372_2447# 0.02805f
+C900 xcla1/a_1372_3936# xcla1/a_1210_1972# 0.01477f
+C901 xcla1/a_1223_1758# xcla1/a_1223_2986# 0.10029f
+C902 xcla1/a_1734_1758# xcla1/a_1223_1758# 1.7494f
+C903 gnd xcla0/a_1210_1274# 0.1884f
+C904 xcla0/a_1296_2471# xcla0/a_1518_1972# 0.00478f
+C905 xcla0/a_1210_2725# xcla0/a_1296_3246# 0.02784f
+C906 xcla1/a_1810_2447# gnd 0.0475f
+C907 xgate/cg a6 0.01442f
+C908 cout xcla1/a_1210_1508# 1.69796f
+C909 xcla0/a_1210_448# xcla0/a_1223_464# 1.3185f
+C910 b6 vdd 2.19142f
+C911 a5 gnd 3.20383f
+C912 xgate/cg cout 0.02954f
+C913 xcla0/a_1737_2970# xcla0/a_1223_1758# 0.1402f
+C914 xcla0/a_1518_3230# xcla0/a_1210_2725# 0.13288f
+C915 xcla0/a_1515_3258# xcla0/a_1296_3246# 0.02788f
+C916 xcla0/a_1661_1758# xcla0/a_1223_2741# 1.71611f
+C917 b2 xcla0/a_1223_2741# 0.02989f
+C918 xcla0/a_1956_1084# b3 0.20329f
+C919 xcla0/a_1810_2970# xcla0/a_1737_2970# 0.72409f
+C920 xcla0/a_1591_2202# xcla0/a_1223_1758# 0.12871f
+C921 xcla0/a_1210_2202# xcla0/a_1372_3936# 0.53299f
+C922 xcla0/a_1223_230# xcla0/a_1296_3525# 1.53875f
+C923 gnd xcla0/a_1721_883# 0.29966f
+C924 xcla1/a_1210_214# xcla1/a_1883_2725# 0.02805f
+C925 xcla0/a_1210_1508# xcla0/a_1223_2471# 0.73542f
+C926 xcla0/a_1518_3230# xcla0/a_1515_3258# 0.62086f
+C927 xcla0/a_1518_1742# xcla0/a_1210_1742# 0.02805f
+C928 xcla1/a_1210_883# vdd 0.24343f
+C929 a7 xcla1/a_1356_1084# 0.18328f
+C930 b6 xcla1/a_1648_671# 1.91871f
+C931 xcla1/a_1296_3525# a4 0.30384f
+C932 xcla1/a_1210_2725# xcla1/a_1223_2218# 1.38215f
+C933 xcla1/a_1210_2970# xcla1/a_1664_3230# 0.16825f
+C934 xcla1/a_1223_2741# xcla1/a_1223_2218# 1.15652f
+C935 xcla0/a_1223_3740# s2 0.275f
+C936 xcla1/a_1356_24# gnd 1.55835f
+C937 xcla0/a_1210_2970# xcla0/a_1296_1758# 0.15714f
+C938 xcla1/a_1296_2471# xcla1/a_1299_2447# 0.55489f
+C939 xcla1/a_1502_883# xcla1/a_1648_883# 1.08662f
+C940 xcla1/a_1210_214# xcla1/a_1883_1972# 1.14237f
+C941 xcla0/a_1956_1084# a3 0.12931f
+C942 s5 xcla1/a_1210_1972# 0.01477f
+C943 cout xcla1/a_1210_2970# 0.17226f
+C944 xcla1/a_1429_214# gnd 0.27395f
+C945 gnd vdd 34.96456f
+C946 xcla0/a_1356_1274# b3 0.153f
+C947 s1 vdd 0.09017f
+C948 c4 gnd 0.10601f
+C949 s1 c4 0.01477f
+C950 gnd xcla1/a_1810_2970# 0.04838f
+C951 cin xcla0/a_1737_2970# 0.02805f
+C952 xcla0/a_1502_883# xcla0/a_1210_1274# 0.01512f
+C953 xcla1/a_1223_2741# xcla1/a_1296_3960# 0.04466f
+C954 xcla0/a_1223_1290# b3 0.21762f
+C955 s2 xcla0/a_1210_1972# 1.00408f
+C956 xcla1/a_1210_214# xcla1/a_1223_2218# 0.07241f
+C957 xcla1/a_1515_3258# xcla1/a_1223_2218# 0.04326f
+C958 xcla1/a_1210_2970# xcla1/a_1591_3230# 0.02805f
+C959 xcla1/a_1296_3246# xcla1/a_1664_3230# 0.12871f
+C960 xcla1/a_1210_2725# xcla1/a_1223_2986# 0.40494f
+C961 xcla1/a_1223_2741# xcla1/a_1223_2986# 0.05803f
+C962 xcla1/a_1296_3525# b5 0.04466f
+C963 xcla0/a_1591_2202# cin 0.02805f
+C964 xcla0/a_1502_1508# gnd 0.41764f
+C965 s1 xcla0/a_1502_1508# 1.38758f
+C966 cout xcla1/a_1296_3246# 0.17226f
+C967 xcla1/a_1223_2471# xcla1/a_1296_1758# 0.04185f
+C968 xcla1/a_1210_1972# xcla1/a_1223_2218# 0.07315f
+C969 gnd xcla1/a_1648_671# 0.06146f
+C970 xcla0/a_1502_448# a1 0.39399f
+C971 xcla0/a_1356_1274# a3 1.02241f
+C972 xcla1/a_1591_2202# xcla1/a_1296_1758# 0.16764f
+C973 xcla1/a_1372_2725# xcla1/a_1296_3246# 0.45983f
+C974 b5 xcla1/a_1296_1758# 0.04431f
+C975 gnd xcla1/a_1737_2970# 0.04838f
+C976 xcla1/a_1734_1758# xcla1/a_1883_1742# 1.41443f
+C977 xcla0/a_1223_1290# a3 0.29948f
+C978 xcla0/a_1372_3936# xcla0/a_1210_1508# 0.02919f
+C979 xcla1/a_1210_214# xcla1/a_1296_3960# 0.04466f
+C980 xcla1/a_1210_1274# xcla1/a_1210_1508# 0.93062f
+C981 xcla0/a_1956_24# gnd 0.04781f
+C982 a1 xcla0/a_1296_3525# 0.04431f
+C983 xcla1/a_1210_214# xcla1/a_1223_2986# 0.05803f
+C984 xcla1/a_1210_214# xcla1/a_1734_1758# 0.25147f
+C985 xcla1/a_1515_3258# xcla1/a_1223_2986# 1.40479f
+C986 xcla1/a_1296_3246# xcla1/a_1591_3230# 0.15554f
+C987 xcla1/a_1356_1508# gnd 0.91603f
+C988 s0 xcla0/a_1210_448# 0.01512f
+C989 xcla0/a_1296_2471# xcla0/a_1226_2447# 0.11723f
+C990 xcla1/a_1210_1742# xcla1/a_1734_1758# 0.02744f
+C991 xcla1/a_1223_2471# xcla1/a_1223_1758# 0.05698f
+C992 xcla1/a_1810_2447# xcla1/a_1502_883# 1.21331f
+C993 vdd xcla0/a_1372_3501# 0.40928f
+C994 xcla1/a_1210_1972# xcla1/a_1223_2986# 0.04431f
+C995 xcla1/a_1591_2202# xcla1/a_1223_1758# 0.12871f
+C996 xcla0/a_1210_24# gnd 0.11642f
+C997 b5 xcla1/a_1223_1758# 0.88692f
+C998 xcla0/a_1502_883# vdd 0.60036f
+C999 xcla1/a_1502_3501# xcla1/a_1648_3501# 0.25279f
+C1000 xcla1/a_1210_1742# xcla1/a_1518_1742# 0.02805f
+C1001 xcla0/a_1591_3230# gnd 0.04838f
+C1002 vdd xcla0/a_1223_1758# 4.54359f
+C1003 xcla0/a_1223_2471# gnd 0.11831f
+C1004 xgate/cg xcla1/a_1210_448# 0.08898f
+C1005 xgate/cg xcla1/a_1518_2202# 0.76268f
+C1006 xcla1/a_1502_1508# xcla1/a_1661_1758# 0.01512f
+C1007 xcla0/a_1502_3501# xcla0/a_1648_3501# 0.25279f
+C1008 xcla0/a_1810_2970# vdd 0.02805f
+C1009 b0 gnd 0.69564f
+C1010 b5 xcla1/a_1210_671# 0.27397f
+C1011 c4 xcla0/a_1810_2970# 0.79373f
+C1012 xcla0/a_1502_883# xcla0/a_1502_1508# 0.01477f
+C1013 gnd xcla0/a_1372_2447# 0.04768f
+C1014 xcla1/a_1210_214# xcla1/a_1356_214# 0.00478f
+C1015 a5 xcla1/a_1502_448# 0.39399f
+C1016 xcla1/a_1296_1758# xcla1/a_1664_2970# 0.02744f
+C1017 xcla0/a_1296_3525# xcla0/a_1223_3517# 1.34285f
+C1018 xcla0/a_1502_1508# xcla0/a_1223_1758# 0.08827f
+C1019 xcla0/a_1734_1758# vdd 0.22696f
+C1020 xcla1/a_1210_448# xcla1/a_1648_3501# 0.97087f
+C1021 xcla1/a_1369_2471# vdd 0.2622f
+C1022 xgate/cg xcla1/a_1223_3740# 0.08898f
+C1023 a6 xcla1/a_1648_883# 0.13288f
+C1024 xcla0/a_1502_671# b2 0.24009f
+C1025 xcla0/a_1296_3960# xcla0/a_1223_1290# 1.25541f
+C1026 a0 gnd 0.52003f
+C1027 xcla0/a_1210_2202# gnd 0.27641f
+C1028 xcla1/a_1502_883# vdd 0.60036f
+C1029 xcla0/a_1223_2986# xcla0/a_1810_2447# 0.28277f
+C1030 xcla1/a_1296_1758# xcla1/a_1591_2970# 0.02744f
+C1031 xcla1/a_1372_3501# gnd 0.09021f
+C1032 xcla1/a_1223_1758# xcla1/a_1664_2970# 0.16764f
+C1033 vdd cin 1.02643f
+C1034 c4 cin 0.02954f
+C1035 vdd xcla0/a_1299_2725# 0.02683f
+C1036 xcla1/a_1445_1742# gnd 0.82509f
+C1037 gnd xcla1/a_1518_3230# 0.04807f
+C1038 xcla1/a_1810_2725# gnd 0.04738f
+C1039 xcla0/a_1372_3936# gnd 0.36406f
+C1040 s1 xcla0/a_1372_3936# 0.01477f
+C1041 xcla1/a_1223_2741# xcla1/a_1223_2471# 1.2489f
+C1042 xcla0/a_1210_214# xcla0/a_1296_3246# 0.23788f
+C1043 xcla0/a_1502_883# xcla0/a_1223_2471# 1.89084f
+C1044 xcla0/a_1210_2447# xcla0/a_1296_2471# 0.27453f
+C1045 b2 xcla0/a_1648_671# 1.91871f
+C1046 xcla1/a_1223_2741# b5 0.04221f
+C1047 xcla1/a_1210_214# a4 0.01512f
+C1048 xcla0/a_1223_2471# xcla0/a_1223_1758# 0.05698f
+C1049 xcla0/a_1518_1742# xcla0/a_1296_1758# 0.12871f
+C1050 xcla0/a_1296_2471# xcla0/a_1223_2218# 1.07437f
+C1051 xcla1/a_1502_448# vdd 0.28683f
+C1052 xcla0/a_1296_3960# s0 0.01512f
+C1053 xcla0/a_1956_1508# xcla0/a_1210_214# 0.23744f
+C1054 xcla0/a_1356_214# xcla0/a_1210_214# 0.00478f
+C1055 xcla0/a_1502_1508# cin 1.09803f
+C1056 xcla0/a_1296_1758# xcla0/a_1664_2970# 0.02744f
+C1057 xcla1/a_1210_2202# vdd 0.39042f
+C1058 gnd xcla0/a_1883_1972# 0.04759f
+C1059 b7 b6 3.24132f
+C1060 xcla0/a_1664_448# vdd 0.02805f
+C1061 xcla1/a_1502_1508# gnd 0.41764f
+C1062 xcla1/a_1223_1758# xcla1/a_1591_2970# 0.02744f
+C1063 xgate/cg b4 0.01442f
+C1064 a4 xcla1/a_1210_24# 1.78457f
+C1065 gnd xcla1/a_1445_3230# 0.46877f
+C1066 xcla0/a_1518_2202# xcla0/a_1296_1758# 0.02744f
+C1067 gnd xcla0/a_1210_3724# 0.11673f
+C1068 xgate/a_121_24# vdd 0.19772f
+C1069 c4 xgate/a_121_24# 0.04291f
+C1070 xcla1/a_1210_214# xcla1/a_1223_2471# 0.02884f
+C1071 vdd xcla1/a_1429_1274# 0.24152f
+C1072 xcla1/a_1210_214# b5 0.04466f
+C1073 a6 a5 3.46662f
+C1074 a2 xcla0/a_1210_448# 0.02989f
+C1075 xcla0/a_1210_1508# gnd 0.13628f
+C1076 xgate/cg xcla1/a_1664_1508# 0.21478f
+C1077 xcla0/a_1210_2202# xcla0/a_1223_1758# 0.15908f
+C1078 xcla1/a_1223_2471# xcla1/a_1210_1972# 0.02954f
+C1079 b1 xcla0/a_1210_448# 0.05628f
+C1080 xcla0/a_1223_3740# b3 0.03024f
+C1081 xcla0/a_1661_1758# xcla0/a_1210_1274# 0.01407f
+C1082 xcla0/a_1223_2471# cin 0.04256f
+C1083 xcla0/a_1369_2471# xcla0/a_1210_214# 0.2261f
+C1084 xcla0/a_1223_2986# xcla0/a_1210_1972# 0.04431f
+C1085 xcla0/a_1810_2725# xcla0/a_1883_2725# 0.8567f
+C1086 xcla0/a_1296_2471# xcla0/a_1223_2741# 0.17951f
+C1087 xcla0/a_1223_3740# xcla0/a_1210_448# 0.01512f
+C1088 xcla0/a_1502_883# xcla0/a_1372_3936# 0.01442f
+C1089 xcla0/a_1664_3230# xcla0/a_1296_3246# 0.12871f
+C1090 xcla0/a_1223_2986# xcla0/a_1210_2725# 0.40494f
+C1091 xcla1/a_1210_1508# xcla1/a_1372_3936# 0.02919f
+C1092 a2 a3 2.2037f
+C1093 xcla0/a_1372_883# gnd 0.99672f
+C1094 b7 gnd 0.70983f
+C1095 a7 vdd 2.34845f
+C1096 b6 xcla1/a_1210_883# 0.14435f
+C1097 xcla0/a_1372_3936# xcla0/a_1223_1758# 0.02849f
+C1098 xcla1/a_1661_1758# gnd 0.11656f
+C1099 xcla0/a_1210_1972# xcla0/a_1223_1988# 0.78148f
+C1100 xgate/cg xcla1/a_1372_3936# 0.04431f
+C1101 b1 a3 0.02884f
+C1102 xcla0/a_1372_448# xcla0/a_1223_464# 0.22952f
+C1103 xcla0/a_1223_2986# xcla0/a_1515_3258# 1.40479f
+C1104 xcla0/a_1223_3740# a3 0.02989f
+C1105 vdd xcla1/a_1664_3230# 0.02805f
+C1106 xcla0/a_1883_1972# xcla0/a_1223_1758# 0.22506f
+C1107 b2 xcla0/a_1721_883# 0.33363f
+C1108 xcla0/a_1210_1972# xcla0/a_1210_448# 0.01512f
+C1109 a6 vdd 2.29744f
+C1110 b5 xcla1/a_1223_464# 1.28072f
+C1111 b6 gnd 0.74341f
+C1112 gnd xcla0/a_1883_2725# 0.04768f
+C1113 xcla0/a_1210_1972# xcla0/a_1223_2218# 0.07315f
+C1114 cout vdd 1.01617f
+C1115 xcla0/a_1210_2202# cin 0.15943f
+C1116 xcla0/a_1210_2725# xcla0/a_1223_2218# 1.38215f
+C1117 cout xcla1/a_1810_2970# 0.79373f
+C1118 xcla1/a_1372_2725# vdd 0.02714f
+C1119 a2 xcla0/a_1223_2741# 0.02989f
+C1120 xcla0/a_1502_883# xcla0/a_1210_1508# 0.01477f
+C1121 xcla0/a_1810_2725# gnd 0.04738f
+C1122 b1 xcla0/a_1223_2741# 0.04221f
+C1123 xcla1/a_1223_2741# xcla1/a_1664_448# 1.32607f
+C1124 xcla0/a_1210_1508# xcla0/a_1223_1758# 0.08687f
+C1125 xcla0/a_1515_3258# xcla0/a_1223_2218# 0.04326f
+C1126 xcla0/a_1661_1758# vdd 0.23025f
+C1127 vdd xcla1/a_1591_3230# 0.02774f
+C1128 xcla1/a_1210_883# gnd 0.20398f
+C1129 b2 vdd 2.17723f
+C1130 xcla0/a_1372_3936# cin 0.04431f
+C1131 xcla0/a_1223_3740# xcla0/a_1223_2741# 0.04502f
+C1132 a6 xcla1/a_1648_671# 1.71867f
+C1133 s7 s6 1.23118f
+C1134 gnd xcla0/a_1299_2447# 0.04768f
+C1135 xcla1/a_1502_1508# xcla1/a_1502_883# 0.01477f
+C1136 xcla0/a_1210_671# vdd 0.19325f
+C1137 xcla0/a_1661_1758# xcla0/a_1502_1508# 0.01512f
+C1138 xcla1/a_1591_2202# xcla1/a_1664_2202# 0.78419f
+C1139 xcla1/a_1296_2471# xcla1/a_1223_2218# 1.07437f
+C1140 xcla1/a_1721_883# xcla1/a_1648_883# 1.24564f
+C1141 s1 gnd 0.07631f
+C1142 xcla0/a_1210_1972# xcla0/a_1223_2741# 0.02919f
+C1143 xcla0/a_1210_2725# xcla0/a_1223_2741# 0.49704f
+C1144 xcla0/a_1296_3960# xcla0/a_1223_3740# 0.01477f
+C1145 s5 xcla1/a_1648_3501# 0.02744f
+C1146 xcla0/a_1883_2725# xcla0/a_1223_1758# 0.22506f
+C1147 xcla1/a_1223_230# vdd 1.2601f
+C1148 xcla1/a_1210_1508# xcla1/a_1223_2218# 0.07315f
+C1149 vdd xcla0/a_1223_464# 0.07411f
+C1150 xcla0/a_1210_1508# cin 0.05803f
+C1151 xcla0/a_1356_1274# xcla0/a_1210_1274# 0.00478f
+C1152 xcla1/a_1210_448# a5 0.26715f
+C1153 xcla0/a_1210_1274# xcla0/a_1223_1290# 0.99394f
+C1154 xcla0/a_1515_3258# xcla0/a_1223_2741# 0.01442f
+C1155 xcla0/a_1445_3230# xcla0/a_1210_2725# 0.02744f
+C1156 xcla0/a_1210_2970# xcla0/a_1296_3246# 0.66507f
+C1157 xgate/cg xcla1/a_1223_2218# 0.07145f
+C1158 xcla1/a_1223_464# xcla1/a_1372_448# 0.22952f
+C1159 b7 xcla1/a_1502_883# 0.03024f
+C1160 xcla0/a_1810_2725# xcla0/a_1223_1758# 0.02805f
+C1161 xcla1/a_1661_1758# xcla1/a_1502_883# 0.01442f
+C1162 xcla0/a_1296_1758# xcla0/a_1296_3246# 0.01442f
+C1163 xcla0/a_1515_3258# xcla0/a_1445_3230# 0.16316f
+C1164 xcla0/a_1518_3230# xcla0/a_1210_2970# 0.02774f
+C1165 xcla0/a_1661_1758# xcla0/a_1223_2471# 0.34539f
+C1166 xcla1/a_1210_1274# vdd 0.96107f
+C1167 xcla1/a_1956_2725# gnd 0.04768f
+C1168 xcla1/a_1502_3501# vdd 0.08844f
+C1169 xcla1/a_1210_1508# xcla1/a_1223_2986# 0.04431f
+C1170 xgate/cg xcla1/a_1296_3960# 0.08898f
+C1171 xgate/cg xcla1/a_1223_2986# 0.05703f
+C1172 gnd xcla0/a_1372_3501# 0.09021f
+C1173 xgate/cg xcla1/a_1734_1758# 0.01477f
+C1174 b6 xcla1/a_1502_883# 0.02805f
+C1175 xcla0/a_1502_883# gnd 1.6515f
+C1176 xcla1/a_1223_3517# s4 0.56329f
+C1177 gnd xcla0/a_1223_1758# 0.4361f
+C1178 xcla1/a_1210_2970# xcla1/a_1223_2218# 0.15714f
+C1179 xgate/cg xcla1/a_1518_1742# 0.16825f
+C1180 xcla1/a_1210_3724# vdd 0.10246f
+C1181 vdd xcla0/a_1356_1508# 0.07062f
+C1182 xcla1/a_1210_448# vdd 0.51773f
+C1183 xcla1/a_1356_3724# s6 0.02744f
+C1184 xcla0/a_1883_1742# gnd 0.04759f
+C1185 xcla0/a_1810_2970# gnd 0.04838f
+C1186 xcla1/a_1518_2202# vdd 0.02774f
+C1187 xcla0/a_1356_1274# vdd 0.04707f
+C1188 xcla1/a_1502_883# xcla1/a_1210_883# 0.27427f
+C1189 xcla1/a_1210_2447# xcla1/a_1664_2202# 0.84334f
+C1190 vdd xcla0/a_1223_1290# 0.97676f
+C1191 b7 xcla1/a_1429_1274# 1.3759f
+C1192 xcla1/a_1223_1988# vdd 0.81155f
+C1193 xcla0/a_1734_1758# gnd 0.11728f
+C1194 xcla1/a_1296_3525# s4 0.25343f
+C1195 xcla0/a_1369_2471# xcla0/a_1296_1758# 0.01442f
+C1196 xcla0/a_1502_1508# xcla0/a_1356_1508# 0.01342f
+C1197 xcla1/a_1369_2471# gnd 0.13179f
+C1198 xcla1/a_1518_3230# xcla1/a_1591_3230# 0.48368f
+C1199 xcla1/a_1296_3246# xcla1/a_1223_2218# 0.27005f
+C1200 xcla1/a_1210_2970# xcla1/a_1223_2986# 0.80941f
+C1201 xcla0/a_1502_671# a2 1.9415f
+C1202 xcla1/a_1502_1508# cout 0.02989f
+C1203 xcla1/a_1223_3740# vdd 1.69978f
+C1204 xcla1/a_1210_1972# s6 1.00408f
+C1205 a5 b4 0.04466f
+C1206 xcla1/a_1296_3960# xcla1/a_1356_1084# 0.05488f
+C1207 xcla1/a_1502_883# gnd 1.6515f
+C1208 xcla0/a_1210_214# xcla0/a_1223_2986# 0.05803f
+C1209 vdd s0 0.0481f
+C1210 xcla0/a_1502_671# xcla0/a_1223_3740# 0.40325f
+C1211 c4 s0 0.01477f
+C1212 gnd cin 2.323f
+C1213 xcla1/a_1721_883# vdd 0.22811f
+C1214 gnd xcla0/a_1299_2725# 0.44444f
+C1215 xcla0/a_1445_1742# vdd 0.02774f
+C1216 xcla0/a_1648_3501# xcla0/a_1210_448# 0.97087f
+C1217 a7 b7 0.2004f
+C1218 xcla1/a_1299_2725# xcla1/a_1223_2218# 0.15198f
+C1219 xcla1/a_1296_3246# xcla1/a_1223_2986# 0.36406f
+C1220 xcla0/a_1502_883# xcla0/a_1223_1758# 0.05908f
+C1221 xcla1/a_1296_3525# xcla1/a_1223_3517# 1.34285f
+C1222 xcla0/a_1210_214# b3 0.03024f
+C1223 xcla1/a_1223_3740# xcla1/a_1648_671# 0.05579f
+C1224 a2 xcla0/a_1648_671# 1.71867f
+C1225 xcla1/a_1502_448# gnd 0.26313f
+C1226 xcla0/a_1210_1742# xcla0/a_1223_1988# 0.16184f
+C1227 xcla0/a_1502_1508# s0 0.01512f
+C1228 xcla1/a_1356_24# b4 1.87705f
+C1229 xcla1/a_1210_2202# gnd 0.27641f
+C1230 xcla0/a_1210_214# xcla0/a_1210_448# 0.04537f
+C1231 xcla1/a_1296_2471# xcla1/a_1223_2471# 1.04646f
+C1232 a7 b6 0.02919f
+C1233 xcla0/a_1664_448# gnd 0.04659f
+C1234 xcla0/a_1210_214# xcla0/a_1223_2218# 0.07241f
+C1235 xcla0/a_1661_1758# xcla0/a_1210_1508# 0.01477f
+C1236 xgate/cg a4 0.1507f
+C1237 xcla0/a_1223_3740# xcla0/a_1648_671# 0.05579f
+C1238 b4 xcla1/a_1429_214# 1.65924f
+C1239 b4 vdd 0.49776f
+C1240 xcla0/a_1734_1758# xcla0/a_1223_1758# 1.7494f
+C1241 xgate/a_121_24# gnd 0.51129f
+C1242 xcla1/a_1299_2725# xcla1/a_1223_2986# 0.5779f
+C1243 xcla0/a_1210_214# a3 0.02989f
+C1244 vdd xcla0/a_1356_3724# 0.07381f
+C1245 gnd xcla1/a_1429_1274# 0.27395f
+C1246 xcla1/a_1372_3501# xcla1/a_1502_3501# 0.32341f
+C1247 xcla0/a_1372_448# b1 2.21568f
+C1248 xcla1/a_1223_2471# xcla1/a_1210_1508# 0.73542f
+C1249 b2 xcla0/a_1372_883# 1.14235f
+C1250 xcla0/a_1883_1742# xcla0/a_1734_1758# 1.41443f
+C1251 a6 b6 0.28303f
+C1252 xgate/cg xcla1/a_1223_2471# 0.04256f
+C1253 cin xcla0/a_1372_3501# 1.50451f
+C1254 xcla1/a_1223_2741# xcla1/a_1518_1972# 0.98948f
+C1255 xcla1/a_1664_1508# vdd 0.02744f
+C1256 xgate/cg xcla1/a_1591_2202# 0.02805f
+C1257 xcla0/a_1502_883# cin 0.04431f
+C1258 a1 xcla0/a_1210_448# 0.26715f
+C1259 xgate/cg b5 0.01442f
+C1260 cin xcla0/a_1223_1758# 0.08517f
+C1261 xcla1/a_1502_1508# xcla1/a_1502_3501# 0.21611f
+C1262 a7 gnd 0.54864f
+C1263 a6 xcla1/a_1210_883# 1.3866f
+C1264 xcla0/a_1810_2970# cin 0.19121f
+C1265 xcla0/a_1356_24# xcla0/a_1296_3525# 0.05488f
+C1266 xcla0/a_1429_214# xcla0/a_1296_1758# 0.41268f
+C1267 xcla0/a_1210_214# xcla0/a_1223_2741# 0.03024f
+C1268 xcla0/a_1296_2471# vdd 0.25212f
+C1269 vdd xcla1/a_1372_3936# 1.5589f
+C1270 xcla1/a_1296_2471# xcla1/a_1226_2447# 0.11723f
+C1271 xcla0/a_1734_1758# cin 0.01477f
+C1272 xcla0/a_1210_2447# xcla0/a_1664_2202# 0.84334f
+C1273 xcla0/a_1223_3952# s2 0.53962f
+C1274 gnd xcla1/a_1664_3230# 0.04838f
+C1275 vdd xcla0/a_1810_2447# 0.02805f
+C1276 a2 xcla0/a_1721_883# 0.16823f
+C1277 a6 gnd 0.5527f
+C1278 xcla1/a_1502_1508# xcla1/a_1210_448# 0.25165f
+C1279 cout gnd 0.05395f
+C1280 xcla1/a_1223_1758# xcla1/a_1296_1758# 2.55499f
+C1281 xcla1/a_1372_2725# gnd 0.04729f
+C1282 vdd xcla1/a_1226_3936# 0.03325f
+C1283 xcla0/a_1296_3960# xcla0/a_1210_214# 0.04466f
+C1284 xcla1/a_1210_2202# xcla1/a_1369_2471# 0.04361f
+C1285 xcla1/a_1210_2447# xcla1/a_1296_2471# 0.27453f
+C1286 xgate/cg xcla1/a_1664_2970# 0.02805f
+C1287 xcla0/a_1223_3952# s3 0.50032f
+C1288 a1 xcla0/a_1223_2741# 0.0416f
+C1289 xcla1/a_1210_1274# b7 0.01512f
+C1290 xcla0/a_1661_1758# gnd 0.11656f
+C1291 gnd xcla1/a_1591_3230# 0.04838f
+C1292 xcla1/a_1956_1742# xcla1/a_1734_1758# 0.2091f
+C1293 xcla1/a_1210_1274# xcla1/a_1661_1758# 0.01407f
+C1294 a2 vdd 2.28325f
+C1295 xcla0/a_1372_3936# s0 0.01512f
+C1296 b2 gnd 0.72923f
+C1297 xcla0/a_1210_1508# xcla0/a_1356_1508# 0.00478f
+C1298 b1 vdd 0.55749f
+C1299 xcla0/a_1210_671# gnd 0.22852f
+C1300 c4 xcla0/a_1223_3740# 0.03024f
+C1301 xcla0/a_1223_3740# vdd 1.69978f
+C1302 s4 xcla1/a_1210_1972# 0.01512f
+C1303 s5 vdd 0.10436f
+C1304 vdd xcla1/a_1502_671# 1.66189f
+C1305 xcla0/a_1940_448# xcla0/a_1223_2741# 1.45963f
+C1306 xgate/cg xcla1/a_1591_2970# 0.64343f
+C1307 xcla1/a_1210_448# b7 0.03024f
+C1308 xcla0/a_1223_2471# xcla0/a_1296_2471# 1.04646f
+C1309 xcla0/a_1223_2986# xcla0/a_1210_2970# 0.80941f
+C1310 xcla1/a_1810_2447# xcla1/a_1223_2986# 0.28277f
+C1311 xcla1/a_1223_1758# xcla1/a_1210_671# 0.27487f
+C1312 xcla1/a_1956_1972# xcla1/a_1223_1758# 0.19762f
+C1313 xcla0/a_1223_2986# xcla0/a_1296_1758# 0.05632f
+C1314 c4 xcla0/a_1210_1972# 0.02989f
+C1315 vdd xcla0/a_1210_1972# 0.38202f
+C1316 xcla1/a_1661_1758# xcla1/a_1223_1988# 1.53119f
+C1317 xcla1/a_1223_230# gnd 0.21577f
+C1318 gnd xcla0/a_1223_464# 0.08776f
+C1319 vdd xcla0/a_1210_2725# 1.00033f
+C1320 c4 xcla0/a_1210_2725# 0.66383f
+C1321 xcla1/a_1210_448# b6 0.02989f
+C1322 xcla1/a_1223_3952# vdd 0.07441f
+C1323 xcla1/a_1502_671# xcla1/a_1648_671# 0.20372f
+C1324 xcla1/a_1299_2447# gnd 0.04768f
+C1325 xcla0/a_1664_1508# vdd 0.02744f
+C1326 xcla0/a_1648_883# xcla0/a_1721_883# 1.24564f
+C1327 vdd xcla1/a_1223_2218# 3.56713f
+C1328 xcla1/a_1296_1758# xcla1/a_1210_2725# 0.01442f
+C1329 xcla1/a_1223_2741# xcla1/a_1296_1758# 0.04396f
+C1330 b7 xcla1/a_1223_3740# 0.03024f
+C1331 xcla0/a_1502_883# xcla0/a_1661_1758# 0.01442f
+C1332 a7 xcla1/a_1502_883# 0.02989f
+C1333 xcla0/a_1296_1758# b3 0.03024f
+C1334 xcla0/a_1515_3258# vdd 1.16758f
+C1335 xcla0/a_1502_883# b2 0.02805f
+C1336 c4 xcla0/a_1515_3258# 0.29661f
+C1337 xcla0/a_1210_2970# xcla0/a_1223_2218# 0.15714f
+C1338 xcla1/a_1591_2970# xcla1/a_1210_2970# 0.00478f
+C1339 xcla0/a_1661_1758# xcla0/a_1223_1758# 0.02849f
+C1340 xcla0/a_1502_1508# xcla0/a_1210_1972# 0.01477f
+C1341 xcla0/a_1210_2202# xcla0/a_1296_2471# 0.04291f
+C1342 b2 xcla0/a_1223_1758# 0.02989f
+C1343 xcla1/a_1210_1274# gnd 0.1884f
+C1344 xcla1/a_1502_3501# gnd 0.07465f
+C1345 xcla0/a_1956_1084# gnd 0.04781f
+C1346 xcla0/a_1296_1758# xcla0/a_1210_448# 0.05873f
+C1347 xcla0/a_1210_3724# xcla0/a_1356_3724# 0.1724f
+C1348 xcla0/a_1664_1508# xcla0/a_1502_1508# 0.00478f
+C1349 xcla0/a_1883_1742# xcla0/a_1661_1758# 0.19762f
+C1350 xcla1/a_1223_1290# xcla1/a_1956_1084# 1.36168f
+C1351 xgate/a_121_173# xgate/a_137_173# 0.02805f
+C1352 xcla0/a_1296_1758# xcla0/a_1223_2218# 0.07075f
+C1353 xcla0/a_1956_1972# xcla0/a_1210_214# 0.23715f
+C1354 b6 xcla1/a_1223_3740# 1.46619f
+C1355 xcla1/a_1296_3960# vdd 1.29508f
+C1356 a2 b0 0.02954f
+C1357 xcla0/a_1210_671# xcla0/a_1223_1758# 0.27487f
+C1358 xcla1/a_1502_1508# xcla1/a_1664_1508# 0.00478f
+C1359 xcla0/a_1648_883# vdd 0.04677f
+C1360 xcla1/a_1296_3525# xcla1/a_1210_1972# 0.02954f
+C1361 a6 xcla1/a_1502_883# 0.02744f
+C1362 vdd xcla1/a_1223_2986# 3.29006f
+C1363 xcla1/a_1734_1758# vdd 0.22696f
+C1364 b0 b1 2.78211f
+C1365 xcla1/a_1210_214# xcla1/a_1296_1758# 0.0725f
+C1366 xcla1/a_1296_1758# xcla1/a_1515_3258# 0.01407f
+C1367 xcla1/a_1223_1758# xcla1/a_1210_2725# 0.02919f
+C1368 xcla1/a_1223_2741# xcla1/a_1223_1758# 0.04502f
+C1369 xcla1/a_1296_3525# xcla1/a_1210_24# 0.26636f
+C1370 xcla0/a_1661_1758# xcla0/a_1734_1758# 1.21015f
+C1371 xcla0/a_1296_1758# a3 0.02989f
+C1372 b6 xcla1/a_1721_883# 0.33363f
+C1373 xcla1/a_1210_1742# xcla1/a_1296_1758# 0.13287f
+C1374 xcla1/a_1210_448# gnd 0.52008f
+C1375 xcla1/a_1956_1508# gnd 0.0475f
+C1376 xcla1/a_1940_448# b5 0.13125f
+C1377 xcla1/a_1210_3724# gnd 0.11673f
+C1378 gnd xcla0/a_1356_1508# 0.91603f
+C1379 xcla1/a_1518_1742# vdd 0.02805f
+C1380 xcla1/a_1210_883# xcla1/a_1223_3740# 0.00478f
+C1381 xcla1/a_1518_2202# gnd 0.76889f
+C1382 xcla1/a_1210_1972# xcla1/a_1296_1758# 0.02849f
+C1383 xcla0/a_1356_1274# gnd 0.89593f
+C1384 xcla1/a_1502_1508# xcla1/a_1372_3936# 0.01477f
+C1385 gnd xcla0/a_1223_1290# 0.21577f
+C1386 xcla0/a_1223_2471# xcla0/a_1210_1972# 0.02954f
+C1387 a7 xcla1/a_1429_1274# 1.13161f
+C1388 xcla0/a_1661_1758# cin 0.02814f
+C1389 xcla1/a_1210_214# xcla1/a_1223_1758# 3.12715f
+C1390 xcla1/a_1223_1988# gnd 0.21836f
+C1391 xcla1/a_1223_1758# xcla1/a_1515_3258# 0.02849f
+C1392 xcla0/a_1591_3230# xcla0/a_1210_2725# 0.10575f
+C1393 xcla0/a_1518_3230# xcla0/a_1296_3246# 0.02714f
+C1394 xcla1/a_1210_1742# xcla1/a_1223_1758# 0.97031f
+C1395 xcla1/a_1429_214# xcla1/a_1356_214# 0.01342f
+C1396 xcla1/a_1356_214# vdd 0.04707f
+C1397 xcla1/a_1223_3740# gnd 0.49576f
+C1398 a5 a4 3.76724f
+C1399 xcla0/a_1210_2970# xcla0/a_1445_3230# 0.02744f
+C1400 xcla0/a_1296_1758# xcla0/a_1223_2741# 0.04396f
+C1401 xcla1/a_1210_1972# xcla1/a_1223_1758# 0.05768f
+C1402 xcla1/a_1223_464# xcla1/a_1296_1758# 1.49141f
+C1403 gnd s0 0.06228f
+C1404 s1 s0 0.42698f
+C1405 xcla1/a_1810_2725# xcla1/a_1883_2725# 0.8567f
+C1406 xcla1/a_1721_883# gnd 0.29966f
+C1407 xcla0/a_1223_2986# xcla0/a_1429_1274# 0.41268f
+C1408 xcla0/a_1445_1742# gnd 0.82509f
+C1409 xcla0/a_1372_3936# xcla0/a_1223_3740# 0.01477f
+C1410 xcla0/a_1210_2970# xcla0/a_1591_2970# 0.00478f
+C1411 xcla1/a_1369_2471# xcla1/a_1299_2447# 0.62582f
+C1412 xcla1/a_1210_214# xcla1/a_1956_1972# 0.23715f
+C1413 xcla0/a_1210_1084# b3 0.17179f
+C1414 a5 b5 0.21385f
+C1415 xcla0/a_1296_1758# xcla0/a_1591_2970# 0.02744f
+C1416 xcla1/a_1223_2741# xcla1/a_1210_2725# 0.49704f
+C1417 xcla0/a_1429_1274# b3 1.3759f
+C1418 xcla1/a_1356_24# a4 0.18328f
+C1419 xcla0/a_1296_3960# xcla0/a_1296_1758# 0.05803f
+C1420 xcla1/a_1502_1508# s5 1.38758f
+C1421 a7 a6 3.22319f
+C1422 xcla0/a_1372_3936# xcla0/a_1210_1972# 0.01477f
+C1423 xcla0/a_1210_1084# xcla0/a_1223_2218# 0.00478f
+C1424 xcla0/a_1223_3740# xcla0/a_1210_3724# 0.80165f
+C1425 a4 xcla1/a_1429_214# 1.41495f
+C1426 a4 vdd 2.33473f
+C1427 b4 gnd 0.70983f
+C1428 xcla1/a_1210_1274# xcla1/a_1502_883# 0.01512f
+C1429 xcla1/a_1810_2725# xcla1/a_1223_2218# 0.1906f
+C1430 gnd xcla0/a_1356_3724# 0.50579f
+C1431 xcla1/a_1664_2202# xcla1/a_1296_1758# 0.1402f
+C1432 xcla0/a_1372_448# a1 1.72248f
+C1433 xcla0/a_1210_1084# a3 1.50123f
+C1434 xcla0/a_1518_1742# xcla0/a_1223_1988# 0.84048f
+C1435 xcla1/a_1515_3258# xcla1/a_1210_2725# 0.02819f
+C1436 xcla1/a_1223_2741# xcla1/a_1515_3258# 0.01442f
+C1437 xcla1/a_1210_214# xcla1/a_1210_2725# 0.01477f
+C1438 xcla1/a_1210_214# xcla1/a_1223_2741# 0.03024f
+C1439 xcla0/a_1372_3936# xcla0/a_1515_3258# 0.56193f
+C1440 xcla0/a_1429_1274# a3 1.13161f
+C1441 a2 xcla0/a_1372_883# 0.15584f
+C1442 xcla0/a_1210_3724# xcla0/a_1210_1972# 0.13512f
+C1443 s0 xcla0/a_1372_3501# 0.02814f
+C1444 xcla1/a_1223_2471# vdd 0.2568f
+C1445 xcla1/a_1664_1508# gnd 0.04689f
+C1446 xcla1/a_1502_1508# xcla1/a_1223_2218# 0.07386f
+C1447 xcla0/a_1591_2202# xcla0/a_1664_2202# 0.78419f
+C1448 xcla0/a_1223_230# vdd 1.2601f
+C1449 xcla1/a_1591_2202# vdd 0.02805f
+C1450 xcla1/a_1223_2741# xcla1/a_1210_1972# 0.02919f
+C1451 xcla0/a_1296_2471# xcla0/a_1299_2447# 0.55489f
+C1452 b5 vdd 0.57168f
+C1453 xcla1/a_1591_3230# xcla1/a_1664_3230# 0.54283f
+C1454 xcla0/a_1445_1742# xcla0/a_1223_1758# 0.10575f
+C1455 xcla1/a_1296_2471# xcla1/a_1518_1972# 0.00478f
+C1456 xcla1/a_1810_2725# xcla1/a_1223_2986# 0.12871f
+C1457 xcla0/a_1664_2970# xcla0/a_1223_2218# 0.12871f
+C1458 cin xcla0/a_1356_1508# 0.15331f
+C1459 vdd xcla0/a_1648_3501# 0.07563f
+C1460 xcla0/a_1210_1508# xcla0/a_1210_1972# 0.02989f
+C1461 xcla1/a_1210_214# xcla1/a_1515_3258# 0.01442f
+C1462 xcla0/a_1210_1508# xcla0/a_1210_2725# 0.02814f
+C1463 xcla1/a_1210_1742# xcla1/a_1883_1742# 0.02805f
+C1464 xcla1/a_1210_1972# xcla1/a_1356_3724# 0.79735f
+C1465 xcla0/a_1296_2471# gnd 1.37474f
+C1466 gnd xcla1/a_1372_3936# 0.36406f
+C1467 xcla0/a_1518_2202# xcla0/a_1223_2218# 0.10575f
+C1468 xcla1/a_1210_1084# xcla1/a_1356_1084# 0.13542f
+C1469 xcla1/a_1502_1508# xcla1/a_1223_2986# 0.04431f
+C1470 xcla0/a_1502_448# xcla0/a_1210_448# 0.00478f
+C1471 xcla1/a_1210_448# xcla1/a_1502_448# 0.00478f
+C1472 xcla0/a_1210_1508# xcla0/a_1515_3258# 1.03848f
+C1473 xcla0/a_1502_1508# xcla0/a_1648_3501# 1.21175f
+C1474 b3 xcla0/a_1296_3525# 0.03024f
+C1475 xcla0/a_1210_214# vdd 0.78506f
+C1476 xcla1/a_1210_214# xcla1/a_1210_1972# 0.02919f
+C1477 gnd xcla0/a_1810_2447# 0.0475f
+C1478 b6 xcla1/a_1502_671# 0.24009f
+C1479 xcla0/a_1223_230# xcla0/a_1956_24# 1.64502f
+C1480 a5 xcla1/a_1372_448# 1.72248f
+C1481 xcla1/a_1210_2202# xcla1/a_1518_2202# 0.03283f
+C1482 xcla0/a_1296_3525# xcla0/a_1210_448# 0.02954f
+C1483 xcla0/a_1369_2471# xcla0/a_1518_1972# 0.77752f
+C1484 xcla0/a_1210_1742# vdd 0.32644f
+C1485 b7 xcla1/a_1223_2218# 0.03024f
+C1486 gnd xcla1/a_1226_3936# 0.19251f
+C1487 xcla0/a_1210_214# xcla0/a_1502_1508# 1.43871f
+C1488 xcla0/a_1296_3960# xcla0/a_1210_1084# 0.26636f
+C1489 s0 cin 0.54584f
+C1490 xcla0/a_1445_1742# cin 0.81896f
+C1491 vdd xcla1/a_1664_2970# 0.02805f
+C1492 xcla1/a_1210_1274# a7 0.01512f
+C1493 xcla1/a_1664_448# a5 0.19059f
+C1494 xcla0/a_1296_3960# xcla0/a_1223_3952# 1.14148f
+C1495 a3 xcla0/a_1296_3525# 0.02989f
+C1496 xcla0/a_1429_214# xcla0/a_1356_214# 0.01342f
+C1497 a2 gnd 0.53851f
+C1498 s3 s2 0.22055f
+C1499 b7 xcla1/a_1296_3960# 1.23927f
+C1500 b1 gnd 3.45482f
+C1501 a1 vdd 2.4309f
+C1502 b7 xcla1/a_1223_2986# 0.9769f
+C1503 xcla1/a_1661_1758# xcla1/a_1734_1758# 1.21015f
+C1504 xcla1/a_1883_2725# gnd 0.04768f
+C1505 xcla1/a_1661_1758# xcla1/a_1223_2986# 1.44276f
+C1506 xcla0/a_1372_2725# xcla0/a_1296_3246# 0.45983f
+C1507 xcla0/a_1223_230# b0 0.21762f
+C1508 xgate/cg s4 0.58977f
+C1509 xcla0/a_1223_3740# gnd 0.49576f
+C1510 s1 xcla0/a_1223_3740# 0.01512f
+C1511 s5 gnd 0.09049f
+C1512 gnd xcla1/a_1502_671# 0.07465f
+C1513 xcla0/a_1502_448# xcla0/a_1223_2741# 0.43565f
+C1514 xcla1/a_1210_448# a7 0.02989f
+C1515 vdd xcla1/a_1591_2970# 0.02774f
+C1516 xcla1/a_1372_448# vdd 1.18457f
+C1517 xcla0/a_1296_2471# xcla0/a_1223_1758# 0.02849f
+C1518 xcla0/a_1664_3230# vdd 0.02805f
+C1519 xcla1/a_1210_2447# vdd 0.26442f
+C1520 xcla1/a_1664_2970# xcla1/a_1737_2970# 0.66494f
+C1521 xcla0/a_1296_1758# xcla0/a_1737_2970# 0.17912f
+C1522 xcla0/a_1502_883# xcla0/a_1810_2447# 1.21331f
+C1523 xcla0/a_1940_448# vdd 0.04798f
+C1524 xcla1/a_1883_1972# gnd 0.04759f
+C1525 xcla0/a_1210_214# xcla0/a_1223_2471# 0.02884f
+C1526 vdd xcla0/a_1664_2202# 0.02805f
+C1527 mode 0 6.14553f
+C1528 xgate/cg 0 20.00156f
+C1529 xgate/a_137_173# 0 0.97701f ; **FLOATING
+C1530 xgate/a_121_24# 0 1.63562f ; **FLOATING
+C1531 xgate/a_121_173# 0 2.60437f ; **FLOATING
+C1532 b4 0 10.09538f
+C1533 a4 0 13.3512f
+C1534 b5 0 10.68578f
+C1535 a5 0 9.87845f
+C1536 b6 0 9.77974f
+C1537 a6 0 7.81907f
+C1538 b7 0 9.66455f
+C1539 a7 0 7.14783f
+C1540 cout 0 13.73093f
+C1541 s5 0 8.08392f
+C1542 s4 0 4.06587f
+C1543 s6 0 6.74289f
+C1544 s7 0 3.8038f
+C1545 xcla1/a_1956_24# 0 3.77512f ; **FLOATING
+C1546 xcla1/a_1356_24# 0 3.59435f ; **FLOATING
+C1547 xcla1/a_1210_24# 0 2.3245f ; **FLOATING
+C1548 xcla1/a_1356_214# 0 1.88887f ; **FLOATING
+C1549 xcla1/a_1429_214# 0 4.11789f ; **FLOATING
+C1550 xcla1/a_1223_230# 0 5.52614f ; **FLOATING
+C1551 xcla1/a_1940_448# 0 3.80568f ; **FLOATING
+C1552 xcla1/a_1664_448# 0 3.10388f ; **FLOATING
+C1553 xcla1/a_1372_448# 0 5.84223f ; **FLOATING
+C1554 xcla1/a_1502_448# 0 4.90643f ; **FLOATING
+C1555 xcla1/a_1223_464# 0 4.19365f ; **FLOATING
+C1556 xcla1/a_1648_671# 0 4.56957f ; **FLOATING
+C1557 xcla1/a_1210_671# 0 5.11382f ; **FLOATING
+C1558 xcla1/a_1502_671# 0 3.03657f ; **FLOATING
+C1559 xcla1/a_1648_883# 0 2.91612f ; **FLOATING
+C1560 xcla1/a_1372_883# 0 1.96226f ; **FLOATING
+C1561 xcla1/a_1721_883# 0 5.58988f ; **FLOATING
+C1562 xcla1/a_1210_883# 0 2.33488f ; **FLOATING
+C1563 xcla1/a_1956_1084# 0 3.51841f ; **FLOATING
+C1564 xcla1/a_1356_1084# 0 3.40579f ; **FLOATING
+C1565 xcla1/a_1210_1084# 0 2.06564f ; **FLOATING
+C1566 xcla1/a_1356_1274# 0 1.7003f ; **FLOATING
+C1567 xcla1/a_1429_1274# 0 3.92933f ; **FLOATING
+C1568 xcla1/a_1223_1290# 0 5.14901f ; **FLOATING
+C1569 xcla1/a_1956_1508# 0 3.66262f ; **FLOATING
+C1570 xcla1/a_1664_1508# 0 2.87189f ; **FLOATING
+C1571 xcla1/a_1356_1508# 0 2.26407f ; **FLOATING
+C1572 xcla1/a_1210_1274# 0 2.55334f ; **FLOATING
+C1573 xcla1/a_1956_1742# 0 4.09303f ; **FLOATING
+C1574 xcla1/a_1883_1742# 0 2.97823f ; **FLOATING
+C1575 xcla1/a_1518_1742# 0 2.44492f ; **FLOATING
+C1576 xcla1/a_1445_1742# 0 2.06903f ; **FLOATING
+C1577 xcla1/a_1210_1742# 0 2.78868f ; **FLOATING
+C1578 xcla1/a_1734_1758# 0 6.20088f ; **FLOATING
+C1579 xcla1/a_1661_1758# 0 4.79989f ; **FLOATING
+C1580 xcla1/a_1956_1972# 0 3.52426f ; **FLOATING
+C1581 xcla1/a_1883_1972# 0 3.22062f ; **FLOATING
+C1582 xcla1/a_1518_1972# 0 2.18403f ; **FLOATING
+C1583 xcla1/a_1223_1988# 0 5.66404f ; **FLOATING
+C1584 xcla1/a_1664_2202# 0 2.85759f ; **FLOATING
+C1585 xcla1/a_1591_2202# 0 2.66522f ; **FLOATING
+C1586 xcla1/a_1518_2202# 0 2.28717f ; **FLOATING
+C1587 xcla1/a_1810_2447# 0 3.24396f ; **FLOATING
+C1588 xcla1/a_1372_2447# 0 1.94065f ; **FLOATING
+C1589 xcla1/a_1299_2447# 0 1.62873f ; **FLOATING
+C1590 xcla1/a_1226_2447# 0 1.17671f ; **FLOATING
+C1591 xcla1/a_1502_883# 0 10.3477f ; **FLOATING
+C1592 xcla1/a_1210_2447# 0 6.88949f ; **FLOATING
+C1593 xcla1/a_1210_2202# 0 4.15582f ; **FLOATING
+C1594 xcla1/a_1369_2471# 0 7.79233f ; **FLOATING
+C1595 xcla1/a_1296_2471# 0 4.97948f ; **FLOATING
+C1596 xcla1/a_1223_2471# 0 6.1906f ; **FLOATING
+C1597 xcla1/a_1956_2725# 0 3.61087f ; **FLOATING
+C1598 xcla1/a_1883_2725# 0 3.31468f ; **FLOATING
+C1599 xcla1/a_1810_2725# 0 3.34759f ; **FLOATING
+C1600 xcla1/a_1372_2725# 0 2.20995f ; **FLOATING
+C1601 xcla1/a_1299_2725# 0 1.44097f ; **FLOATING
+C1602 xcla1/a_1223_2741# 0 11.3003f ; **FLOATING
+C1603 xcla1/a_1210_214# 0 13.8133f ; **FLOATING
+C1604 xcla1/a_1810_2970# 0 3.20832f ; **FLOATING
+C1605 xcla1/a_1737_2970# 0 3.03598f ; **FLOATING
+C1606 xcla1/a_1664_2970# 0 2.84361f ; **FLOATING
+C1607 xcla1/a_1591_2970# 0 2.46556f ; **FLOATING
+C1608 xcla1/a_1296_1758# 0 12.5739f ; **FLOATING
+C1609 xcla1/a_1223_1758# 0 15.917f ; **FLOATING
+C1610 xcla1/a_1223_2218# 0 15.0802f ; **FLOATING
+C1611 xcla1/a_1223_2986# 0 9.64641f ; **FLOATING
+C1612 xcla1/a_1664_3230# 0 3.31843f ; **FLOATING
+C1613 xcla1/a_1591_3230# 0 3.19964f ; **FLOATING
+C1614 xcla1/a_1518_3230# 0 2.62347f ; **FLOATING
+C1615 xcla1/a_1445_3230# 0 1.74292f ; **FLOATING
+C1616 xcla1/a_1210_2970# 0 3.94455f ; **FLOATING
+C1617 xcla1/a_1296_3246# 0 7.0228f ; **FLOATING
+C1618 xcla1/a_1210_2725# 0 6.00454f ; **FLOATING
+C1619 xcla1/a_1515_3258# 0 7.19603f ; **FLOATING
+C1620 xcla1/a_1210_1508# 0 5.92453f ; **FLOATING
+C1621 xcla1/a_1648_3501# 0 4.24402f ; **FLOATING
+C1622 xcla1/a_1372_3501# 0 5.25678f ; **FLOATING
+C1623 xcla1/a_1502_1508# 0 9.77964f ; **FLOATING
+C1624 xcla1/a_1502_3501# 0 2.861f ; **FLOATING
+C1625 xcla1/a_1210_448# 0 8.60484f ; **FLOATING
+C1626 xcla1/a_1223_3517# 0 3.66462f ; **FLOATING
+C1627 xcla1/a_1296_3525# 0 13.5775f ; **FLOATING
+C1628 xcla1/a_1356_3724# 0 2.9093f ; **FLOATING
+C1629 xcla1/a_1210_1972# 0 6.13195f ; **FLOATING
+C1630 xcla1/a_1210_3724# 0 1.51405f ; **FLOATING
+C1631 xcla1/a_1223_3740# 0 11.0906f ; **FLOATING
+C1632 xcla1/a_1372_3936# 0 9.35117f ; **FLOATING
+C1633 xcla1/a_1226_3936# 0 3.47355f ; **FLOATING
+C1634 xcla1/a_1223_3952# 0 2.88437f ; **FLOATING
+C1635 xcla1/a_1296_3960# 0 11.7234f ; **FLOATING
+C1636 b0 0 8.99038f
+C1637 a0 0 7.84517f
+C1638 b1 0 9.58079f
+C1639 a1 0 8.77346f
+C1640 b2 0 8.67474f
+C1641 a2 0 6.71409f
+C1642 b3 0 8.51474f
+C1643 a3 0 6.04284f
+C1644 c4 0 13.15234f
+C1645 s1 0 6.98363f
+C1646 cin 0 16.55854f
+C1647 s0 0 2.90841f
+C1648 s2 0 5.6426f
+C1649 s3 0 3.00636f
+C1650 vdd 0 0.63034p
+C1651 gnd 0 0.32479p
+C1652 xcla0/a_1956_24# 0 3.77512f ; **FLOATING
+C1653 xcla0/a_1356_24# 0 3.59435f ; **FLOATING
+C1654 xcla0/a_1210_24# 0 2.3245f ; **FLOATING
+C1655 xcla0/a_1356_214# 0 1.88887f ; **FLOATING
+C1656 xcla0/a_1429_214# 0 4.11789f ; **FLOATING
+C1657 xcla0/a_1223_230# 0 5.52614f ; **FLOATING
+C1658 xcla0/a_1940_448# 0 3.80568f ; **FLOATING
+C1659 xcla0/a_1664_448# 0 3.10388f ; **FLOATING
+C1660 xcla0/a_1372_448# 0 5.84223f ; **FLOATING
+C1661 xcla0/a_1502_448# 0 4.90643f ; **FLOATING
+C1662 xcla0/a_1223_464# 0 4.19365f ; **FLOATING
+C1663 xcla0/a_1648_671# 0 4.56957f ; **FLOATING
+C1664 xcla0/a_1210_671# 0 5.11382f ; **FLOATING
+C1665 xcla0/a_1502_671# 0 3.03657f ; **FLOATING
+C1666 xcla0/a_1648_883# 0 2.91612f ; **FLOATING
+C1667 xcla0/a_1372_883# 0 1.96226f ; **FLOATING
+C1668 xcla0/a_1721_883# 0 5.58988f ; **FLOATING
+C1669 xcla0/a_1210_883# 0 2.33488f ; **FLOATING
+C1670 xcla0/a_1956_1084# 0 3.51841f ; **FLOATING
+C1671 xcla0/a_1356_1084# 0 3.40579f ; **FLOATING
+C1672 xcla0/a_1210_1084# 0 2.06564f ; **FLOATING
+C1673 xcla0/a_1356_1274# 0 1.7003f ; **FLOATING
+C1674 xcla0/a_1429_1274# 0 3.92933f ; **FLOATING
+C1675 xcla0/a_1223_1290# 0 5.14901f ; **FLOATING
+C1676 xcla0/a_1956_1508# 0 3.66262f ; **FLOATING
+C1677 xcla0/a_1664_1508# 0 2.87189f ; **FLOATING
+C1678 xcla0/a_1356_1508# 0 2.26407f ; **FLOATING
+C1679 xcla0/a_1210_1274# 0 2.55334f ; **FLOATING
+C1680 xcla0/a_1956_1742# 0 4.09303f ; **FLOATING
+C1681 xcla0/a_1883_1742# 0 2.97823f ; **FLOATING
+C1682 xcla0/a_1518_1742# 0 2.44492f ; **FLOATING
+C1683 xcla0/a_1445_1742# 0 2.06903f ; **FLOATING
+C1684 xcla0/a_1210_1742# 0 2.78868f ; **FLOATING
+C1685 xcla0/a_1734_1758# 0 6.20088f ; **FLOATING
+C1686 xcla0/a_1661_1758# 0 4.79989f ; **FLOATING
+C1687 xcla0/a_1956_1972# 0 3.52426f ; **FLOATING
+C1688 xcla0/a_1883_1972# 0 3.22062f ; **FLOATING
+C1689 xcla0/a_1518_1972# 0 2.18403f ; **FLOATING
+C1690 xcla0/a_1223_1988# 0 5.66404f ; **FLOATING
+C1691 xcla0/a_1664_2202# 0 2.85759f ; **FLOATING
+C1692 xcla0/a_1591_2202# 0 2.66522f ; **FLOATING
+C1693 xcla0/a_1518_2202# 0 2.28717f ; **FLOATING
+C1694 xcla0/a_1810_2447# 0 3.24396f ; **FLOATING
+C1695 xcla0/a_1372_2447# 0 1.94065f ; **FLOATING
+C1696 xcla0/a_1299_2447# 0 1.62873f ; **FLOATING
+C1697 xcla0/a_1226_2447# 0 1.17671f ; **FLOATING
+C1698 xcla0/a_1502_883# 0 10.3477f ; **FLOATING
+C1699 xcla0/a_1210_2447# 0 6.88949f ; **FLOATING
+C1700 xcla0/a_1210_2202# 0 4.15582f ; **FLOATING
+C1701 xcla0/a_1369_2471# 0 7.79233f ; **FLOATING
+C1702 xcla0/a_1296_2471# 0 4.97948f ; **FLOATING
+C1703 xcla0/a_1223_2471# 0 6.1906f ; **FLOATING
+C1704 xcla0/a_1956_2725# 0 3.61087f ; **FLOATING
+C1705 xcla0/a_1883_2725# 0 3.31468f ; **FLOATING
+C1706 xcla0/a_1810_2725# 0 3.34759f ; **FLOATING
+C1707 xcla0/a_1372_2725# 0 2.20995f ; **FLOATING
+C1708 xcla0/a_1299_2725# 0 1.44097f ; **FLOATING
+C1709 xcla0/a_1223_2741# 0 11.3003f ; **FLOATING
+C1710 xcla0/a_1210_214# 0 13.8133f ; **FLOATING
+C1711 xcla0/a_1810_2970# 0 3.20832f ; **FLOATING
+C1712 xcla0/a_1737_2970# 0 3.03598f ; **FLOATING
+C1713 xcla0/a_1664_2970# 0 2.84361f ; **FLOATING
+C1714 xcla0/a_1591_2970# 0 2.46556f ; **FLOATING
+C1715 xcla0/a_1296_1758# 0 12.5739f ; **FLOATING
+C1716 xcla0/a_1223_1758# 0 15.917f ; **FLOATING
+C1717 xcla0/a_1223_2218# 0 15.0802f ; **FLOATING
+C1718 xcla0/a_1223_2986# 0 9.64641f ; **FLOATING
+C1719 xcla0/a_1664_3230# 0 3.31843f ; **FLOATING
+C1720 xcla0/a_1591_3230# 0 3.19964f ; **FLOATING
+C1721 xcla0/a_1518_3230# 0 2.62347f ; **FLOATING
+C1722 xcla0/a_1445_3230# 0 1.74292f ; **FLOATING
+C1723 xcla0/a_1210_2970# 0 3.94455f ; **FLOATING
+C1724 xcla0/a_1296_3246# 0 7.0228f ; **FLOATING
+C1725 xcla0/a_1210_2725# 0 6.00454f ; **FLOATING
+C1726 xcla0/a_1515_3258# 0 7.19603f ; **FLOATING
+C1727 xcla0/a_1210_1508# 0 5.92453f ; **FLOATING
+C1728 xcla0/a_1648_3501# 0 4.24402f ; **FLOATING
+C1729 xcla0/a_1372_3501# 0 5.25678f ; **FLOATING
+C1730 xcla0/a_1502_1508# 0 9.77964f ; **FLOATING
+C1731 xcla0/a_1502_3501# 0 2.861f ; **FLOATING
+C1732 xcla0/a_1210_448# 0 8.60484f ; **FLOATING
+C1733 xcla0/a_1223_3517# 0 3.66462f ; **FLOATING
+C1734 xcla0/a_1296_3525# 0 13.5775f ; **FLOATING
+C1735 xcla0/a_1356_3724# 0 2.9093f ; **FLOATING
+C1736 xcla0/a_1210_1972# 0 6.13195f ; **FLOATING
+C1737 xcla0/a_1210_3724# 0 1.51405f ; **FLOATING
+C1738 xcla0/a_1223_3740# 0 11.0906f ; **FLOATING
+C1739 xcla0/a_1372_3936# 0 9.35117f ; **FLOATING
+C1740 xcla0/a_1226_3936# 0 3.47355f ; **FLOATING
+C1741 xcla0/a_1223_3952# 0 2.88437f ; **FLOATING
+C1742 xcla0/a_1296_3960# 0 11.7234f ; **FLOATING

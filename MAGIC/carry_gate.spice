@@ -1,0 +1,49 @@
+* NGSPICE file created from carry_gate.ext - technology: scmos
+
+M1000 vdd c4 a_121_173# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1001 a_137_173# c4 a_121_173# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1002 gnd a_121_24# a_137_173# gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1003 vdd a_121_24# a_121_173# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1004 vdd mode a_121_24# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1005 gnd mode a_121_24# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1006 gnd a_121_173# cg gnd nfet w=1.08u l=0.18u
++  ad=1.458p pd=4.86u as=1.3608p ps=4.68u
+M1007 vdd a_121_173# cg vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+C0 cg a_121_173# 0.22774f
+C1 vdd mode 0.31893f
+C2 gnd a_121_173# 0.33017f
+C3 vdd cg 0.33213f
+C4 vdd gnd 0.40143f
+C5 c4 a_121_24# 0.04291f
+C6 c4 a_137_173# 0.16874f
+C7 vdd a_121_173# 0.20512f
+C8 mode c4 0.16164f
+C9 gnd c4 0.05206f
+C10 a_121_24# a_137_173# 0.12901f
+C11 c4 a_121_173# 0.54954f
+C12 mode a_121_24# 0.38275f
+C13 vdd c4 0.1834f
+C14 cg a_121_24# 0.14185f
+C15 gnd a_121_24# 0.51129f
+C16 gnd a_137_173# 0.14415f
+C17 mode cg 0.01954f
+C18 a_121_173# a_121_24# 0.2213f
+C19 gnd mode 0.1404f
+C20 a_121_173# a_137_173# 0.02805f
+C21 gnd cg 0.05286f
+C22 vdd a_121_24# 0.19772f
+C23 mode 0 0.82982f
+C24 cg 0 2.02572f
+C25 c4 0 1.22876f
+C26 vdd 0 11.6761f
+C27 gnd 0 5.38021f
+C28 a_137_173# 0 0.97701f ; **FLOATING
+C29 a_121_24# 0 1.63562f ; **FLOATING
+C30 a_121_173# 0 2.60437f ; **FLOATING

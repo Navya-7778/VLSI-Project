@@ -1,0 +1,39 @@
+* NGSPICE file created from or2.ext - technology: scmos
+
+M1000 gnd a a_123_197# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1001 gnd a_123_197# y gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1002 gnd b a_123_197# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1003 vdd a a_110_24# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1004 vdd a_123_197# y vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1005 a_110_24# b a_123_197# vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+C0 gnd vdd 0.2207f
+C1 a_123_197# gnd 0.20255f
+C2 a_123_197# vdd 0.40896f
+C3 a b 0.12668f
+C4 a_110_24# b 0.10737f
+C5 y b 0.03578f
+C6 a gnd 0.16396f
+C7 a vdd 0.35078f
+C8 a_123_197# a 0.16823f
+C9 a_110_24# vdd 0.04738f
+C10 a_123_197# a_110_24# 0.01372f
+C11 gnd y 0.02444f
+C12 y vdd 0.08767f
+C13 a_123_197# y 0.33851f
+C14 gnd b 0.50729f
+C15 b vdd 0.05175f
+C16 a_123_197# b 0.57021f
+C17 a a_110_24# 0.24952f
+C18 b 0 1.12754f
+C19 a 0 0.85569f
+C20 y 0 0.73058f
+C21 gnd 0 5.58169f
+C22 vdd 0 8.34639f
+C23 a_110_24# 0 0.70061f ; **FLOATING
+C24 a_123_197# 0 2.53302f ; **FLOATING

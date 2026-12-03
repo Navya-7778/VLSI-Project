@@ -1,0 +1,58 @@
+* NGSPICE file created from nand4.ext - technology: scmos
+
+M1000 a_232_173# b a_159_173# gnd nfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1001 a_305_173# c a_232_173# gnd nfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1002 a_159_173# a y gnd nfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1003 vdd b y vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1004 vdd c y vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1005 vdd d y vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1006 vdd a y vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1007 gnd d a_305_173# gnd nfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+C0 b a 0.18265f
+C1 b d 0.01442f
+C2 c vdd 0.18265f
+C3 y vdd 0.3144f
+C4 a_232_173# c 0.34249f
+C5 a d 0.01442f
+C6 gnd vdd 0.05201f
+C7 b c 0.36885f
+C8 a_232_173# gnd 0.04768f
+C9 a_159_173# b 0.11723f
+C10 b y 0.13652f
+C11 b gnd 0.20335f
+C12 c a 0.01442f
+C13 c d 0.41988f
+C14 a_159_173# a 0.17795f
+C15 a y 0.42665f
+C16 y d 0.27439f
+C17 a_305_173# d 0.4246f
+C18 a gnd 0.02322f
+C19 gnd d 0.18012f
+C20 b vdd 0.34514f
+C21 a_232_173# b 0.27155f
+C22 c y 0.13616f
+C23 a vdd 0.23657f
+C24 vdd d 0.183f
+C25 c a_305_173# 0.35367f
+C26 c gnd 0.05171f
+C27 a_159_173# gnd 0.16531f
+C28 y gnd 0.00983f
+C29 gnd a_305_173# 0.04768f
+C30 y 0 1.90644f
+C31 d 0 1.9722f
+C32 c 0 1.36695f
+C33 b 0 1.19328f
+C34 a 0 0.97486f
+C35 vdd 0 10.266f
+C36 gnd 0 4.01768f
+C37 a_305_173# 0 1.75209f ; **FLOATING
+C38 a_232_173# 0 1.44017f ; **FLOATING
+C39 a_159_173# 0 0.98815f ; **FLOATING

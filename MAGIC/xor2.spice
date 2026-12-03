@@ -1,0 +1,46 @@
+* NGSPICE file created from xor2.ext - technology: scmos
+
+M1000 a_256_24# a y gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1001 a_256_24# a_110_24# y vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1002 b a y vdd pfet w=1.44u l=0.18u
++  ad=1.944p pd=5.58u as=1.8144p ps=5.4u
+M1003 vdd b a_256_24# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1004 gnd b a_256_24# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+M1005 vdd a a_110_24# vdd pfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1006 b a_110_24# y gnd nfet w=0.72u l=0.18u
++  ad=0.972p pd=4.14u as=0.9072p ps=3.96u
+M1007 gnd a a_110_24# gnd nfet w=0.36u l=0.18u
++  ad=0.486p pd=3.42u as=0.4536p ps=3.24u
+C0 b a_110_24# 0.3121f
+C1 vdd y 0.10823f
+C2 a_256_24# vdd 0.34601f
+C3 vdd gnd 0.44951f
+C4 b vdd 0.19255f
+C5 vdd a_110_24# 0.08914f
+C6 y a 0.25273f
+C7 a_256_24# a 0.17818f
+C8 gnd a 0.41626f
+C9 b a 0.28052f
+C10 a_110_24# a 0.37578f
+C11 a_256_24# y 0.02814f
+C12 y gnd 0.06193f
+C13 a_256_24# gnd 0.32492f
+C14 vdd a 0.58138f
+C15 b y 0.10199f
+C16 a_256_24# b 0.58373f
+C17 b gnd 0.39477f
+C18 a_110_24# y 0.49997f
+C19 a_256_24# a_110_24# 0.22983f
+C20 a_110_24# gnd 0.17946f
+C21 b 0 2.27406f
+C22 y 0 1.4521f
+C23 a 0 2.06915f
+C24 vdd 0 11.3113f
+C25 gnd 0 4.7598f
+C26 a_256_24# 0 3.4158f ; **FLOATING
+C27 a_110_24# 0 1.47723f ; **FLOATING
