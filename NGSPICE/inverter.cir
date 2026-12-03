@@ -1,0 +1,50 @@
+* Navya-2025102017 | CMOS Inverter
+
+.include "TSMC_180nm.txt"
+
+.param WN=0.36u
+.param WP=0.72u
+.param LCH=0.18u
+
+VDD vdd 0 DC 1.8
+Vin in 0 PULSE(0 1.8 0.5n 20p 20p 980p 2n)
+
+* Reference inverter
+M1 out in vdd vdd CMOSP W={WP} L={LCH}
+M2 out in 0 0 CMOSN W={WN} L={LCH}
+
+* Load inverter specified in the project
+M3 loadout out vdd vdd CMOSP W=1.8u L=0.18u
+M4 loadout out 0 0 CMOSN W=0.9u L=0.18u
+
+.temp 27
+.tran 1p 6n
+
+.control
+run
+
+meas tran tphl TRIG v(in) VAL=0.9 RISE=1 TARG v(out) VAL=0.9 FALL=1
+
+meas tran tplh TRIG v(in) VAL=0.9 FALL=1 TARG v(out) VAL=0.9 RISE=1
+
+meas tran trise TRIG v(out) VAL=0.18 RISE=1 TARG v(out) VAL=1.62 RISE=1
+
+meas tran tfall TRIG v(out) VAL=1.62 FALL=1 TARG v(out) VAL=0.18 FALL=1
+
+let tpd = (tphl+tplh)/2
+
+* Convert seconds to picoseconds
+let tphl_ps = tphl*1e12
+let tplh_ps = tplh*1e12
+let tpd_ps = tpd*1e12
+let trise_ps = trise*1e12
+let tfall_ps = tfall*1e12
+
+print tphl_ps tplh_ps tpd_ps trise_ps tfall_ps
+
+set curplottitle="Navya-2025102017-Part1-Inverter"
+
+plot v(in) v(out)
+
+.endc
+.end

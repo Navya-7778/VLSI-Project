@@ -1,0 +1,161 @@
+* Navya-2025102017 | Propagate and Generate Block
+* Navya-2025102017
+
+.include "TSMC_180nm.txt"
+
+* INVERTER
+
+.subckt inv a y vdd gnd
+
+Mp y a vdd vdd CMOSP W=0.72u L=0.18u
+Mn y a gnd gnd CMOSN W=0.36u L=0.18u
+
+.ends inv
+
+* NAND2
+
+.subckt nand2 a b y vdd gnd
+
+M1 y a vdd vdd CMOSP W=0.72u L=0.18u
+M2 y b vdd vdd CMOSP W=0.72u L=0.18u
+
+M3 y a n1 gnd CMOSN W=0.72u L=0.18u
+M4 n1 b gnd gnd CMOSN W=0.72u L=0.18u
+
+.ends nand2
+
+* NOR2
+
+.subckt nor2 a b y vdd gnd
+
+M1 n1 a vdd vdd CMOSP W=1.44u L=0.18u
+M2 y b n1 vdd CMOSP W=1.44u L=0.18u
+
+M3 y a gnd gnd CMOSN W=0.36u L=0.18u
+M4 y b gnd gnd CMOSN W=0.36u L=0.18u
+
+.ends nor2
+
+* AND2
+
+.subckt and2 a b y vdd gnd
+
+X1 a b n1 vdd gnd nand2
+X2 n1 y vdd gnd inv
+
+.ends and2
+
+* OR2
+
+.subckt or2 a b y vdd gnd
+
+X1 a b n1 vdd gnd nor2
+X2 n1 y vdd gnd inv
+
+.ends or2
+
+* 8-TRANSISTOR TG XOR
+
+.subckt xor2 a b y vdd gnd
+
+X1 a abar vdd gnd inv
+X2 b bbar vdd gnd inv
+
+* Transmission gate 1
+M1 y abar b gnd CMOSN W=0.72u L=0.18u
+M2 y a b vdd CMOSP W=1.44u L=0.18u
+
+* Transmission gate 2
+M3 y a bbar gnd CMOSN W=0.72u L=0.18u
+M4 y abar bbar vdd CMOSP W=1.44u L=0.18u
+
+.ends xor2
+
+* PROPAGATE AND GENERATE BLOCK
+
+.subckt pg a b p g r vdd gnd
+
+XP a b p vdd gnd xor2
+XG a b g vdd gnd and2
+XR a b r vdd gnd or2
+
+.ends pg
+
+* TESTBENCH
+
+VDD vdd 0 DC 1.8
+
+VA a 0 PWL(0 0
++ 1.5n 0 1.52n 1.8
++ 3.5n 1.8 3.52n 0
++ 4.5n 0 4.52n 1.8
++ 6.5n 1.8 6.52n 0
++ 9n 0)
+
+VB b 0 PWL(0 0
++ 0.5n 0 0.52n 1.8
++ 2.5n 1.8 2.52n 0
++ 5.5n 0 5.52n 1.8
++ 7.5n 1.8 7.52n 0
++ 9n 0)
+
+* Instantiate P/G block
+XPG a b p g r vdd 0 pg
+
+* Load for P
+Mp1 lp p vdd vdd CMOSP W=1.8u L=0.18u
+Mn1 lp p 0 0 CMOSN W=0.9u L=0.18u
+
+* Load for G
+Mp2 lg g vdd vdd CMOSP W=1.8u L=0.18u
+Mn2 lg g 0 0 CMOSN W=0.9u L=0.18u
+
+* Load for R
+Mp3 lr r vdd vdd CMOSP W=1.8u L=0.18u
+Mn3 lr r 0 0 CMOSN W=0.9u L=0.18u
+
+.temp 27
+.tran 1p 9n 0 1p
+
+.control
+run
+
+* XOR propagate delay
+meas tran tp_rise TRIG v(a) VAL=0.9 TD=4n RISE=1 TARG v(p) VAL=0.9 TD=4n RISE=1
+
+meas tran tp_fall TRIG v(a) VAL=0.9 TD=3n FALL=1 TARG v(p) VAL=0.9 TD=3n FALL=1
+
+* Generate delay
+meas tran tg_rise TRIG v(a) VAL=0.9 TD=1n RISE=1 TARG v(g) VAL=0.9 TD=1n RISE=1
+
+meas tran tg_fall TRIG v(a) VAL=0.9 TD=6n FALL=1 TARG v(g) VAL=0.9 TD=6n FALL=1
+
+* OR propagate delay
+meas tran tr_rise TRIG v(a) VAL=0.9 TD=4n RISE=1 TARG v(r) VAL=0.9 TD=4n RISE=1
+
+meas tran tr_fall TRIG v(a) VAL=0.9 TD=3n FALL=1 TARG v(r) VAL=0.9 TD=3n FALL=1
+
+* Convert delays to picoseconds
+let tp_rise_ps = tp_rise*1e12
+let tp_fall_ps = tp_fall*1e12
+
+let tg_rise_ps = tg_rise*1e12
+let tg_fall_ps = tg_fall*1e12
+
+let tr_rise_ps = tr_rise*1e12
+let tr_fall_ps = tr_fall*1e12
+
+let tp_avg_ps = (tp_rise_ps+tp_fall_ps)/2
+let tg_avg_ps = (tg_rise_ps+tg_fall_ps)/2
+let tr_avg_ps = (tr_rise_ps+tr_fall_ps)/2
+
+print tp_rise_ps tp_fall_ps tp_avg_ps
+print tg_rise_ps tg_fall_ps tg_avg_ps
+print tr_rise_ps tr_fall_ps tr_avg_ps
+
+set curplottitle="Navya-2025102017-Part1-PG-Block"
+
+plot v(a) v(b) v(p) v(g) v(r)
+
+.endc
+.end

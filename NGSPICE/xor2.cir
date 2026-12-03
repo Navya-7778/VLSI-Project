@@ -1,0 +1,95 @@
+* Navya-2025102017 | 8-Transistor Transmission Gate XOR
+* Navya-2025102017
+
+.include "TSMC_180nm.txt"
+
+VDD vdd 0 DC 1.8
+
+* Input signals
+VA a 0 PWL(0 0
++ 1.5n 0 1.52n 1.8
++ 3.5n 1.8 3.52n 0
++ 4.5n 0 4.52n 1.8
++ 6.5n 1.8 6.52n 0
++ 9n 0)
+
+VB b 0 PWL(0 0
++ 0.5n 0 0.52n 1.8
++ 2.5n 1.8 2.52n 0
++ 5.5n 0 5.52n 1.8
++ 7.5n 1.8 7.52n 0
++ 9n 0)
+
+* Inverter for A
+M1 abar a vdd vdd CMOSP W=0.72u L=0.18u
+M2 abar a 0 0 CMOSN W=0.36u L=0.18u
+
+* Inverter for B
+M3 bbar b vdd vdd CMOSP W=0.72u L=0.18u
+M4 bbar b 0 0 CMOSN W=0.36u L=0.18u
+
+* Transmission Gate 1
+* Enabled when A = 0
+M5 out abar b 0 CMOSN W=0.72u L=0.18u
+M6 out a b vdd CMOSP W=1.44u L=0.18u
+
+* Transmission Gate 2
+* Enabled when A = 1
+M7 out a bbar 0 CMOSN W=0.72u L=0.18u
+M8 out abar bbar vdd CMOSP W=1.44u L=0.18u
+
+* Load inverter specified in project
+M9 loadout out vdd vdd CMOSP W=1.8u L=0.18u
+M10 loadout out 0 0 CMOSN W=0.9u L=0.18u
+
+.temp 27
+.tran 1p 9n 0 1p
+
+.control
+run
+
+* A changes while B = 0
+meas tran tplh_a0 TRIG v(a) VAL=0.9 TD=4n RISE=1 TARG v(out) VAL=0.9 TD=4n RISE=1
+
+meas tran tphl_a0 TRIG v(a) VAL=0.9 TD=3n FALL=1 TARG v(out) VAL=0.9 TD=3n FALL=1
+
+* A changes while B = 1
+meas tran tphl_a1 TRIG v(a) VAL=0.9 TD=1n RISE=1 TARG v(out) VAL=0.9 TD=1n FALL=1
+
+meas tran tplh_a1 TRIG v(a) VAL=0.9 TD=6n FALL=1 TARG v(out) VAL=0.9 TD=6n RISE=1
+
+* B changes while A = 0
+meas tran tplh_b0 TRIG v(b) VAL=0.9 TD=0.2n RISE=1 TARG v(out) VAL=0.9 TD=0.2n RISE=1
+
+meas tran tphl_b0 TRIG v(b) VAL=0.9 TD=7n FALL=1 TARG v(out) VAL=0.9 TD=7n FALL=1
+
+* B changes while A = 1
+meas tran tphl_b1 TRIG v(b) VAL=0.9 TD=5n RISE=1 TARG v(out) VAL=0.9 TD=5n FALL=1
+
+meas tran tplh_b1 TRIG v(b) VAL=0.9 TD=2n FALL=1 TARG v(out) VAL=0.9 TD=2n RISE=1
+
+* Convert delays to picoseconds
+let tplh_a0_ps = tplh_a0*1e12
+let tphl_a0_ps = tphl_a0*1e12
+let tplh_a1_ps = tplh_a1*1e12
+let tphl_a1_ps = tphl_a1*1e12
+
+let tplh_b0_ps = tplh_b0*1e12
+let tphl_b0_ps = tphl_b0*1e12
+let tplh_b1_ps = tplh_b1*1e12
+let tphl_b1_ps = tphl_b1*1e12
+
+let tpd_ps = (tplh_a0_ps+tphl_a0_ps+tplh_a1_ps+tphl_a1_ps+tplh_b0_ps+tphl_b0_ps+tplh_b1_ps+tphl_b1_ps)/8
+
+print tplh_a0_ps tphl_a0_ps
+print tplh_a1_ps tphl_a1_ps
+print tplh_b0_ps tphl_b0_ps
+print tplh_b1_ps tphl_b1_ps
+print tpd_ps
+
+set curplottitle="Navya-2025102017-Part1-XOR2"
+
+plot v(a) v(b) v(out)
+
+.endc
+.end

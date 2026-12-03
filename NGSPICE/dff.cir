@@ -1,0 +1,190 @@
+* Navya-2025102017 | Positive Edge Triggered D Flip Flop
+* Transmission Gate Master Slave Architecture
+* Navya-2025102017
+* TSMC 180nm Technology
+
+.include "TSMC_180nm.txt"
+
+* NORMAL INVERTER
+
+.subckt inv a y vdd gnd
+
+Mp y a vdd vdd CMOSP W=0.72u L=0.18u
+Mn y a gnd gnd CMOSN W=0.36u L=0.18u
+
+.ends inv
+
+* STRONG OUTPUT INVERTER
+
+.subckt inv_out a y vdd gnd
+
+Mp y a vdd vdd CMOSP W=1.44u L=0.18u
+Mn y a gnd gnd CMOSN W=0.72u L=0.18u
+
+.ends inv_out
+
+* CLOCK INVERTER
+
+.subckt inv_clk a y vdd gnd
+
+Mp y a vdd vdd CMOSP W=2.88u L=0.18u
+Mn y a gnd gnd CMOSN W=1.44u L=0.18u
+
+.ends inv_clk
+
+* TRANSMISSION GATE
+
+.subckt tg a y en enb vdd gnd
+
+Mn y en a gnd CMOSN W=0.72u L=0.18u
+Mp y enb a vdd CMOSP W=1.44u L=0.18u
+
+.ends tg
+
+* POSITIVE EDGE TRIGGERED DFF
+
+.subckt dff d clk q vdd gnd
+
+* Generate complemented clock
+
+XCLK clk clkb vdd gnd inv_clk
+
+* MASTER LATCH
+* Transparent when CLK = 0
+
+* Input transmission gate
+
+XMTG d m1 clkb clk vdd gnd tg
+
+* Master latch inverters
+
+XMI1 m1 m2 vdd gnd inv
+XMI2 m2 qm vdd gnd inv
+
+* Master feedback transmission gate
+
+XMFB qm m1 clk clkb vdd gnd tg
+
+* SLAVE LATCH
+* Transparent when CLK = 1
+
+* Input transmission gate
+
+XSTG qm s1 clk clkb vdd gnd tg
+
+* Slave latch inverters
+
+XSI1 s1 s2 vdd gnd inv
+XSI2 s2 q vdd gnd inv_out
+
+* Slave feedback transmission gate
+
+XSFB q s1 clkb clk vdd gnd tg
+
+.ends dff
+
+* TESTBENCH
+
+VDD vdd 0 DC 1.8
+
+* Clock frequency = 1.8 GHz
+* Clock period = 555.556 ps
+
+VCLK clk 0 PULSE(0 1.8 0.5n 20p 20p
++ 257.778p 555.556p)
+
+* Data input
+
+VD d 0 PWL(0 0
++ 0.2n 0 0.22n 1.8
++ 0.7n 1.8 0.72n 0
++ 1.25n 0 1.27n 1.8
++ 1.85n 1.8 1.87n 0
++ 3n 0)
+
+* Instantiate D flip flop
+
+XDFF d clk q vdd 0 dff
+
+* Required output load inverter
+
+MPL loadout q vdd vdd CMOSP W=1.8u L=0.18u
+MNL loadout q 0 0 CMOSN W=0.9u L=0.18u
+
+.temp 27
+
+.tran 1p 3n 0 1p
+
+.control
+
+run
+
+* CLOCK TO Q DELAY
+
+* Q rising delay
+
+meas tran tcq_lh TRIG v(clk) VAL=0.9 TD=0.3n RISE=1 TARG v(q) VAL=0.9 TD=0.3n RISE=1
+
+* Q falling delay
+
+meas tran tcq_hl TRIG v(clk) VAL=0.9 TD=0.9n RISE=1 TARG v(q) VAL=0.9 TD=0.9n FALL=1
+
+* Q OUTPUT RISE AND FALL TIMES
+
+meas tran trise TRIG v(q) VAL=0.18 TD=0.3n RISE=1 TARG v(q) VAL=1.62 TD=0.3n RISE=1
+
+meas tran tfall TRIG v(q) VAL=1.62 TD=0.9n FALL=1 TARG v(q) VAL=0.18 TD=0.9n FALL=1
+
+* CONVERT TO PICOSECONDS
+
+let tcq_lh_ps = tcq_lh*1e12
+let tcq_hl_ps = tcq_hl*1e12
+
+let tcq_avg_ps = (tcq_lh_ps+tcq_hl_ps)/2
+
+let tcq_max_ps = tcq_lh_ps
+
+if (tcq_hl_ps gt tcq_max_ps)
+    let tcq_max_ps = tcq_hl_ps
+end
+
+let trise_ps = trise*1e12
+let tfall_ps = tfall*1e12
+
+echo ======================================
+echo D FLIP FLOP TIMING RESULTS
+echo ======================================
+
+print tcq_lh_ps
+print tcq_hl_ps
+print tcq_avg_ps
+print tcq_max_ps
+print trise_ps
+print tfall_ps
+
+* FUNCTIONAL VERIFICATION
+
+meas tran q1 FIND v(q) AT=0.9n
+meas tran q2 FIND v(q) AT=1.45n
+meas tran q3 FIND v(q) AT=2.0n
+meas tran q4 FIND v(q) AT=2.55n
+
+print q1 q2 q3 q4
+
+* WAVEFORMS
+
+set curplottitle="Navya-2025102017-Part1-DFF-1.8GHz"
+
+plot v(d) v(clk) v(q)
+
+set curplottitle="Navya-2025102017-Part1-DFF-Internal"
+
+plot v(clk) v(xdff.clkb) v(xdff.qm) v(q)
+
+set curplottitle="Navya-2025102017-Part1-DFF-Clock-to-Q"
+
+plot v(clk) v(q) xlimit 0.4n 1.3n
+
+.endc
+
+.end

@@ -1,0 +1,548 @@
+* Navya-2025102017 | Optimized 4-bit High Speed Carry Lookahead Adder
+* Navya-2025102017
+* TSMC 180nm Technology
+* Direct NAND-Based Parallel Carry Architecture
+
+.include "TSMC_180nm.txt"
+
+* INVERTER
+
+.subckt inv a y vdd gnd
+
+Mp y a vdd vdd CMOSP W=0.72u L=0.18u
+Mn y a gnd gnd CMOSN W=0.36u L=0.18u
+
+.ends inv
+
+* NAND2
+
+.subckt nand2 a b y vdd gnd
+
+M1 y a vdd vdd CMOSP W=0.72u L=0.18u
+M2 y b vdd vdd CMOSP W=0.72u L=0.18u
+
+M3 y a n1 gnd CMOSN W=0.72u L=0.18u
+M4 n1 b gnd gnd CMOSN W=0.72u L=0.18u
+
+.ends nand2
+
+* NAND3
+
+.subckt nand3 a b c y vdd gnd
+
+M1 y a vdd vdd CMOSP W=0.72u L=0.18u
+M2 y b vdd vdd CMOSP W=0.72u L=0.18u
+M3 y c vdd vdd CMOSP W=0.72u L=0.18u
+
+M4 y a n1 gnd CMOSN W=1.08u L=0.18u
+M5 n1 b n2 gnd CMOSN W=1.08u L=0.18u
+M6 n2 c gnd gnd CMOSN W=1.08u L=0.18u
+
+.ends nand3
+
+* NAND4
+
+.subckt nand4 a b c d y vdd gnd
+
+M1 y a vdd vdd CMOSP W=0.72u L=0.18u
+M2 y b vdd vdd CMOSP W=0.72u L=0.18u
+M3 y c vdd vdd CMOSP W=0.72u L=0.18u
+M4 y d vdd vdd CMOSP W=0.72u L=0.18u
+
+M5 y a n1 gnd CMOSN W=1.44u L=0.18u
+M6 n1 b n2 gnd CMOSN W=1.44u L=0.18u
+M7 n2 c n3 gnd CMOSN W=1.44u L=0.18u
+M8 n3 d gnd gnd CMOSN W=1.44u L=0.18u
+
+.ends nand4
+
+* NAND5
+
+.subckt nand5 a b c d e y vdd gnd
+
+M1 y a vdd vdd CMOSP W=0.72u L=0.18u
+M2 y b vdd vdd CMOSP W=0.72u L=0.18u
+M3 y c vdd vdd CMOSP W=0.72u L=0.18u
+M4 y d vdd vdd CMOSP W=0.72u L=0.18u
+M5 y e vdd vdd CMOSP W=0.72u L=0.18u
+
+M6 y a n1 gnd CMOSN W=1.80u L=0.18u
+M7 n1 b n2 gnd CMOSN W=1.80u L=0.18u
+M8 n2 c n3 gnd CMOSN W=1.80u L=0.18u
+M9 n3 d n4 gnd CMOSN W=1.80u L=0.18u
+M10 n4 e gnd gnd CMOSN W=1.80u L=0.18u
+
+.ends nand5
+
+* NOR2
+
+.subckt nor2 a b y vdd gnd
+
+M1 n1 a vdd vdd CMOSP W=1.44u L=0.18u
+M2 y b n1 vdd CMOSP W=1.44u L=0.18u
+
+M3 y a gnd gnd CMOSN W=0.36u L=0.18u
+M4 y b gnd gnd CMOSN W=0.36u L=0.18u
+
+.ends nor2
+
+* AND2
+
+.subckt and2 a b y vdd gnd
+
+X1 a b n1 vdd gnd nand2
+X2 n1 y vdd gnd inv
+
+.ends and2
+
+* OR2
+
+.subckt or2 a b y vdd gnd
+
+X1 a b n1 vdd gnd nor2
+X2 n1 y vdd gnd inv
+
+.ends or2
+
+* 8-TRANSISTOR TG XOR
+
+.subckt xor2 a b y vdd gnd
+
+X1 a abar vdd gnd inv
+X2 b bbar vdd gnd inv
+
+* Transmission Gate 1
+M1 y abar b gnd CMOSN W=0.72u L=0.18u
+M2 y a b vdd CMOSP W=1.44u L=0.18u
+
+* Transmission Gate 2
+M3 y a bbar gnd CMOSN W=0.72u L=0.18u
+M4 y abar bbar vdd CMOSP W=1.44u L=0.18u
+
+.ends xor2
+
+* 8-TRANSISTOR TG XNOR
+
+.subckt xnor2 a b y vdd gnd
+
+X1 a abar vdd gnd inv
+X2 b bbar vdd gnd inv
+
+* Transmission Gate 1
+M1 y abar bbar gnd CMOSN W=0.72u L=0.18u
+M2 y a bbar vdd CMOSP W=1.44u L=0.18u
+
+* Transmission Gate 2
+M3 y a b gnd CMOSN W=0.72u L=0.18u
+M4 y abar b vdd CMOSP W=1.44u L=0.18u
+
+.ends xnor2
+
+* AOI21
+* Y = NOT(A*B+C)
+
+.subckt aoi21 a b c y vdd gnd
+
+* Pull-up network
+
+M1 n1 a vdd vdd CMOSP W=1.44u L=0.18u
+M2 n1 b vdd vdd CMOSP W=1.44u L=0.18u
+M3 y c n1 vdd CMOSP W=1.44u L=0.18u
+
+* Pull-down network
+
+M4 y c gnd gnd CMOSN W=0.36u L=0.18u
+M5 y a n2 gnd CMOSN W=0.72u L=0.18u
+M6 n2 b gnd gnd CMOSN W=0.72u L=0.18u
+
+.ends aoi21
+
+* PROPAGATE AND GENERATE BLOCK
+* P = A XOR B
+* G = A AND B
+* R = A OR B
+
+.subckt pg a b p g r vdd gnd
+
+XP a b p vdd gnd xor2
+XG a b g vdd gnd and2
+XR a b r vdd gnd or2
+
+.ends pg
+
+* OPTIMIZED CARRY LOOKAHEAD GENERATOR
+* Direct NAND-Based Architecture
+
+.subckt clg4 r0 r1 r2 r3 g0 g1 g2 g3
++ cin cb1 cb2 cb3 cout vdd gnd
+
+* Complemented generate signals
+
+XIG1 g1 gb1 vdd gnd inv
+XIG2 g2 gb2 vdd gnd inv
+XIG3 g3 gb3 vdd gnd inv
+
+* CARRY C1
+* C1 = G0 + R0*Cin
+
+XC1 r0 cin g0 cb1 vdd gnd aoi21
+
+* CARRY C2
+* C2 = G1 + R1*G0 + R1*R0*Cin
+
+X21 r1 g0 n21 vdd gnd nand2
+
+X22 r1 r0 cin n22 vdd gnd nand3
+
+XC2 gb1 n21 n22 c2 vdd gnd nand3
+
+XCB2 c2 cb2 vdd gnd inv
+
+* CARRY C3
+* C3 = G2 + R2*G1
+*      + R2*R1*G0
+*      + R2*R1*R0*Cin
+
+X31 r2 g1 n31 vdd gnd nand2
+
+X32 r2 r1 g0 n32 vdd gnd nand3
+
+X33 r2 r1 r0 cin n33 vdd gnd nand4
+
+XC3 gb2 n31 n32 n33 c3 vdd gnd nand4
+
+XCB3 c3 cb3 vdd gnd inv
+
+* CARRY C4
+* C4 = G3 + R3*G2
+*      + R3*R2*G1
+*      + R3*R2*R1*G0
+*      + R3*R2*R1*R0*Cin
+
+X41 r3 g2 n41 vdd gnd nand2
+
+X42 r3 r2 g1 n42 vdd gnd nand3
+
+X43 r3 r2 r1 g0 n43 vdd gnd nand4
+
+X44 r3 r2 r1 r0 cin n44 vdd gnd nand5
+
+XC4 gb3 n41 n42 n43 n44 cout vdd gnd nand5
+
+.ends clg4
+
+* 4-BIT SUM GENERATION BLOCK
+
+.subckt sum4 p0 p1 p2 p3 cin cb1 cb2 cb3
++ s0 s1 s2 s3 vdd gnd
+
+XS0 p0 cin s0 vdd gnd xor2
+
+XS1 p1 cb1 s1 vdd gnd xnor2
+
+XS2 p2 cb2 s2 vdd gnd xnor2
+
+XS3 p3 cb3 s3 vdd gnd xnor2
+
+.ends sum4
+
+* COMPLETE OPTIMIZED 4-BIT CLA
+
+.subckt cla4 a0 a1 a2 a3 b0 b1 b2 b3
++ cin s0 s1 s2 s3 cout vdd gnd
+
+* Four propagate and generate blocks
+
+XPG0 a0 b0 p0 g0 r0 vdd gnd pg
+XPG1 a1 b1 p1 g1 r1 vdd gnd pg
+XPG2 a2 b2 p2 g2 r2 vdd gnd pg
+XPG3 a3 b3 p3 g3 r3 vdd gnd pg
+
+* Optimized carry lookahead generator
+
+XCLG r0 r1 r2 r3 g0 g1 g2 g3
++ cin cb1 cb2 cb3 cout vdd gnd clg4
+
+* Sum generation block
+
+XSUM p0 p1 p2 p3 cin cb1 cb2 cb3
++ s0 s1 s2 s3 vdd gnd sum4
+
+.ends cla4
+
+* TESTBENCH
+
+VDD vdd 0 DC 1.8
+
+* OPERAND A
+
+VA0 a0 0 DC 1.8
+VA2 a2 0 DC 1.8
+
+VA1 a1 0 PWL(0 1.8
++ 4.5n 1.8 4.52n 0
++ 10n 0)
+
+VA3 a3 0 PWL(0 1.8
++ 4.5n 1.8 4.52n 0
++ 10n 0)
+
+* OPERAND B
+
+VB0 b0 0 PWL(0 0
++ 2.5n 0 2.52n 1.8
++ 3.5n 1.8 3.52n 0
++ 5.5n 0 5.52n 1.8
++ 10n 1.8)
+
+VB1 b1 0 PWL(0 0
++ 5.5n 0 5.52n 1.8
++ 10n 1.8)
+
+VB2 b2 0 DC 0
+
+VB3 b3 0 PWL(0 0
++ 8.5n 0 8.52n 1.8
++ 10n 1.8)
+
+* CARRY INPUT
+
+VCIN cin 0 PWL(0 0
++ 0.5n 0 0.52n 1.8
++ 1.5n 1.8 1.52n 0
++ 6.5n 0 6.52n 1.8
++ 7.5n 1.8 7.52n 0
++ 10n 0)
+
+* INSTANTIATE OPTIMIZED CLA
+
+XCLA a0 a1 a2 a3 b0 b1 b2 b3
++ cin s0 s1 s2 s3 cout vdd 0 cla4
+
+* OUTPUT LOAD INVERTERS
+* Wp = 20 lambda = 1.8um
+* Wn = 10 lambda = 0.9um
+* L  = 2 lambda  = 0.18um
+
+Mp0 l0 s0 vdd vdd CMOSP W=1.8u L=0.18u
+Mn0 l0 s0 0 0 CMOSN W=0.9u L=0.18u
+
+Mp1 l1 s1 vdd vdd CMOSP W=1.8u L=0.18u
+Mn1 l1 s1 0 0 CMOSN W=0.9u L=0.18u
+
+Mp2 l2 s2 vdd vdd CMOSP W=1.8u L=0.18u
+Mn2 l2 s2 0 0 CMOSN W=0.9u L=0.18u
+
+Mp3 l3 s3 vdd vdd CMOSP W=1.8u L=0.18u
+Mn3 l3 s3 0 0 CMOSN W=0.9u L=0.18u
+
+* Carry output load
+
+Mp4 l4 cout vdd vdd CMOSP W=1.8u L=0.18u
+Mn4 l4 cout 0 0 CMOSN W=0.9u L=0.18u
+
+* TRANSIENT ANALYSIS
+
+.temp 27
+.tran 1p 10n 0 1p
+
+.control
+
+run
+
+* CRITICAL PATH TEST 1
+* A = 1111
+* B = 0000
+* Cin toggles
+
+* S0
+
+meas tran tphl_s0 TRIG v(cin) VAL=0.9 TD=0.2n RISE=1 TARG v(s0) VAL=0.9 TD=0.2n FALL=1
+
+meas tran tplh_s0 TRIG v(cin) VAL=0.9 TD=1n FALL=1 TARG v(s0) VAL=0.9 TD=1n RISE=1
+
+* S1
+
+meas tran tphl_s1 TRIG v(cin) VAL=0.9 TD=0.2n RISE=1 TARG v(s1) VAL=0.9 TD=0.2n FALL=1
+
+meas tran tplh_s1 TRIG v(cin) VAL=0.9 TD=1n FALL=1 TARG v(s1) VAL=0.9 TD=1n RISE=1
+
+* S2
+
+meas tran tphl_s2 TRIG v(cin) VAL=0.9 TD=0.2n RISE=1 TARG v(s2) VAL=0.9 TD=0.2n FALL=1
+
+meas tran tplh_s2 TRIG v(cin) VAL=0.9 TD=1n FALL=1 TARG v(s2) VAL=0.9 TD=1n RISE=1
+
+* S3
+
+meas tran tphl_s3 TRIG v(cin) VAL=0.9 TD=0.2n RISE=1 TARG v(s3) VAL=0.9 TD=0.2n FALL=1
+
+meas tran tplh_s3 TRIG v(cin) VAL=0.9 TD=1n FALL=1 TARG v(s3) VAL=0.9 TD=1n RISE=1
+
+* Cout
+
+meas tran tplh_cout TRIG v(cin) VAL=0.9 TD=0.2n RISE=1 TARG v(cout) VAL=0.9 TD=0.2n RISE=1
+
+meas tran tphl_cout TRIG v(cin) VAL=0.9 TD=1n FALL=1 TARG v(cout) VAL=0.9 TD=1n FALL=1
+
+* CRITICAL PATH TEST 2
+* A = 1111
+* Cin = 0
+* B0 toggles
+
+meas tran tplh_b0_cout TRIG v(b0) VAL=0.9 TD=2n RISE=1 TARG v(cout) VAL=0.9 TD=2n RISE=1
+
+meas tran tphl_b0_cout TRIG v(b0) VAL=0.9 TD=3n FALL=1 TARG v(cout) VAL=0.9 TD=3n FALL=1
+
+meas tran tphl_b0_s3 TRIG v(b0) VAL=0.9 TD=2n RISE=1 TARG v(s3) VAL=0.9 TD=2n FALL=1
+
+meas tran tplh_b0_s3 TRIG v(b0) VAL=0.9 TD=3n FALL=1 TARG v(s3) VAL=0.9 TD=3n RISE=1
+
+* CONVERT DELAYS TO PICOSECONDS
+
+let tphl_s0_ps = tphl_s0*1e12
+let tplh_s0_ps = tplh_s0*1e12
+
+let tphl_s1_ps = tphl_s1*1e12
+let tplh_s1_ps = tplh_s1*1e12
+
+let tphl_s2_ps = tphl_s2*1e12
+let tplh_s2_ps = tplh_s2*1e12
+
+let tphl_s3_ps = tphl_s3*1e12
+let tplh_s3_ps = tplh_s3*1e12
+
+let tphl_cout_ps = tphl_cout*1e12
+let tplh_cout_ps = tplh_cout*1e12
+
+let tplh_b0_cout_ps = tplh_b0_cout*1e12
+let tphl_b0_cout_ps = tphl_b0_cout*1e12
+
+let tphl_b0_s3_ps = tphl_b0_s3*1e12
+let tplh_b0_s3_ps = tplh_b0_s3*1e12
+
+* PRINT DELAY RESULTS
+
+echo ======================================
+echo OPTIMIZED CLA PROPAGATION DELAYS
+echo ======================================
+
+print tphl_s0_ps tplh_s0_ps
+print tphl_s1_ps tplh_s1_ps
+print tphl_s2_ps tplh_s2_ps
+print tphl_s3_ps tplh_s3_ps
+print tphl_cout_ps tplh_cout_ps
+
+echo ======================================
+echo OPERAND TO OUTPUT DELAYS
+echo ======================================
+
+print tplh_b0_cout_ps tphl_b0_cout_ps
+print tphl_b0_s3_ps tplh_b0_s3_ps
+
+* MAXIMUM MEASURED DELAY
+
+let max_delay = tphl_s0_ps
+
+foreach d tplh_s0_ps tphl_s1_ps tplh_s1_ps tphl_s2_ps tplh_s2_ps tphl_s3_ps tplh_s3_ps tphl_cout_ps tplh_cout_ps tplh_b0_cout_ps tphl_b0_cout_ps tphl_b0_s3_ps tplh_b0_s3_ps
+
+    if ($d gt max_delay)
+        let max_delay = $d
+    end
+
+end
+
+let baseline_delay = 470.6164
+
+let delay_improvement = 100*(baseline_delay-max_delay)/baseline_delay
+
+let comb_limit_GHz = 1000/max_delay
+
+let estimated_fmax_GHz = 1000/(max_delay+150)
+
+echo ======================================
+echo OPTIMIZATION RESULTS
+echo ======================================
+
+print baseline_delay
+print max_delay
+print delay_improvement
+print comb_limit_GHz
+print estimated_fmax_GHz
+
+* FUNCTIONAL VERIFICATION
+
+let da0 = (v(a0) gt 0.9)
+let da1 = (v(a1) gt 0.9)
+let da2 = (v(a2) gt 0.9)
+let da3 = (v(a3) gt 0.9)
+
+let db0 = (v(b0) gt 0.9)
+let db1 = (v(b1) gt 0.9)
+let db2 = (v(b2) gt 0.9)
+let db3 = (v(b3) gt 0.9)
+
+let ds0 = (v(s0) gt 0.9)
+let ds1 = (v(s1) gt 0.9)
+let ds2 = (v(s2) gt 0.9)
+let ds3 = (v(s3) gt 0.9)
+
+let dcin = (v(cin) gt 0.9)
+let dcout = (v(cout) gt 0.9)
+
+let aval = da0+2*da1+4*da2+8*da3
+
+let bval = db0+2*db1+4*db2+8*db3
+
+let sumval = ds0+2*ds1+4*ds2+8*ds3+16*dcout
+
+let expected = aval+bval+dcin
+
+let error = abs(expected-sumval)
+
+* FUNCTIONAL CHECK AT STABLE SAMPLE TIMES
+
+meas tran err0 FIND error AT=0.25n
+meas tran err1 FIND error AT=1.25n
+meas tran err2 FIND error AT=2.25n
+meas tran err3 FIND error AT=3.25n
+meas tran err4 FIND error AT=4.25n
+meas tran err5 FIND error AT=5.25n
+meas tran err6 FIND error AT=6.25n
+meas tran err7 FIND error AT=7.25n
+meas tran err8 FIND error AT=8.25n
+meas tran err9 FIND error AT=9.75n
+
+let total_sample_error = err0+err1+err2+err3+err4+err5+err6+err7+err8+err9
+
+print total_sample_error
+
+* WAVEFORMS
+
+set curplottitle="Navya-2025102017-Part1-CLA4-Optimized-Cin-Delay"
+
+plot v(cin) v(s0) v(s1) v(s2) v(s3) v(cout) xlimit 0 2n
+
+set curplottitle="Navya-2025102017-Part1-CLA4-Optimized-B0-Delay"
+
+plot v(b0) v(s3) v(cout) xlimit 2n 4.5n
+
+set curplottitle="Navya-2025102017-Part1-CLA4-Optimized-Outputs"
+
+plot v(s0) v(s1) v(s2) v(s3) v(cout)
+
+set curplottitle="Navya-2025102017-Part1-CLA4-Optimized-Inputs"
+
+plot aval bval
+
+set curplottitle="Navya-2025102017-Part1-CLA4-Optimized-Verification"
+
+plot expected sumval
+
+set curplottitle="Navya-2025102017-Part1-CLA4-Optimized-Error"
+
+plot error
+
+.endc
+
+.end

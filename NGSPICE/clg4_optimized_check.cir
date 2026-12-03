@@ -1,0 +1,309 @@
+* Navya-2025102017 | Optimized CLG4 verification
+.include "TSMC_180nm.txt"
+
+.subckt inv a y vdd gnd
+Mp y a vdd vdd CMOSP W=0.72u L=0.18u
+Mn y a gnd gnd CMOSN W=0.36u L=0.18u
+.ends inv
+
+.subckt inv_out a y vdd gnd
+Mp y a vdd vdd CMOSP W=1.44u L=0.18u
+Mn y a gnd gnd CMOSN W=0.72u L=0.18u
+.ends inv_out
+
+.subckt inv_clk a y vdd gnd
+Mp y a vdd vdd CMOSP W=2.88u L=0.18u
+Mn y a gnd gnd CMOSN W=1.44u L=0.18u
+.ends inv_clk
+
+.subckt nand2 a b y vdd gnd
+M1 y a vdd vdd CMOSP W=0.72u L=0.18u
+M2 y b vdd vdd CMOSP W=0.72u L=0.18u
+M3 y a n1 gnd CMOSN W=0.72u L=0.18u
+M4 n1 b gnd gnd CMOSN W=0.72u L=0.18u
+.ends nand2
+
+.subckt nand3 a b c y vdd gnd
+M1 y a vdd vdd CMOSP W=0.72u L=0.18u
+M2 y b vdd vdd CMOSP W=0.72u L=0.18u
+M3 y c vdd vdd CMOSP W=0.72u L=0.18u
+M4 y a n1 gnd CMOSN W=1.08u L=0.18u
+M5 n1 b n2 gnd CMOSN W=1.08u L=0.18u
+M6 n2 c gnd gnd CMOSN W=1.08u L=0.18u
+.ends nand3
+
+.subckt nand4 a b c d y vdd gnd
+M1 y a vdd vdd CMOSP W=0.72u L=0.18u
+M2 y b vdd vdd CMOSP W=0.72u L=0.18u
+M3 y c vdd vdd CMOSP W=0.72u L=0.18u
+M4 y d vdd vdd CMOSP W=0.72u L=0.18u
+M5 y a n1 gnd CMOSN W=1.44u L=0.18u
+M6 n1 b n2 gnd CMOSN W=1.44u L=0.18u
+M7 n2 c n3 gnd CMOSN W=1.44u L=0.18u
+M8 n3 d gnd gnd CMOSN W=1.44u L=0.18u
+.ends nand4
+
+.subckt nand5 a b c d e y vdd gnd
+M1 y a vdd vdd CMOSP W=0.72u L=0.18u
+M2 y b vdd vdd CMOSP W=0.72u L=0.18u
+M3 y c vdd vdd CMOSP W=0.72u L=0.18u
+M4 y d vdd vdd CMOSP W=0.72u L=0.18u
+M5 y e vdd vdd CMOSP W=0.72u L=0.18u
+M6 y a n1 gnd CMOSN W=1.80u L=0.18u
+M7 n1 b n2 gnd CMOSN W=1.80u L=0.18u
+M8 n2 c n3 gnd CMOSN W=1.80u L=0.18u
+M9 n3 d n4 gnd CMOSN W=1.80u L=0.18u
+M10 n4 e gnd gnd CMOSN W=1.80u L=0.18u
+.ends nand5
+
+.subckt nor2 a b y vdd gnd
+M1 n1 a vdd vdd CMOSP W=1.44u L=0.18u
+M2 y b n1 vdd CMOSP W=1.44u L=0.18u
+M3 y a gnd gnd CMOSN W=0.36u L=0.18u
+M4 y b gnd gnd CMOSN W=0.36u L=0.18u
+.ends nor2
+
+.subckt and2 a b y vdd gnd
+X1 a b n1 vdd gnd nand2
+X2 n1 y vdd gnd inv
+.ends and2
+
+.subckt or2 a b y vdd gnd
+X1 a b n1 vdd gnd nor2
+X2 n1 y vdd gnd inv
+.ends or2
+
+.subckt xor2 a b y vdd gnd
+X1 a abar vdd gnd inv
+X2 b bbar vdd gnd inv
+M1 y abar b gnd CMOSN W=0.72u L=0.18u
+M2 y a b vdd CMOSP W=1.44u L=0.18u
+M3 y a bbar gnd CMOSN W=0.72u L=0.18u
+M4 y abar bbar vdd CMOSP W=1.44u L=0.18u
+.ends xor2
+
+.subckt xnor2 a b y vdd gnd
+X1 a abar vdd gnd inv
+X2 b bbar vdd gnd inv
+M1 y abar bbar gnd CMOSN W=0.72u L=0.18u
+M2 y a bbar vdd CMOSP W=1.44u L=0.18u
+M3 y a b gnd CMOSN W=0.72u L=0.18u
+M4 y abar b vdd CMOSP W=1.44u L=0.18u
+.ends xnor2
+
+.subckt aoi21 a b c y vdd gnd
+M1 n1 a vdd vdd CMOSP W=1.44u L=0.18u
+M2 n1 b vdd vdd CMOSP W=1.44u L=0.18u
+M3 y c n1 vdd CMOSP W=1.44u L=0.18u
+M4 y c gnd gnd CMOSN W=0.36u L=0.18u
+M5 y a n2 gnd CMOSN W=0.72u L=0.18u
+M6 n2 b gnd gnd CMOSN W=0.72u L=0.18u
+.ends aoi21
+
+.subckt pg a b p g r vdd gnd
+XP a b p vdd gnd xor2
+XG a b g vdd gnd and2
+XR a b r vdd gnd or2
+.ends pg
+
+.subckt clg4 r0 r1 r2 r3 g0 g1 g2 g3
++ cin cb1 cb2 cb3 cout vdd gnd
+* Complemented generate signals
+XIG1 g1 gb1 vdd gnd inv
+XIG2 g2 gb2 vdd gnd inv
+XIG3 g3 gb3 vdd gnd inv
+* Carry C1
+XC1 r0 cin g0 cb1 vdd gnd aoi21
+* Carry C2
+X21 r1 g0 n21 vdd gnd nand2
+X22 r1 r0 cin n22 vdd gnd nand3
+XC2 gb1 n21 n22 c2 vdd gnd nand3
+XCB2 c2 cb2 vdd gnd inv
+* Carry C3
+X31 r2 g1 n31 vdd gnd nand2
+X32 r2 r1 g0 n32 vdd gnd nand3
+X33 r2 r1 r0 cin n33 vdd gnd nand4
+XC3 gb2 n31 n32 n33 c3 vdd gnd nand4
+XCB3 c3 cb3 vdd gnd inv
+* Carry C4
+X41 r3 g2 n41 vdd gnd nand2
+X42 r3 r2 g1 n42 vdd gnd nand3
+X43 r3 r2 r1 g0 n43 vdd gnd nand4
+X44 r3 r2 r1 r0 cin n44 vdd gnd nand5
+XC4 gb3 n41 n42 n43 n44 cout vdd gnd nand5
+.ends clg4
+
+.subckt sum4 p0 p1 p2 p3 cin cb1 cb2 cb3
++ s0 s1 s2 s3 vdd gnd
+XS0 p0 cin s0 vdd gnd xor2
+XS1 p1 cb1 s1 vdd gnd xnor2
+XS2 p2 cb2 s2 vdd gnd xnor2
+XS3 p3 cb3 s3 vdd gnd xnor2
+.ends sum4
+
+.subckt cla4 a0 a1 a2 a3 b0 b1 b2 b3
++ cin s0 s1 s2 s3 cout vdd gnd
+XPG0 a0 b0 p0 g0 r0 vdd gnd pg
+XPG1 a1 b1 p1 g1 r1 vdd gnd pg
+XPG2 a2 b2 p2 g2 r2 vdd gnd pg
+XPG3 a3 b3 p3 g3 r3 vdd gnd pg
+XCLG r0 r1 r2 r3 g0 g1 g2 g3
++ cin cb1 cb2 cb3 cout vdd gnd clg4
+XSUM p0 p1 p2 p3 cin cb1 cb2 cb3
++ s0 s1 s2 s3 vdd gnd sum4
+.ends cla4
+
+.subckt tg a y en enb vdd gnd
+Mn y en a gnd CMOSN W=0.72u L=0.18u
+Mp y enb a vdd CMOSP W=1.44u L=0.18u
+.ends tg
+
+.subckt dff d clk q vdd gnd
+XCLK clk clkb vdd gnd inv_clk
+* Master latch
+XMTG d m1 clkb clk vdd gnd tg
+XMI1 m1 m2 vdd gnd inv
+XMI2 m2 qm vdd gnd inv
+XMFB qm m1 clk clkb vdd gnd tg
+* Slave latch
+XSTG qm s1 clk clkb vdd gnd tg
+XSI1 s1 s2 vdd gnd inv
+XSI2 s2 q vdd gnd inv_out
+XSFB q s1 clkb clk vdd gnd tg
+.ends dff
+
+VDD vdd 0 DC 1.8
+
+* Carry input
+VCIN cin 0 PWL(0 0
++ 0.5n 0 0.52n 1.8
++ 1.5n 1.8 1.52n 0
++ 13n 0)
+
+* Propagate inputs
+VR0 r0 0 DC 1.8
+VR1 r1 0 DC 1.8
+VR3 r3 0 DC 1.8
+
+VR2 r2 0 PWL(0 1.8
++ 3.5n 1.8 3.52n 0
++ 6.5n 0 6.52n 1.8
++ 13n 1.8)
+
+* Generate inputs
+
+VG0 g0 0 PWL(0 0
++ 2.5n 0 2.52n 1.8
++ 5.5n 1.8 5.52n 0
++ 13n 0)
+
+VG1 g1 0 PWL(0 0
++ 8.5n 0 8.52n 1.8
++ 9.5n 1.8 9.52n 0
++ 13n 0)
+
+VG2 g2 0 PWL(0 0
++ 10.5n 0 10.52n 1.8
++ 11.5n 1.8 11.52n 0
++ 13n 0)
+
+VG3 g3 0 PWL(0 0
++ 4.5n 0 4.52n 1.8
++ 7.5n 1.8 7.52n 0
++ 13n 0)
+
+* Instantiate Carry Lookahead Generator
+
+XCLG r0 r1 r2 r3 g0 g1 g2 g3
++ cin cb1 cb2 cb3 cout vdd 0 clg4
+
+* Load for complemented C1
+Mp1 l1 cb1 vdd vdd CMOSP W=1.8u L=0.18u
+Mn1 l1 cb1 0 0 CMOSN W=0.9u L=0.18u
+
+* Load for complemented C2
+Mp2 l2 cb2 vdd vdd CMOSP W=1.8u L=0.18u
+Mn2 l2 cb2 0 0 CMOSN W=0.9u L=0.18u
+
+* Load for complemented C3
+Mp3 l3 cb3 vdd vdd CMOSP W=1.8u L=0.18u
+Mn3 l3 cb3 0 0 CMOSN W=0.9u L=0.18u
+
+* Load for Cout
+Mp4 l4 cout vdd vdd CMOSP W=1.8u L=0.18u
+Mn4 l4 cout 0 0 CMOSN W=0.9u L=0.18u
+
+.temp 27
+.tran 1p 13n 0 1p
+
+.control
+run
+
+* CARRY PROPAGATION DELAYS
+
+* Complemented Carry C1
+
+meas tran tphl_c1 TRIG v(cin) VAL=0.9 TD=0.2n RISE=1 TARG v(cb1) VAL=0.9 TD=0.2n FALL=1
+
+meas tran tplh_c1 TRIG v(cin) VAL=0.9 TD=1n FALL=1 TARG v(cb1) VAL=0.9 TD=1n RISE=1
+
+* Complemented Carry C2
+
+meas tran tphl_c2 TRIG v(cin) VAL=0.9 TD=0.2n RISE=1 TARG v(cb2) VAL=0.9 TD=0.2n FALL=1
+
+meas tran tplh_c2 TRIG v(cin) VAL=0.9 TD=1n FALL=1 TARG v(cb2) VAL=0.9 TD=1n RISE=1
+
+* Complemented Carry C3
+
+meas tran tphl_c3 TRIG v(cin) VAL=0.9 TD=0.2n RISE=1 TARG v(cb3) VAL=0.9 TD=0.2n FALL=1
+
+meas tran tplh_c3 TRIG v(cin) VAL=0.9 TD=1n FALL=1 TARG v(cb3) VAL=0.9 TD=1n RISE=1
+
+* Final Carry C4
+
+meas tran tplh_c4 TRIG v(cin) VAL=0.9 TD=0.2n RISE=1 TARG v(cout) VAL=0.9 TD=0.2n RISE=1
+
+meas tran tphl_c4 TRIG v(cin) VAL=0.9 TD=1n FALL=1 TARG v(cout) VAL=0.9 TD=1n FALL=1
+
+* Additional group generate path
+
+meas tran tg0_c4 TRIG v(g0) VAL=0.9 TD=2n RISE=1 TARG v(cout) VAL=0.9 TD=2n RISE=1
+
+* Convert to picoseconds
+
+let tphl_c1_ps = tphl_c1*1e12
+let tplh_c1_ps = tplh_c1*1e12
+
+let tphl_c2_ps = tphl_c2*1e12
+let tplh_c2_ps = tplh_c2*1e12
+
+let tphl_c3_ps = tphl_c3*1e12
+let tplh_c3_ps = tplh_c3*1e12
+
+let tphl_c4_ps = tphl_c4*1e12
+let tplh_c4_ps = tplh_c4*1e12
+
+let tg0_c4_ps = tg0_c4*1e12
+
+let tpd_c1_ps = (tphl_c1_ps+tplh_c1_ps)/2
+let tpd_c2_ps = (tphl_c2_ps+tplh_c2_ps)/2
+let tpd_c3_ps = (tphl_c3_ps+tplh_c3_ps)/2
+let tpd_c4_ps = (tphl_c4_ps+tplh_c4_ps)/2
+
+print tphl_c1_ps tplh_c1_ps tpd_c1_ps
+print tphl_c2_ps tplh_c2_ps tpd_c2_ps
+print tphl_c3_ps tplh_c3_ps tpd_c3_ps
+print tphl_c4_ps tplh_c4_ps tpd_c4_ps
+
+print tg0_c4_ps
+
+set curplottitle="Navya-2025102017-Part1-CLG4-Optimized"
+
+plot v(cin) v(cb1) v(cb2) v(cb3) v(cout)
+
+* Display carry propagation separately
+
+plot v(cin) v(cb1) v(cb2) v(cb3) v(cout) xlimit 0 2n
+
+.endc
+.end

@@ -1,0 +1,649 @@
+* Navya-2025102017
+* Part 2 - Independent SIMD Lane Verification
+* TSMC 180nm Technology
+* Supply Voltage = 1.8V
+* SIMD MODE = 1
+* Total Transistors = 424
+* Excluding Testbench Load Inverters
+
+.include "TSMC_180nm.txt"
+
+* INVERTER
+
+.subckt inv a y vdd gnd
+
+Mp y a vdd vdd CMOSP W=0.72u L=0.18u
+Mn y a gnd gnd CMOSN W=0.36u L=0.18u
+
+.ends inv
+
+* NAND2
+
+.subckt nand2 a b y vdd gnd
+
+M1 y a vdd vdd CMOSP W=0.72u L=0.18u
+M2 y b vdd vdd CMOSP W=0.72u L=0.18u
+
+M3 y a n1 gnd CMOSN W=0.72u L=0.18u
+M4 n1 b gnd gnd CMOSN W=0.72u L=0.18u
+
+.ends nand2
+
+* NAND3
+
+.subckt nand3 a b c y vdd gnd
+
+M1 y a vdd vdd CMOSP W=0.72u L=0.18u
+M2 y b vdd vdd CMOSP W=0.72u L=0.18u
+M3 y c vdd vdd CMOSP W=0.72u L=0.18u
+
+M4 y a n1 gnd CMOSN W=1.08u L=0.18u
+M5 n1 b n2 gnd CMOSN W=1.08u L=0.18u
+M6 n2 c gnd gnd CMOSN W=1.08u L=0.18u
+
+.ends nand3
+
+* NAND4
+
+.subckt nand4 a b c d y vdd gnd
+
+M1 y a vdd vdd CMOSP W=0.72u L=0.18u
+M2 y b vdd vdd CMOSP W=0.72u L=0.18u
+M3 y c vdd vdd CMOSP W=0.72u L=0.18u
+M4 y d vdd vdd CMOSP W=0.72u L=0.18u
+
+M5 y a n1 gnd CMOSN W=1.44u L=0.18u
+M6 n1 b n2 gnd CMOSN W=1.44u L=0.18u
+M7 n2 c n3 gnd CMOSN W=1.44u L=0.18u
+M8 n3 d gnd gnd CMOSN W=1.44u L=0.18u
+
+.ends nand4
+
+* NAND5
+
+.subckt nand5 a b c d e y vdd gnd
+
+M1 y a vdd vdd CMOSP W=0.72u L=0.18u
+M2 y b vdd vdd CMOSP W=0.72u L=0.18u
+M3 y c vdd vdd CMOSP W=0.72u L=0.18u
+M4 y d vdd vdd CMOSP W=0.72u L=0.18u
+M5 y e vdd vdd CMOSP W=0.72u L=0.18u
+
+M6 y a n1 gnd CMOSN W=1.80u L=0.18u
+M7 n1 b n2 gnd CMOSN W=1.80u L=0.18u
+M8 n2 c n3 gnd CMOSN W=1.80u L=0.18u
+M9 n3 d n4 gnd CMOSN W=1.80u L=0.18u
+M10 n4 e gnd gnd CMOSN W=1.80u L=0.18u
+
+.ends nand5
+
+* NOR2
+
+.subckt nor2 a b y vdd gnd
+
+M1 n1 a vdd vdd CMOSP W=1.44u L=0.18u
+M2 y b n1 vdd CMOSP W=1.44u L=0.18u
+
+M3 y a gnd gnd CMOSN W=0.36u L=0.18u
+M4 y b gnd gnd CMOSN W=0.36u L=0.18u
+
+.ends nor2
+
+* AND2
+
+.subckt and2 a b y vdd gnd
+
+X1 a b n1 vdd gnd nand2
+X2 n1 y vdd gnd inv
+
+.ends and2
+
+* OR2
+
+.subckt or2 a b y vdd gnd
+
+X1 a b n1 vdd gnd nor2
+X2 n1 y vdd gnd inv
+
+.ends or2
+
+* 8-TRANSISTOR XOR
+
+.subckt xor2 a b y vdd gnd
+
+X1 a abar vdd gnd inv
+X2 b bbar vdd gnd inv
+
+M1 y abar b gnd CMOSN W=0.72u L=0.18u
+M2 y a b vdd CMOSP W=1.44u L=0.18u
+
+M3 y a bbar gnd CMOSN W=0.72u L=0.18u
+M4 y abar bbar vdd CMOSP W=1.44u L=0.18u
+
+.ends xor2
+
+* 8-TRANSISTOR XNOR
+
+.subckt xnor2 a b y vdd gnd
+
+X1 a abar vdd gnd inv
+X2 b bbar vdd gnd inv
+
+M1 y abar bbar gnd CMOSN W=0.72u L=0.18u
+M2 y a bbar vdd CMOSP W=1.44u L=0.18u
+
+M3 y a b gnd CMOSN W=0.72u L=0.18u
+M4 y abar b vdd CMOSP W=1.44u L=0.18u
+
+.ends xnor2
+
+* AOI21
+
+.subckt aoi21 a b c y vdd gnd
+
+M1 n1 a vdd vdd CMOSP W=1.44u L=0.18u
+M2 n1 b vdd vdd CMOSP W=1.44u L=0.18u
+M3 y c n1 vdd CMOSP W=1.44u L=0.18u
+
+M4 y c gnd gnd CMOSN W=0.36u L=0.18u
+M5 y a n2 gnd CMOSN W=0.72u L=0.18u
+M6 n2 b gnd gnd CMOSN W=0.72u L=0.18u
+
+.ends aoi21
+
+* PROPAGATE AND GENERATE BLOCK
+
+.subckt pg a b p g r vdd gnd
+
+XP a b p vdd gnd xor2
+XG a b g vdd gnd and2
+XR a b r vdd gnd or2
+
+.ends pg
+
+* OPTIMIZED CARRY LOOKAHEAD GENERATOR
+
+.subckt clg4 r0 r1 r2 r3 g0 g1 g2 g3
++ cin cb1 cb2 cb3 cout vdd gnd
+
+XIG1 g1 gb1 vdd gnd inv
+XIG2 g2 gb2 vdd gnd inv
+XIG3 g3 gb3 vdd gnd inv
+
+* Carry C1
+
+XC1 r0 cin g0 cb1 vdd gnd aoi21
+
+* Carry C2
+
+X21 r1 g0 n21 vdd gnd nand2
+X22 r1 r0 cin n22 vdd gnd nand3
+
+XC2 gb1 n21 n22 c2 vdd gnd nand3
+XCB2 c2 cb2 vdd gnd inv
+
+* Carry C3
+
+X31 r2 g1 n31 vdd gnd nand2
+X32 r2 r1 g0 n32 vdd gnd nand3
+X33 r2 r1 r0 cin n33 vdd gnd nand4
+
+XC3 gb2 n31 n32 n33 c3 vdd gnd nand4
+XCB3 c3 cb3 vdd gnd inv
+
+* Carry C4
+
+X41 r3 g2 n41 vdd gnd nand2
+X42 r3 r2 g1 n42 vdd gnd nand3
+X43 r3 r2 r1 g0 n43 vdd gnd nand4
+X44 r3 r2 r1 r0 cin n44 vdd gnd nand5
+
+XC4 gb3 n41 n42 n43 n44 cout vdd gnd nand5
+
+.ends clg4
+
+* SUM GENERATION BLOCK
+
+.subckt sum4 p0 p1 p2 p3 cin cb1 cb2 cb3
++ s0 s1 s2 s3 vdd gnd
+
+XS0 p0 cin s0 vdd gnd xor2
+XS1 p1 cb1 s1 vdd gnd xnor2
+XS2 p2 cb2 s2 vdd gnd xnor2
+XS3 p3 cb3 s3 vdd gnd xnor2
+
+.ends sum4
+
+* COMPLETE OPTIMIZED 4-BIT CLA
+
+.subckt cla4 a0 a1 a2 a3 b0 b1 b2 b3
++ cin s0 s1 s2 s3 cout vdd gnd
+
+XPG0 a0 b0 p0 g0 r0 vdd gnd pg
+XPG1 a1 b1 p1 g1 r1 vdd gnd pg
+XPG2 a2 b2 p2 g2 r2 vdd gnd pg
+XPG3 a3 b3 p3 g3 r3 vdd gnd pg
+
+XCLG r0 r1 r2 r3 g0 g1 g2 g3
++ cin cb1 cb2 cb3 cout vdd gnd clg4
+
+XSUM p0 p1 p2 p3 cin cb1 cb2 cb3
++ s0 s1 s2 s3 vdd gnd sum4
+
+.ends cla4
+
+* Navya-2025102017
+* Optimized SIMD Carry Gating Cell
+
+.subckt carry_gate c4 mode cg vdd gnd
+
+XINV mode modeb vdd gnd inv
+
+XNAND c4 modeb ng vdd gnd nand2
+
+Mp cg ng vdd vdd CMOSP W=0.72u L=0.18u
+Mn cg ng gnd gnd CMOSN W=1.08u L=0.18u
+
+.ends carry_gate
+* COMPLETE 8-BIT SIMD CLA
+
+.subckt cla8_simd a0 a1 a2 a3 a4 a5 a6 a7
++ b0 b1 b2 b3 b4 b5 b6 b7
++ cin mode s0 s1 s2 s3 s4 s5 s6 s7
++ cout vdd gnd
+
+* Lower 4-bit CLA
+
+XCLA0 a0 a1 a2 a3 b0 b1 b2 b3
++ cin s0 s1 s2 s3 c4 vdd gnd cla4
+
+* Carry gating
+
+XGATE c4 mode cg vdd gnd carry_gate
+
+* Upper 4-bit CLA
+
+XCLA1 a4 a5 a6 a7 b4 b5 b6 b7
++ cg s4 s5 s6 s7 cout vdd gnd cla4
+
+.ends cla8_simd
+
+* OUTPUT LOAD INVERTER
+
+.subckt loadinv a y vdd gnd
+
+Mp y a vdd vdd CMOSP W=1.8u L=0.18u
+Mn y a gnd gnd CMOSN W=0.9u L=0.18u
+
+.ends loadinv
+
+* TESTBENCH
+
+VDD vdd 0 DC 1.8
+
+* SIMD Mode = 1
+
+VMODE mode 0 DC 1.8
+
+* Carry input = 0
+
+VCIN cin 0 DC 0
+
+* OPERAND A = FF = 255
+
+VA0 a0 0 DC 1.8
+VA1 a1 0 DC 1.8
+VA2 a2 0 DC 1.8
+VA3 a3 0 DC 1.8
+
+VA4 a4 0 DC 1.8
+VA5 a5 0 DC 1.8
+VA6 a6 0 DC 1.8
+VA7 a7 0 DC 1.8
+
+* INDEPENDENT OPERAND B SWITCHING
+*
+* Test 1: B = 00
+* Test 2: B = 01
+* Test 3: B = 11
+* Test 4: B = 10
+* Test 5: B = 00
+
+* Lower lane B0
+
+VB0 b0 0 PWL(0 0
++ 1n 0
++ 1.02n 1.8
++ 5n 1.8
++ 5.02n 0
++ 9n 0)
+
+* Upper lane B4
+
+VB4 b4 0 PWL(0 0
++ 3n 0
++ 3.02n 1.8
++ 7n 1.8
++ 7.02n 0
++ 9n 0)
+
+* Remaining B bits
+
+VB1 b1 0 DC 0
+VB2 b2 0 DC 0
+VB3 b3 0 DC 0
+
+VB5 b5 0 DC 0
+VB6 b6 0 DC 0
+VB7 b7 0 DC 0
+
+* INSTANTIATE SIMD CLA
+
+XADD a0 a1 a2 a3 a4 a5 a6 a7
++ b0 b1 b2 b3 b4 b5 b6 b7
++ cin mode s0 s1 s2 s3 s4 s5 s6 s7
++ cout vdd 0 cla8_simd
+
+* OUTPUT LOADS
+
+XL0 s0 l0 vdd 0 loadinv
+XL1 s1 l1 vdd 0 loadinv
+XL2 s2 l2 vdd 0 loadinv
+XL3 s3 l3 vdd 0 loadinv
+
+XL4 s4 l4 vdd 0 loadinv
+XL5 s5 l5 vdd 0 loadinv
+XL6 s6 l6 vdd 0 loadinv
+XL7 s7 l7 vdd 0 loadinv
+
+XLC cout lc vdd 0 loadinv
+
+* TRANSIENT ANALYSIS
+
+.temp 27
+
+.tran 1p 9n 0 1p
+
+.control
+
+set numdgt=9
+
+run
+
+* DIGITAL OUTPUT CONVERSION
+
+let d0 = (v(s0) gt 0.9)
+let d1 = (v(s1) gt 0.9)
+let d2 = (v(s2) gt 0.9)
+let d3 = (v(s3) gt 0.9)
+
+let d4 = (v(s4) gt 0.9)
+let d5 = (v(s5) gt 0.9)
+let d6 = (v(s6) gt 0.9)
+let d7 = (v(s7) gt 0.9)
+
+let dc4 = (v(xadd.c4) gt 0.9)
+let dc8 = (v(cout) gt 0.9)
+
+* DECIMAL LANE RESULTS
+
+let lower_sum = d0+2*d1+4*d2+8*d3
+
+let upper_sum = d4+2*d5+4*d6+8*d7
+
+let lower_result = lower_sum+16*dc4
+
+let upper_result = upper_sum+16*dc8
+
+let packed_sum = lower_sum+16*upper_sum
+
+* EXPECTED LANE RESULTS
+
+let db0 = (v(b0) gt 0.9)
+
+let db4 = (v(b4) gt 0.9)
+
+let expected_lower = 15+db0
+
+let expected_upper = 15+db4
+
+let expected_packed = 255-15*db0-240*db4
+
+let lower_error = abs(lower_result-expected_lower)
+
+let upper_error = abs(upper_result-expected_upper)
+
+* LOWER LANE VERIFICATION
+
+meas tran low1 FIND lower_result AT=0.5n
+meas tran low2 FIND lower_result AT=2.5n
+meas tran low3 FIND lower_result AT=4.5n
+meas tran low4 FIND lower_result AT=6.5n
+meas tran low5 FIND lower_result AT=8.5n
+
+let err_low = abs(low1-15)+abs(low2-16)+abs(low3-16)+abs(low4-15)+abs(low5-15)
+
+* UPPER LANE VERIFICATION
+
+meas tran up1 FIND upper_result AT=0.5n
+meas tran up2 FIND upper_result AT=2.5n
+meas tran up3 FIND upper_result AT=4.5n
+meas tran up4 FIND upper_result AT=6.5n
+meas tran up5 FIND upper_result AT=8.5n
+
+let err_up = abs(up1-15)+abs(up2-15)+abs(up3-16)+abs(up4-16)+abs(up5-15)
+
+* PACKED OUTPUT VERIFICATION
+
+meas tran pack1 FIND packed_sum AT=0.5n
+meas tran pack2 FIND packed_sum AT=2.5n
+meas tran pack3 FIND packed_sum AT=4.5n
+meas tran pack4 FIND packed_sum AT=6.5n
+meas tran pack5 FIND packed_sum AT=8.5n
+
+let err_pack = abs(pack1-255)+abs(pack2-240)+abs(pack3)+abs(pack4-15)+abs(pack5-255)
+
+* TOTAL FUNCTIONAL ERROR
+
+let total_error = err_low+err_up+err_pack
+
+echo ======================================
+echo Navya-2025102017
+echo INDEPENDENT SIMD LANE VERIFICATION
+echo ======================================
+
+echo LOWER LANE RESULTS
+
+print low1 low2 low3 low4 low5
+
+print err_low
+
+echo UPPER LANE RESULTS
+
+print up1 up2 up3 up4 up5
+
+print err_up
+
+echo PACKED SUM RESULTS
+
+print pack1 pack2 pack3 pack4 pack5
+
+print err_pack
+
+print total_error
+
+if (total_error lt 1e-6)
+
+    echo ALL SIMD FUNCTIONAL TESTS PASSED
+
+else
+
+    echo SIMD FUNCTIONAL TEST FAILED
+
+end
+
+* CARRY ISOLATION VERIFICATION
+
+meas tran cg_max MAX v(xadd.cg) FROM=0.2n TO=9n
+
+meas tran cg_min MIN v(xadd.cg) FROM=0.2n TO=9n
+
+echo ======================================
+echo CARRY ISOLATION RESULTS
+echo ======================================
+
+print cg_max cg_min
+
+if (cg_max lt 0.36)
+
+    echo INTER-LANE CARRY BLOCKING PASSED
+
+else
+
+    echo INTER-LANE CARRY BLOCKING FAILED
+
+end
+
+* LOWER LANE DELAY
+* B0 TO S3
+
+meas tran lower_hl TRIG v(b0) VAL=0.9 RISE=1 TARG v(s3) VAL=0.9 FALL=1
+
+meas tran lower_lh TRIG v(b0) VAL=0.9 FALL=1 TARG v(s3) VAL=0.9 RISE=1
+
+* UPPER LANE DELAY
+* B4 TO S7
+
+meas tran upper_hl TRIG v(b4) VAL=0.9 RISE=1 TARG v(s7) VAL=0.9 FALL=1
+
+meas tran upper_lh TRIG v(b4) VAL=0.9 FALL=1 TARG v(s7) VAL=0.9 RISE=1
+
+* LANE CARRY DELAY
+
+meas tran c4_lh TRIG v(b0) VAL=0.9 RISE=1 TARG v(xadd.c4) VAL=0.9 RISE=1
+
+meas tran c4_hl TRIG v(b0) VAL=0.9 FALL=1 TARG v(xadd.c4) VAL=0.9 FALL=1
+
+meas tran c8_lh TRIG v(b4) VAL=0.9 RISE=1 TARG v(cout) VAL=0.9 RISE=1
+
+meas tran c8_hl TRIG v(b4) VAL=0.9 FALL=1 TARG v(cout) VAL=0.9 FALL=1
+
+* DELAY UNIT CONVERSION
+
+let lower_hl_ps = lower_hl*1e12
+
+let lower_lh_ps = lower_lh*1e12
+
+let upper_hl_ps = upper_hl*1e12
+
+let upper_lh_ps = upper_lh*1e12
+
+let c4_lh_ps = c4_lh*1e12
+
+let c4_hl_ps = c4_hl*1e12
+
+let c8_lh_ps = c8_lh*1e12
+
+let c8_hl_ps = c8_hl*1e12
+
+let max_delay_ps = lower_hl_ps
+
+foreach d lower_lh_ps upper_hl_ps upper_lh_ps c4_lh_ps c4_hl_ps c8_lh_ps c8_hl_ps
+
+    if ($d gt max_delay_ps)
+
+        let max_delay_ps = $d
+
+    end
+
+end
+
+echo ======================================
+echo INDEPENDENT LANE DELAY RESULTS
+echo ======================================
+
+print lower_hl_ps lower_lh_ps
+
+print upper_hl_ps upper_lh_ps
+
+print c4_lh_ps c4_hl_ps
+
+print c8_lh_ps c8_hl_ps
+
+print max_delay_ps
+
+* POWER ANALYSIS
+
+let power = -v(vdd)*i(VDD)
+
+meas tran energy INTEG power FROM=0.5n TO=8.5n
+
+meas tran peak_power MAX power FROM=0.5n TO=8.5n
+
+let pavg_uw = energy/8n*1e6
+
+let peak_power_mw = peak_power*1e3
+
+let energy_pj = energy*1e12
+
+let pdp_fj = pavg_uw*max_delay_ps*1e-3
+
+let edp_fjps = pdp_fj*max_delay_ps
+
+echo ======================================
+echo INDEPENDENT SIMD POWER ANALYSIS
+echo ======================================
+
+print pavg_uw
+
+print peak_power_mw
+
+print energy_pj
+
+print pdp_fj
+
+print edp_fjps
+
+* WAVEFORMS
+
+set curplottitle="Navya-2025102017-Part2-SIMD-Independent-Inputs"
+
+plot v(b0) v(b4) ylimit -0.2 2.0
+
+set curplottitle="Navya-2025102017-Part2-SIMD-Independent-Carry"
+
+plot v(xadd.c4) v(xadd.cg) v(cout) ylimit -0.2 2.0
+
+set curplottitle="Navya-2025102017-Part2-SIMD-Lower-Lane"
+
+plot v(s0) v(s1) v(s2) v(s3)
+
+set curplottitle="Navya-2025102017-Part2-SIMD-Upper-Lane"
+
+plot v(s4) v(s5) v(s6) v(s7)
+
+set curplottitle="Navya-2025102017-Part2-SIMD-Lower-Verification"
+
+plot expected_lower lower_result
+
+set curplottitle="Navya-2025102017-Part2-SIMD-Upper-Verification"
+
+plot expected_upper upper_result
+
+set curplottitle="Navya-2025102017-Part2-SIMD-Independent-Lane-Results"
+
+plot lower_result upper_result
+
+set curplottitle="Navya-2025102017-Part2-SIMD-Packed-Verification"
+
+plot expected_packed packed_sum
+
+let power_mw = power*1e3
+
+set curplottitle="Navya-2025102017-Part2-SIMD-Independent-Power"
+
+plot power_mw
+
+.endc
+
+.end

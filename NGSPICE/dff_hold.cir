@@ -1,0 +1,202 @@
+* Navya-2025102017 | D Flip Flop Hold Time Characterization
+* Navya-2025102017
+* TSMC 180nm Technology
+
+.include "TSMC_180nm.txt"
+
+.param offset=300
+
+* NORMAL INVERTER
+
+.subckt inv a y vdd gnd
+
+Mp y a vdd vdd CMOSP W=0.72u L=0.18u
+Mn y a gnd gnd CMOSN W=0.36u L=0.18u
+
+.ends inv
+
+* OUTPUT INVERTER
+
+.subckt inv_out a y vdd gnd
+
+Mp y a vdd vdd CMOSP W=1.44u L=0.18u
+Mn y a gnd gnd CMOSN W=0.72u L=0.18u
+
+.ends inv_out
+
+* CLOCK INVERTER
+
+.subckt inv_clk a y vdd gnd
+
+Mp y a vdd vdd CMOSP W=2.88u L=0.18u
+Mn y a gnd gnd CMOSN W=1.44u L=0.18u
+
+.ends inv_clk
+
+* TRANSMISSION GATE
+
+.subckt tg a y en enb vdd gnd
+
+Mn y en a gnd CMOSN W=0.72u L=0.18u
+Mp y enb a vdd CMOSP W=1.44u L=0.18u
+
+.ends tg
+
+* POSITIVE EDGE TRIGGERED DFF
+
+.subckt dff d clk q vdd gnd
+
+* Complemented clock
+
+XCLK clk clkb vdd gnd inv_clk
+
+* Master latch
+
+XMTG d m1 clkb clk vdd gnd tg
+
+XMI1 m1 m2 vdd gnd inv
+XMI2 m2 qm vdd gnd inv
+
+XMFB qm m1 clk clkb vdd gnd tg
+
+* Slave latch
+
+XSTG qm s1 clk clkb vdd gnd tg
+
+XSI1 s1 s2 vdd gnd inv
+XSI2 s2 q vdd gnd inv_out
+
+XSFB q s1 clkb clk vdd gnd tg
+
+.ends dff
+
+* TESTBENCH
+
+VDD vdd 0 DC 1.8
+
+* First clock edge initializes Q
+* Second clock edge tests hold time
+* Second clock midpoint = 1.51ns
+
+VCLK clk 0 PULSE(0 1.8 0.5n 20p 20p
++ 480p 1n)
+
+* CAPTURE LOGIC 1
+* FOLLOWED BY FALLING DATA TRANSITION
+
+VDR dr 0 PWL(0 0
++ 1.2n 0
++ 1.22n 1.8
++ {1.5n+offset*1p} 1.8
++ {1.52n+offset*1p} 0
++ 2.3n 0)
+
+* CAPTURE LOGIC 0
+* FOLLOWED BY RISING DATA TRANSITION
+
+VDF df 0 PWL(0 1.8
++ 1.2n 1.8
++ 1.22n 0
++ {1.5n+offset*1p} 0
++ {1.52n+offset*1p} 1.8
++ 2.3n 1.8)
+
+* Instantiate D flip flops
+
+XDR dr clk qr vdd 0 dff
+
+XDF df clk qf vdd 0 dff
+
+* OUTPUT LOAD INVERTERS
+
+MPR lr qr vdd vdd CMOSP W=1.8u L=0.18u
+MNR lr qr 0 0 CMOSN W=0.9u L=0.18u
+
+MPF lf qf vdd vdd CMOSP W=1.8u L=0.18u
+MNF lf qf 0 0 CMOSN W=0.9u L=0.18u
+
+.temp 27
+
+.tran 1p 2.3n 0 1p
+
+.control
+
+* AUTOMATIC HOLD TIME SWEEP
+
+foreach off 300 250 200 150 120 100 80 60 50 40 30 20 10 5 0 -5 -10 -20 -30 -50
+
+    alterparam offset = $off
+
+    reset
+    run
+
+    echo ==================================
+    echo HOLD SEPARATION = $off ps
+    echo ==================================
+
+    * Check retained logic 1
+
+    meas tran qr_min MIN v(qr) FROM=1.85n TO=2.25n
+
+    * Check retained logic 0
+
+    meas tran qf_max MAX v(qf) FROM=1.85n TO=2.25n
+
+    * HOLD TEST FOR FALLING DATA
+
+    if (qr_min gt 1.44)
+
+        echo FALLING DATA HOLD: PASS
+
+        meas tran tcqr TRIG v(clk) VAL=0.9 TD=1.3n RISE=1 TARG v(qr) VAL=0.9 TD=1.3n RISE=1
+
+        let tcqr_ps = tcqr*1e12
+
+        print tcqr_ps
+
+    else
+
+        echo FALLING DATA HOLD: FAIL
+
+    end
+
+    * HOLD TEST FOR RISING DATA
+
+    if (qf_max lt 0.36)
+
+        echo RISING DATA HOLD: PASS
+
+        meas tran tcqf TRIG v(clk) VAL=0.9 TD=1.3n RISE=1 TARG v(qf) VAL=0.9 TD=1.3n FALL=1
+
+        let tcqf_ps = tcqf*1e12
+
+        print tcqf_ps
+
+    else
+
+        echo RISING DATA HOLD: FAIL
+
+    end
+
+    print qr_min qf_max
+
+end
+
+* REPRESENTATIVE HOLD WAVEFORMS
+
+alterparam offset = 100
+
+reset
+run
+
+set curplottitle="Navya-2025102017-Part1-DFF-Hold-Falling"
+
+plot v(dr) v(clk) v(qr) xlimit 1n 2.3n
+
+set curplottitle="Navya-2025102017-Part1-DFF-Hold-Rising"
+
+plot v(df) v(clk) v(qf) xlimit 1n 2.3n
+
+.endc
+
+.end

@@ -1,0 +1,238 @@
+* Navya-2025102017 | 4-bit Parallel Carry Lookahead Generator
+* Navya-2025102017
+
+.include "TSMC_180nm.txt"
+
+* INVERTER
+
+.subckt inv a y vdd gnd
+
+Mp y a vdd vdd CMOSP W=0.72u L=0.18u
+Mn y a gnd gnd CMOSN W=0.36u L=0.18u
+
+.ends inv
+
+* NAND2
+
+.subckt nand2 a b y vdd gnd
+
+M1 y a vdd vdd CMOSP W=0.72u L=0.18u
+M2 y b vdd vdd CMOSP W=0.72u L=0.18u
+
+M3 y a n1 gnd CMOSN W=0.72u L=0.18u
+M4 n1 b gnd gnd CMOSN W=0.72u L=0.18u
+
+.ends nand2
+
+* AND2
+
+.subckt and2 a b y vdd gnd
+
+X1 a b n1 vdd gnd nand2
+X2 n1 y vdd gnd inv
+
+.ends and2
+
+* AOI21
+* Y = NOT(A*B + C)
+
+.subckt aoi21 a b c y vdd gnd
+
+* Pull-up network
+M1 n1 a vdd vdd CMOSP W=1.44u L=0.18u
+M2 n1 b vdd vdd CMOSP W=1.44u L=0.18u
+M3 y c n1 vdd CMOSP W=1.44u L=0.18u
+
+* Pull-down network
+M4 y c gnd gnd CMOSN W=0.36u L=0.18u
+M5 y a n2 gnd CMOSN W=0.72u L=0.18u
+M6 n2 b gnd gnd CMOSN W=0.72u L=0.18u
+
+.ends aoi21
+
+* GROUP PROPAGATE AND GENERATE
+* Rout = Rh*Rl
+* Gout = Gh + Rh*Gl
+
+.subckt group rh gh rl gl rout gout vdd gnd
+
+XR rh rl rout vdd gnd and2
+
+XG rh gl gh gb vdd gnd aoi21
+XI gb gout vdd gnd inv
+
+.ends group
+
+* 4-BIT CARRY LOOKAHEAD GENERATOR
+
+.subckt clg4 r0 r1 r2 r3 g0 g1 g2 g3
++ cin cb1 cb2 cb3 cout vdd gnd
+
+* Stage 1: Two-bit groups
+
+XGR10 r1 g1 r0 g0
++ r10 g10 vdd gnd group
+
+XGR32 r3 g3 r2 g2
++ r32 g32 vdd gnd group
+
+* Stage 2: Larger groups
+
+XGR20 r2 g2 r10 g10
++ r20 g20 vdd gnd group
+
+XGR30 r32 g32 r10 g10
++ r30 g30 vdd gnd group
+
+* Stage 3: Parallel carry generation
+
+XC1 r0 cin g0 cb1 vdd gnd aoi21
+
+XC2 r10 cin g10 cb2 vdd gnd aoi21
+
+XC3 r20 cin g20 cb3 vdd gnd aoi21
+
+XC4 r30 cin g30 cb4 vdd gnd aoi21
+
+* Restore final carry polarity
+XOUT cb4 cout vdd gnd inv
+
+.ends clg4
+
+* TESTBENCH
+
+VDD vdd 0 DC 1.8
+
+* Carry input
+VCIN cin 0 PWL(0 0
++ 0.5n 0 0.52n 1.8
++ 1.5n 1.8 1.52n 0
++ 13n 0)
+
+* Propagate inputs
+VR0 r0 0 DC 1.8
+VR1 r1 0 DC 1.8
+VR3 r3 0 DC 1.8
+
+VR2 r2 0 PWL(0 1.8
++ 3.5n 1.8 3.52n 0
++ 6.5n 0 6.52n 1.8
++ 13n 1.8)
+
+* Generate inputs
+
+VG0 g0 0 PWL(0 0
++ 2.5n 0 2.52n 1.8
++ 5.5n 1.8 5.52n 0
++ 13n 0)
+
+VG1 g1 0 PWL(0 0
++ 8.5n 0 8.52n 1.8
++ 9.5n 1.8 9.52n 0
++ 13n 0)
+
+VG2 g2 0 PWL(0 0
++ 10.5n 0 10.52n 1.8
++ 11.5n 1.8 11.52n 0
++ 13n 0)
+
+VG3 g3 0 PWL(0 0
++ 4.5n 0 4.52n 1.8
++ 7.5n 1.8 7.52n 0
++ 13n 0)
+
+* Instantiate Carry Lookahead Generator
+
+XCLG r0 r1 r2 r3 g0 g1 g2 g3
++ cin cb1 cb2 cb3 cout vdd 0 clg4
+
+* Load for complemented C1
+Mp1 l1 cb1 vdd vdd CMOSP W=1.8u L=0.18u
+Mn1 l1 cb1 0 0 CMOSN W=0.9u L=0.18u
+
+* Load for complemented C2
+Mp2 l2 cb2 vdd vdd CMOSP W=1.8u L=0.18u
+Mn2 l2 cb2 0 0 CMOSN W=0.9u L=0.18u
+
+* Load for complemented C3
+Mp3 l3 cb3 vdd vdd CMOSP W=1.8u L=0.18u
+Mn3 l3 cb3 0 0 CMOSN W=0.9u L=0.18u
+
+* Load for Cout
+Mp4 l4 cout vdd vdd CMOSP W=1.8u L=0.18u
+Mn4 l4 cout 0 0 CMOSN W=0.9u L=0.18u
+
+.temp 27
+.tran 1p 13n 0 1p
+
+.control
+run
+
+* CARRY PROPAGATION DELAYS
+
+* Complemented Carry C1
+
+meas tran tphl_c1 TRIG v(cin) VAL=0.9 TD=0.2n RISE=1 TARG v(cb1) VAL=0.9 TD=0.2n FALL=1
+
+meas tran tplh_c1 TRIG v(cin) VAL=0.9 TD=1n FALL=1 TARG v(cb1) VAL=0.9 TD=1n RISE=1
+
+* Complemented Carry C2
+
+meas tran tphl_c2 TRIG v(cin) VAL=0.9 TD=0.2n RISE=1 TARG v(cb2) VAL=0.9 TD=0.2n FALL=1
+
+meas tran tplh_c2 TRIG v(cin) VAL=0.9 TD=1n FALL=1 TARG v(cb2) VAL=0.9 TD=1n RISE=1
+
+* Complemented Carry C3
+
+meas tran tphl_c3 TRIG v(cin) VAL=0.9 TD=0.2n RISE=1 TARG v(cb3) VAL=0.9 TD=0.2n FALL=1
+
+meas tran tplh_c3 TRIG v(cin) VAL=0.9 TD=1n FALL=1 TARG v(cb3) VAL=0.9 TD=1n RISE=1
+
+* Final Carry C4
+
+meas tran tplh_c4 TRIG v(cin) VAL=0.9 TD=0.2n RISE=1 TARG v(cout) VAL=0.9 TD=0.2n RISE=1
+
+meas tran tphl_c4 TRIG v(cin) VAL=0.9 TD=1n FALL=1 TARG v(cout) VAL=0.9 TD=1n FALL=1
+
+* Additional group generate path
+
+meas tran tg0_c4 TRIG v(g0) VAL=0.9 TD=2n RISE=1 TARG v(cout) VAL=0.9 TD=2n RISE=1
+
+* Convert to picoseconds
+
+let tphl_c1_ps = tphl_c1*1e12
+let tplh_c1_ps = tplh_c1*1e12
+
+let tphl_c2_ps = tphl_c2*1e12
+let tplh_c2_ps = tplh_c2*1e12
+
+let tphl_c3_ps = tphl_c3*1e12
+let tplh_c3_ps = tplh_c3*1e12
+
+let tphl_c4_ps = tphl_c4*1e12
+let tplh_c4_ps = tplh_c4*1e12
+
+let tg0_c4_ps = tg0_c4*1e12
+
+let tpd_c1_ps = (tphl_c1_ps+tplh_c1_ps)/2
+let tpd_c2_ps = (tphl_c2_ps+tplh_c2_ps)/2
+let tpd_c3_ps = (tphl_c3_ps+tplh_c3_ps)/2
+let tpd_c4_ps = (tphl_c4_ps+tplh_c4_ps)/2
+
+print tphl_c1_ps tplh_c1_ps tpd_c1_ps
+print tphl_c2_ps tplh_c2_ps tpd_c2_ps
+print tphl_c3_ps tplh_c3_ps tpd_c3_ps
+print tphl_c4_ps tplh_c4_ps tpd_c4_ps
+
+print tg0_c4_ps
+
+set curplottitle="Navya-2025102017-Part1-CLG4"
+
+plot v(cin) v(cb1) v(cb2) v(cb3) v(cout)
+
+* Display carry propagation separately
+
+plot v(cin) v(cb1) v(cb2) v(cb3) v(cout) xlimit 0 2n
+
+.endc
+.end

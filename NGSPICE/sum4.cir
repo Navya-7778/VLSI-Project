@@ -1,0 +1,220 @@
+* Navya-2025102017 | 4-bit Sum Generation Block
+* Navya-2025102017
+
+.include "TSMC_180nm.txt"
+
+* INVERTER
+
+.subckt inv a y vdd gnd
+
+Mp y a vdd vdd CMOSP W=0.72u L=0.18u
+Mn y a gnd gnd CMOSN W=0.36u L=0.18u
+
+.ends inv
+
+* 8-TRANSISTOR XOR
+
+.subckt xor2 a b y vdd gnd
+
+X1 a abar vdd gnd inv
+X2 b bbar vdd gnd inv
+
+* Transmission gate 1
+M1 y abar b gnd CMOSN W=0.72u L=0.18u
+M2 y a b vdd CMOSP W=1.44u L=0.18u
+
+* Transmission gate 2
+M3 y a bbar gnd CMOSN W=0.72u L=0.18u
+M4 y abar bbar vdd CMOSP W=1.44u L=0.18u
+
+.ends xor2
+
+* 8-TRANSISTOR XNOR
+
+.subckt xnor2 a b y vdd gnd
+
+X1 a abar vdd gnd inv
+X2 b bbar vdd gnd inv
+
+* Transmission gate 1
+M1 y abar bbar gnd CMOSN W=0.72u L=0.18u
+M2 y a bbar vdd CMOSP W=1.44u L=0.18u
+
+* Transmission gate 2
+M3 y a b gnd CMOSN W=0.72u L=0.18u
+M4 y abar b vdd CMOSP W=1.44u L=0.18u
+
+.ends xnor2
+
+* 4-BIT SUM GENERATION BLOCK
+
+.subckt sum4 p0 p1 p2 p3 cin cb1 cb2 cb3
++ s0 s1 s2 s3 vdd gnd
+
+* S0 = P0 XOR Cin
+XS0 p0 cin s0 vdd gnd xor2
+
+* S1 = P1 XNOR Cbar1
+XS1 p1 cb1 s1 vdd gnd xnor2
+
+* S2 = P2 XNOR Cbar2
+XS2 p2 cb2 s2 vdd gnd xnor2
+
+* S3 = P3 XNOR Cbar3
+XS3 p3 cb3 s3 vdd gnd xnor2
+
+.ends sum4
+
+* TESTBENCH
+
+VDD vdd 0 DC 1.8
+
+* Propagate inputs P0 and P2
+
+VP02 p02 0 PWL(0 0
++ 1.5n 0 1.52n 1.8
++ 3.5n 1.8 3.52n 0
++ 4.5n 0 4.52n 1.8
++ 6.5n 1.8 6.52n 0
++ 8.5n 0 8.52n 1.8
++ 11n 1.8)
+
+* Propagate inputs P1 and P3
+
+VP13 p13 0 PWL(0 0
++ 1.5n 0 1.52n 1.8
++ 3.5n 1.8 3.52n 0
++ 4.5n 0 4.52n 1.8
++ 6.5n 1.8 6.52n 0
++ 11n 0)
+
+* Carry input C0
+
+VCIN cin 0 PWL(0 0
++ 0.5n 0 0.52n 1.8
++ 2.5n 1.8 2.52n 0
++ 5.5n 0 5.52n 1.8
++ 7.5n 1.8 7.52n 0
++ 11n 0)
+
+* Complemented carry inputs Cbar1 and Cbar3
+
+VCB13 cb13 0 PWL(0 1.8
++ 0.5n 1.8 0.52n 0
++ 2.5n 0 2.52n 1.8
++ 5.5n 1.8 5.52n 0
++ 7.5n 0 7.52n 1.8
++ 9.5n 1.8 9.52n 0
++ 11n 0)
+
+* Complemented carry input Cbar2
+
+VCB2 cb2 0 PWL(0 1.8
++ 0.5n 1.8 0.52n 0
++ 2.5n 0 2.52n 1.8
++ 5.5n 1.8 5.52n 0
++ 7.5n 0 7.52n 1.8
++ 11n 1.8)
+
+* Instantiate sum block
+
+XSUM p02 p13 p02 p13 cin cb13 cb2 cb13
++ s0 s1 s2 s3 vdd 0 sum4
+
+* OUTPUT LOAD INVERTERS
+* Wp = 20 lambda = 1.8um
+* Wn = 10 lambda = 0.9um
+
+Mp0 l0 s0 vdd vdd CMOSP W=1.8u L=0.18u
+Mn0 l0 s0 0 0 CMOSN W=0.9u L=0.18u
+
+Mp1 l1 s1 vdd vdd CMOSP W=1.8u L=0.18u
+Mn1 l1 s1 0 0 CMOSN W=0.9u L=0.18u
+
+Mp2 l2 s2 vdd vdd CMOSP W=1.8u L=0.18u
+Mn2 l2 s2 0 0 CMOSN W=0.9u L=0.18u
+
+Mp3 l3 s3 vdd vdd CMOSP W=1.8u L=0.18u
+Mn3 l3 s3 0 0 CMOSN W=0.9u L=0.18u
+
+.temp 27
+.tran 1p 11n 0 1p
+
+.control
+run
+
+* CARRY TO SUM DELAYS
+* P = 0
+
+meas tran tplh_s0 TRIG v(cin) VAL=0.9 TD=0.2n RISE=1 TARG v(s0) VAL=0.9 TD=0.2n RISE=1
+
+meas tran tphl_s0 TRIG v(cin) VAL=0.9 TD=7n FALL=1 TARG v(s0) VAL=0.9 TD=7n FALL=1
+
+meas tran tplh_s1 TRIG v(cb13) VAL=0.9 TD=0.2n FALL=1 TARG v(s1) VAL=0.9 TD=0.2n RISE=1
+
+meas tran tphl_s1 TRIG v(cb13) VAL=0.9 TD=7n RISE=1 TARG v(s1) VAL=0.9 TD=7n FALL=1
+
+meas tran tplh_s2 TRIG v(cb2) VAL=0.9 TD=0.2n FALL=1 TARG v(s2) VAL=0.9 TD=0.2n RISE=1
+
+meas tran tphl_s2 TRIG v(cb2) VAL=0.9 TD=7n RISE=1 TARG v(s2) VAL=0.9 TD=7n FALL=1
+
+meas tran tplh_s3 TRIG v(cb13) VAL=0.9 TD=0.2n FALL=1 TARG v(s3) VAL=0.9 TD=0.2n RISE=1
+
+meas tran tphl_s3 TRIG v(cb13) VAL=0.9 TD=7n RISE=1 TARG v(s3) VAL=0.9 TD=7n FALL=1
+
+* ADDITIONAL CARRY DELAYS
+* P = 1
+
+meas tran tplh_s0_p1 TRIG v(cin) VAL=0.9 TD=2n FALL=1 TARG v(s0) VAL=0.9 TD=2n RISE=1
+
+meas tran tphl_s0_p1 TRIG v(cin) VAL=0.9 TD=5n RISE=1 TARG v(s0) VAL=0.9 TD=5n FALL=1
+
+meas tran tplh_s1_p1 TRIG v(cb13) VAL=0.9 TD=2n RISE=1 TARG v(s1) VAL=0.9 TD=2n RISE=1
+
+meas tran tphl_s1_p1 TRIG v(cb13) VAL=0.9 TD=5n FALL=1 TARG v(s1) VAL=0.9 TD=5n FALL=1
+
+* CONVERT DELAYS TO PICOSECONDS
+
+let tplh_s0_ps = tplh_s0*1e12
+let tphl_s0_ps = tphl_s0*1e12
+
+let tplh_s1_ps = tplh_s1*1e12
+let tphl_s1_ps = tphl_s1*1e12
+
+let tplh_s2_ps = tplh_s2*1e12
+let tphl_s2_ps = tphl_s2*1e12
+
+let tplh_s3_ps = tplh_s3*1e12
+let tphl_s3_ps = tphl_s3*1e12
+
+let tplh_s0_p1_ps = tplh_s0_p1*1e12
+let tphl_s0_p1_ps = tphl_s0_p1*1e12
+
+let tplh_s1_p1_ps = tplh_s1_p1*1e12
+let tphl_s1_p1_ps = tphl_s1_p1*1e12
+
+let tpd_s0_ps = (tplh_s0_ps+tphl_s0_ps)/2
+let tpd_s1_ps = (tplh_s1_ps+tphl_s1_ps)/2
+let tpd_s2_ps = (tplh_s2_ps+tphl_s2_ps)/2
+let tpd_s3_ps = (tplh_s3_ps+tphl_s3_ps)/2
+
+print tplh_s0_ps tphl_s0_ps tpd_s0_ps
+print tplh_s1_ps tphl_s1_ps tpd_s1_ps
+print tplh_s2_ps tphl_s2_ps tpd_s2_ps
+print tplh_s3_ps tphl_s3_ps tpd_s3_ps
+
+print tplh_s0_p1_ps tphl_s0_p1_ps
+print tplh_s1_p1_ps tphl_s1_p1_ps
+
+* WAVEFORMS
+
+set curplottitle="Navya-2025102017-Part1-SUM4"
+
+plot v(s0) v(s1) v(s2) v(s3)
+
+plot v(p02) v(cin) v(s0)
+
+plot v(p13) v(cb13) v(s1)
+
+.endc
+.end

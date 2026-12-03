@@ -1,0 +1,89 @@
+* Navya-2025102017 | CMOS AOI21 Complex Gate
+* Navya-2025102017
+* Y = NOT(A*B + C)
+
+.include "TSMC_180nm.txt"
+
+VDD vdd 0 DC 1.8
+
+* Input signals
+VA a 0 PWL(0 0
++ 2.5n 0 2.52n 1.8
++ 6.5n 1.8 6.52n 0
++ 7.5n 0 7.52n 1.8
++ 9.5n 1.8 9.52n 0
++ 11.5n 0 11.52n 1.8
++ 14n 1.8)
+
+VB b 0 PWL(0 0
++ 3.5n 0 3.52n 1.8
++ 4.5n 1.8 4.52n 0
++ 5.5n 0 5.52n 1.8
++ 10.5n 1.8 10.52n 0
++ 14n 0)
+
+VC c 0 PWL(0 0
++ 0.5n 0 0.52n 1.8
++ 1.5n 1.8 1.52n 0
++ 8.5n 0 8.52n 1.8
++ 12.5n 1.8 12.52n 0
++ 14n 0)
+
+* Pull-up network
+M1 n1 a vdd vdd CMOSP W=1.44u L=0.18u
+M2 n1 b vdd vdd CMOSP W=1.44u L=0.18u
+M3 out c n1 vdd CMOSP W=1.44u L=0.18u
+
+* Pull-down network
+M4 out c 0 0 CMOSN W=0.36u L=0.18u
+M5 out a n2 0 CMOSN W=0.72u L=0.18u
+M6 n2 b 0 0 CMOSN W=0.72u L=0.18u
+
+* Load inverter
+M7 loadout out vdd vdd CMOSP W=1.8u L=0.18u
+M8 loadout out 0 0 CMOSN W=0.9u L=0.18u
+
+.temp 27
+.tran 1p 14n 0 1p
+
+.control
+run
+
+* Delay due to A, B=1 and C=0
+meas tran tphl_a TRIG v(a) VAL=0.9 TD=7n RISE=1 TARG v(out) VAL=0.9 TD=7n FALL=1
+
+meas tran tplh_a TRIG v(a) VAL=0.9 TD=6n FALL=1 TARG v(out) VAL=0.9 TD=6n RISE=1
+
+* Delay due to B, A=1 and C=0
+meas tran tphl_b TRIG v(b) VAL=0.9 TD=3n RISE=1 TARG v(out) VAL=0.9 TD=3n FALL=1
+
+meas tran tplh_b TRIG v(b) VAL=0.9 TD=4n FALL=1 TARG v(out) VAL=0.9 TD=4n RISE=1
+
+* Delay due to C, A=B=0
+meas tran tphl_c TRIG v(c) VAL=0.9 TD=0.2n RISE=1 TARG v(out) VAL=0.9 TD=0.2n FALL=1
+
+meas tran tplh_c TRIG v(c) VAL=0.9 TD=1n FALL=1 TARG v(out) VAL=0.9 TD=1n RISE=1
+
+* Convert delays to picoseconds
+let tphl_a_ps = tphl_a*1e12
+let tplh_a_ps = tplh_a*1e12
+
+let tphl_b_ps = tphl_b*1e12
+let tplh_b_ps = tplh_b*1e12
+
+let tphl_c_ps = tphl_c*1e12
+let tplh_c_ps = tplh_c*1e12
+
+let tpd_ps = (tphl_a_ps+tplh_a_ps+tphl_b_ps+tplh_b_ps+tphl_c_ps+tplh_c_ps)/6
+
+print tphl_a_ps tplh_a_ps
+print tphl_b_ps tplh_b_ps
+print tphl_c_ps tplh_c_ps
+print tpd_ps
+
+set curplottitle="Navya-2025102017-Part1-AOI21"
+
+plot v(a) v(b) v(c) v(out)
+
+.endc
+.end
