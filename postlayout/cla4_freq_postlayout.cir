@@ -1,0 +1,2085 @@
+* Navya-2025102017 | MAGIC2 compact extracted | cla4_reg
+* Navya-2025102017
+* TSMC 180nm Technology
+* Clock Frequency = 1.5 GHz
+
+.include "TSMC_180nm.lib"
+
+* NORMAL INVERTER
+
+
+* STRONG OUTPUT INVERTER
+
+
+* CLOCK INVERTER
+
+
+* NAND2
+
+
+* NAND3
+
+
+* NAND4
+
+
+* NAND5
+
+
+* NOR2
+
+
+* AND2
+
+
+* OR2
+
+
+* 8-TRANSISTOR XOR
+
+
+* 8-TRANSISTOR XNOR
+
+
+* AOI21
+
+
+* PROPAGATE AND GENERATE BLOCK
+
+
+* OPTIMIZED CARRY LOOKAHEAD GENERATOR
+
+
+* SUM GENERATION BLOCK
+
+
+* COMPLETE COMBINATIONAL CLA
+
+
+* TRANSMISSION GATE
+
+
+* POSITIVE EDGE TRIGGERED DFF
+
+
+* FREQUENCY SWEEP TESTBENCH
+* Navya-2025102017
+
+.param fghz=1.5
+.param tper={1n/fghz}
+
+VDD vdd 0 DC 1.8
+
+* Parameterized clock
+
+VCLK clk 0 PULSE(0 1.8 0.5n 20p 20p {tper/2-20p} {tper})
+
+* OPERAND A
+
+VA0 a0 0 DC 1.8
+VA2 a2 0 DC 1.8
+
+VA1 a1 0 PWL(0 1.8 {0.5n+4.5*tper} 1.8 {0.52n+4.5*tper} 0)
+
+VA3 a3 0 PWL(0 1.8 {0.5n+4.5*tper} 1.8 {0.52n+4.5*tper} 0)
+
+* OPERAND B
+
+VB0 b0 0 PWL(0 0 {0.5n+0.5*tper} 0 {0.52n+0.5*tper} 1.8 {0.5n+1.5*tper} 1.8 {0.52n+1.5*tper} 0 {0.5n+4.5*tper} 0 {0.52n+4.5*tper} 1.8)
+
+VB1 b1 0 PWL(0 0 {0.5n+4.5*tper} 0 {0.52n+4.5*tper} 1.8)
+
+VB2 b2 0 DC 0
+
+VB3 b3 0 PWL(0 0 {0.5n+6.5*tper} 0 {0.52n+6.5*tper} 1.8)
+
+* CARRY INPUT
+
+VCIN cin 0 PWL(0 0 {0.5n+2.5*tper} 0 {0.52n+2.5*tper} 1.8 {0.5n+3.5*tper} 1.8 {0.52n+3.5*tper} 0 {0.5n+5.5*tper} 0 {0.52n+5.5*tper} 1.8 {0.5n+6.5*tper} 1.8 {0.52n+6.5*tper} 0)
+* INPUT REGISTER BANK
+* 9 POSITIVE EDGE TRIGGERED DFFs
+
+Mreg_0 0 reg_n127 reg_n125 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_1 vdd reg_n127 reg_n125 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_2 a0 clk reg_n127 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_3 a0 reg_n123 reg_n127 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_4 0 clk reg_n123 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_5 vdd clk reg_n123 vdd CMOSP w=2.88e-06 l=1.8e-07 ad=3.888e-12 pd=8.46e-06 as=3.6288e-12 ps=8.28e-06
+Mreg_6 reg_n122 reg_n123 reg_n126 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_7 reg_n122 clk reg_n126 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_8 reg_n122 reg_n123 reg_n127 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_9 reg_n122 clk reg_n127 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_10 0 reg_n125 reg_n122 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_11 vdd reg_n125 reg_n122 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_12 aq0 clk reg_n126 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_13 aq0 reg_n123 reg_n126 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_14 0 reg_n124 aq0 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_15 vdd reg_n124 aq0 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_16 0 reg_n126 reg_n124 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_17 vdd reg_n126 reg_n124 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_18 0 reg_n133 reg_n131 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_19 vdd reg_n133 reg_n131 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_20 a1 clk reg_n133 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_21 a1 reg_n129 reg_n133 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_22 0 clk reg_n129 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_23 vdd clk reg_n129 vdd CMOSP w=2.88e-06 l=1.8e-07 ad=3.888e-12 pd=8.46e-06 as=3.6288e-12 ps=8.28e-06
+Mreg_24 reg_n128 reg_n129 reg_n132 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_25 reg_n128 clk reg_n132 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_26 reg_n128 reg_n129 reg_n133 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_27 reg_n128 clk reg_n133 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_28 0 reg_n131 reg_n128 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_29 vdd reg_n131 reg_n128 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_30 aq1 clk reg_n132 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_31 aq1 reg_n129 reg_n132 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_32 0 reg_n130 aq1 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_33 vdd reg_n130 aq1 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_34 0 reg_n132 reg_n130 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_35 vdd reg_n132 reg_n130 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_36 0 reg_n139 reg_n137 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_37 vdd reg_n139 reg_n137 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_38 a2 clk reg_n139 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_39 a2 reg_n135 reg_n139 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_40 0 clk reg_n135 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_41 vdd clk reg_n135 vdd CMOSP w=2.88e-06 l=1.8e-07 ad=3.888e-12 pd=8.46e-06 as=3.6288e-12 ps=8.28e-06
+Mreg_42 reg_n134 reg_n135 reg_n138 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_43 reg_n134 clk reg_n138 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_44 reg_n134 reg_n135 reg_n139 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_45 reg_n134 clk reg_n139 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_46 0 reg_n137 reg_n134 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_47 vdd reg_n137 reg_n134 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_48 aq2 clk reg_n138 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_49 aq2 reg_n135 reg_n138 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_50 0 reg_n136 aq2 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_51 vdd reg_n136 aq2 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_52 0 reg_n138 reg_n136 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_53 vdd reg_n138 reg_n136 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_54 0 reg_n145 reg_n143 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_55 vdd reg_n145 reg_n143 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_56 a3 clk reg_n145 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_57 a3 reg_n141 reg_n145 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_58 0 clk reg_n141 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_59 vdd clk reg_n141 vdd CMOSP w=2.88e-06 l=1.8e-07 ad=3.888e-12 pd=8.46e-06 as=3.6288e-12 ps=8.28e-06
+Mreg_60 reg_n140 reg_n141 reg_n144 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_61 reg_n140 clk reg_n144 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_62 reg_n140 reg_n141 reg_n145 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_63 reg_n140 clk reg_n145 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_64 0 reg_n143 reg_n140 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_65 vdd reg_n143 reg_n140 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_66 aq3 clk reg_n144 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_67 aq3 reg_n141 reg_n144 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_68 0 reg_n142 aq3 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_69 vdd reg_n142 aq3 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_70 0 reg_n144 reg_n142 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_71 vdd reg_n144 reg_n142 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_72 0 reg_n151 reg_n149 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_73 vdd reg_n151 reg_n149 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_74 b0 clk reg_n151 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_75 b0 reg_n147 reg_n151 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_76 0 clk reg_n147 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_77 vdd clk reg_n147 vdd CMOSP w=2.88e-06 l=1.8e-07 ad=3.888e-12 pd=8.46e-06 as=3.6288e-12 ps=8.28e-06
+Mreg_78 reg_n146 reg_n147 reg_n150 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_79 reg_n146 clk reg_n150 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_80 reg_n146 reg_n147 reg_n151 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_81 reg_n146 clk reg_n151 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_82 0 reg_n149 reg_n146 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_83 vdd reg_n149 reg_n146 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_84 bq0 clk reg_n150 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_85 bq0 reg_n147 reg_n150 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_86 0 reg_n148 bq0 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_87 vdd reg_n148 bq0 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_88 0 reg_n150 reg_n148 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_89 vdd reg_n150 reg_n148 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_90 0 reg_n157 reg_n155 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_91 vdd reg_n157 reg_n155 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_92 b1 clk reg_n157 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_93 b1 reg_n153 reg_n157 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_94 0 clk reg_n153 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_95 vdd clk reg_n153 vdd CMOSP w=2.88e-06 l=1.8e-07 ad=3.888e-12 pd=8.46e-06 as=3.6288e-12 ps=8.28e-06
+Mreg_96 reg_n152 reg_n153 reg_n156 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_97 reg_n152 clk reg_n156 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_98 reg_n152 reg_n153 reg_n157 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_99 reg_n152 clk reg_n157 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_100 0 reg_n155 reg_n152 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_101 vdd reg_n155 reg_n152 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_102 bq1 clk reg_n156 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_103 bq1 reg_n153 reg_n156 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_104 0 reg_n154 bq1 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_105 vdd reg_n154 bq1 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_106 0 reg_n156 reg_n154 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_107 vdd reg_n156 reg_n154 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_108 0 reg_n163 reg_n161 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_109 vdd reg_n163 reg_n161 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_110 b2 clk reg_n163 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_111 b2 reg_n159 reg_n163 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_112 0 clk reg_n159 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_113 vdd clk reg_n159 vdd CMOSP w=2.88e-06 l=1.8e-07 ad=3.888e-12 pd=8.46e-06 as=3.6288e-12 ps=8.28e-06
+Mreg_114 reg_n158 reg_n159 reg_n162 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_115 reg_n158 clk reg_n162 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_116 reg_n158 reg_n159 reg_n163 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_117 reg_n158 clk reg_n163 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_118 0 reg_n161 reg_n158 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_119 vdd reg_n161 reg_n158 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_120 bq2 clk reg_n162 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_121 bq2 reg_n159 reg_n162 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_122 0 reg_n160 bq2 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_123 vdd reg_n160 bq2 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_124 0 reg_n162 reg_n160 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_125 vdd reg_n162 reg_n160 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_126 0 reg_n169 reg_n167 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_127 vdd reg_n169 reg_n167 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_128 b3 clk reg_n169 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_129 b3 reg_n165 reg_n169 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_130 0 clk reg_n165 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_131 vdd clk reg_n165 vdd CMOSP w=2.88e-06 l=1.8e-07 ad=3.888e-12 pd=8.46e-06 as=3.6288e-12 ps=8.28e-06
+Mreg_132 reg_n164 reg_n165 reg_n168 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_133 reg_n164 clk reg_n168 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_134 reg_n164 reg_n165 reg_n169 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_135 reg_n164 clk reg_n169 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_136 0 reg_n167 reg_n164 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_137 vdd reg_n167 reg_n164 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_138 bq3 clk reg_n168 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_139 bq3 reg_n165 reg_n168 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_140 0 reg_n166 bq3 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_141 vdd reg_n166 bq3 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_142 0 reg_n168 reg_n166 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_143 vdd reg_n168 reg_n166 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_144 0 reg_n175 reg_n173 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_145 vdd reg_n175 reg_n173 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_146 cin clk reg_n175 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_147 cin reg_n171 reg_n175 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_148 0 clk reg_n171 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_149 vdd clk reg_n171 vdd CMOSP w=2.88e-06 l=1.8e-07 ad=3.888e-12 pd=8.46e-06 as=3.6288e-12 ps=8.28e-06
+Mreg_150 reg_n170 reg_n171 reg_n174 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_151 reg_n170 clk reg_n174 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_152 reg_n170 reg_n171 reg_n175 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_153 reg_n170 clk reg_n175 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_154 0 reg_n173 reg_n170 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_155 vdd reg_n173 reg_n170 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_156 cinq clk reg_n174 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_157 cinq reg_n171 reg_n174 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_158 0 reg_n172 cinq 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_159 vdd reg_n172 cinq vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_160 0 reg_n174 reg_n172 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_161 vdd reg_n174 reg_n172 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_162 0 bq0 reg_n120 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_163 reg_n120 aq0 reg_n50 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_164 vdd bq0 reg_n50 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_165 vdd aq0 reg_n50 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_166 reg_n71 reg_n38 reg_n63 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_167 reg_n71 aq0 reg_n63 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_168 bq0 aq0 reg_n63 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_169 bq0 reg_n38 reg_n63 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_170 0 bq0 reg_n71 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_171 vdd bq0 reg_n71 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_172 0 aq0 reg_n38 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_173 vdd aq0 reg_n38 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_174 0 bq1 reg_n78 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_175 vdd bq1 reg_n78 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_176 0 aq1 reg_n57 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_177 vdd aq1 reg_n57 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_178 0 reg_n81 reg_n60 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_179 vdd reg_n81 reg_n60 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_180 0 bq0 reg_n81 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_181 0 aq0 reg_n81 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_182 reg_n70 bq0 reg_n81 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_183 vdd aq0 reg_n70 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_184 0 reg_n50 reg_n36 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_185 vdd reg_n50 reg_n36 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_186 reg_n115 bq1 reg_n44 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_187 vdd aq1 reg_n115 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_188 0 reg_n86 reg_n52 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_189 vdd reg_n86 reg_n52 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_190 0 bq1 reg_n105 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_191 reg_n105 aq1 reg_n86 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_192 vdd bq1 reg_n86 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_193 vdd aq1 reg_n86 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_194 reg_n78 reg_n57 reg_n43 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_195 reg_n78 aq1 reg_n43 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_196 bq1 aq1 reg_n43 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_197 bq1 reg_n57 reg_n43 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_198 reg_n98 reg_n87 reg_n55 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_199 reg_n98 aq2 reg_n55 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_200 bq2 aq2 reg_n55 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_201 bq2 reg_n87 reg_n55 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_202 0 bq2 reg_n98 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_203 vdd bq2 reg_n98 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_204 0 aq2 reg_n87 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_205 vdd aq2 reg_n87 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_206 0 reg_n44 reg_n47 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_207 vdd reg_n44 reg_n47 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_208 0 bq1 reg_n44 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_209 0 aq1 reg_n44 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_210 0 reg_n106 reg_n49 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_211 vdd reg_n106 reg_n49 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_212 0 bq2 reg_n106 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_213 0 aq2 reg_n106 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_214 reg_n99 bq2 reg_n106 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_215 vdd aq2 reg_n99 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_216 0 reg_n45 reg_n88 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_217 vdd reg_n45 reg_n88 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_218 0 bq2 reg_n79 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_219 reg_n79 aq2 reg_n45 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_220 vdd bq2 reg_n45 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_221 vdd aq2 reg_n45 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_222 0 bq3 reg_n116 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_223 reg_n116 aq3 reg_n46 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_224 vdd bq3 reg_n46 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_225 vdd aq3 reg_n46 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_226 reg_n67 reg_n31 reg_n64 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_227 reg_n67 aq3 reg_n64 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_228 bq3 aq3 reg_n64 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_229 bq3 reg_n31 reg_n64 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_230 0 bq3 reg_n67 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_231 vdd bq3 reg_n67 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_232 0 aq3 reg_n31 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_233 vdd aq3 reg_n31 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_234 0 reg_n88 reg_n51 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_235 vdd reg_n88 reg_n51 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_236 0 reg_n52 reg_n100 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_237 vdd reg_n52 reg_n100 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_238 0 reg_n80 reg_n53 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_239 vdd reg_n80 reg_n53 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_240 0 bq3 reg_n80 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_241 0 aq3 reg_n80 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_242 reg_n68 bq3 reg_n80 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_243 vdd aq3 reg_n68 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_244 0 reg_n46 reg_n32 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_245 vdd reg_n46 reg_n32 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_246 0 reg_n36 reg_n117 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_247 reg_n117 reg_n47 reg_n107 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_248 vdd reg_n36 reg_n107 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_249 vdd reg_n47 reg_n107 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_250 0 cinq reg_n101 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_251 reg_n101 reg_n60 reg_n84 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_252 0 reg_n36 reg_n84 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_253 reg_n69 reg_n36 reg_n84 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_254 vdd cinq reg_n69 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_255 vdd reg_n60 reg_n69 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_256 0 reg_n32 reg_n33 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_257 vdd reg_n32 reg_n33 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_258 0 reg_n34 reg_n118 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.458e-12 pd=4.86e-06 as=1.3608e-12 ps=4.68e-06
+Mreg_259 reg_n118 reg_n107 reg_n112 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.458e-12 pd=4.86e-06 as=1.3608e-12 ps=4.68e-06
+Mreg_260 reg_n112 reg_n100 reg_n48 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.458e-12 pd=4.86e-06 as=1.3608e-12 ps=4.68e-06
+Mreg_261 vdd reg_n34 reg_n48 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_262 vdd reg_n107 reg_n48 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_263 vdd reg_n100 reg_n48 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_264 0 cinq reg_n90 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.458e-12 pd=4.86e-06 as=1.3608e-12 ps=4.68e-06
+Mreg_265 reg_n90 reg_n60 reg_n82 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.458e-12 pd=4.86e-06 as=1.3608e-12 ps=4.68e-06
+Mreg_266 reg_n82 reg_n47 reg_n34 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.458e-12 pd=4.86e-06 as=1.3608e-12 ps=4.68e-06
+Mreg_267 vdd cinq reg_n34 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_268 vdd reg_n60 reg_n34 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_269 vdd reg_n47 reg_n34 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_270 0 reg_n36 reg_n119 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.458e-12 pd=4.86e-06 as=1.3608e-12 ps=4.68e-06
+Mreg_271 reg_n119 reg_n47 reg_n113 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.458e-12 pd=4.86e-06 as=1.3608e-12 ps=4.68e-06
+Mreg_272 reg_n113 reg_n49 reg_n73 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.458e-12 pd=4.86e-06 as=1.3608e-12 ps=4.68e-06
+Mreg_273 vdd reg_n36 reg_n73 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_274 vdd reg_n47 reg_n73 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_275 vdd reg_n49 reg_n73 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_276 0 reg_n52 reg_n91 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_277 reg_n91 reg_n49 reg_n61 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_278 vdd reg_n52 reg_n61 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_279 vdd reg_n49 reg_n61 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_280 0 reg_n48 reg_n35 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_281 vdd reg_n48 reg_n35 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_282 vdd reg_n37 reg_n39 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_283 vdd reg_n73 reg_n39 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_284 vdd reg_n61 reg_n39 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_285 vdd reg_n51 reg_n39 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_286 0 cinq reg_n102 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_287 reg_n102 reg_n60 reg_n94 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_288 reg_n94 reg_n47 reg_n92 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_289 reg_n92 reg_n49 reg_n37 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_290 vdd cinq reg_n37 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_291 vdd reg_n60 reg_n37 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_292 vdd reg_n47 reg_n37 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_293 vdd reg_n49 reg_n37 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_294 vdd reg_n49 reg_n40 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_295 vdd reg_n53 reg_n40 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_296 0 reg_n88 reg_n109 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_297 reg_n109 reg_n53 reg_n89 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_298 vdd reg_n88 reg_n89 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_299 vdd reg_n53 reg_n89 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_300 0 reg_n39 reg_n77 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_301 vdd reg_n39 reg_n77 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_302 0 reg_n37 reg_n74 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_303 reg_n74 reg_n73 reg_n65 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_304 reg_n65 reg_n61 reg_n58 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_305 reg_n58 reg_n51 reg_n39 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_306 0 reg_n36 reg_n121 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_307 reg_n121 reg_n47 reg_n114 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_308 reg_n114 reg_n49 reg_n110 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_309 reg_n110 reg_n53 reg_n62 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_310 vdd reg_n36 reg_n62 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_311 vdd reg_n47 reg_n62 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_312 vdd reg_n49 reg_n62 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_313 vdd reg_n53 reg_n62 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_314 0 reg_n52 reg_n75 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.458e-12 pd=4.86e-06 as=1.3608e-12 ps=4.68e-06
+Mreg_315 reg_n75 reg_n49 reg_n66 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.458e-12 pd=4.86e-06 as=1.3608e-12 ps=4.68e-06
+Mreg_316 reg_n66 reg_n53 reg_n40 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.458e-12 pd=4.86e-06 as=1.3608e-12 ps=4.68e-06
+Mreg_317 vdd reg_n52 reg_n40 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_318 vdd reg_n89 cout vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_319 vdd reg_n33 cout vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_320 0 cinq reg_n111 0 CMOSN w=1.8e-06 l=1.8e-07 ad=2.43e-12 pd=6.3e-06 as=2.268e-12 ps=6.12e-06
+Mreg_321 reg_n111 reg_n60 reg_n108 0 CMOSN w=1.8e-06 l=1.8e-07 ad=2.43e-12 pd=6.3e-06 as=2.268e-12 ps=6.12e-06
+Mreg_322 reg_n108 reg_n47 reg_n103 0 CMOSN w=1.8e-06 l=1.8e-07 ad=2.43e-12 pd=6.3e-06 as=2.268e-12 ps=6.12e-06
+Mreg_323 reg_n103 reg_n49 reg_n95 0 CMOSN w=1.8e-06 l=1.8e-07 ad=2.43e-12 pd=6.3e-06 as=2.268e-12 ps=6.12e-06
+Mreg_324 reg_n95 reg_n53 reg_n41 0 CMOSN w=1.8e-06 l=1.8e-07 ad=2.43e-12 pd=6.3e-06 as=2.268e-12 ps=6.12e-06
+Mreg_325 vdd cinq reg_n41 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_326 vdd reg_n60 reg_n41 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_327 vdd reg_n47 reg_n41 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_328 vdd reg_n49 reg_n41 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_329 vdd reg_n53 reg_n41 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_330 0 cinq reg_n76 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_331 vdd cinq reg_n76 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_332 0 reg_n63 reg_n54 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_333 vdd reg_n63 reg_n54 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_334 0 reg_n41 reg_n104 0 CMOSN w=1.8e-06 l=1.8e-07 ad=2.43e-12 pd=6.3e-06 as=2.268e-12 ps=6.12e-06
+Mreg_335 reg_n104 reg_n62 reg_n96 0 CMOSN w=1.8e-06 l=1.8e-07 ad=2.43e-12 pd=6.3e-06 as=2.268e-12 ps=6.12e-06
+Mreg_336 reg_n96 reg_n40 reg_n93 0 CMOSN w=1.8e-06 l=1.8e-07 ad=2.43e-12 pd=6.3e-06 as=2.268e-12 ps=6.12e-06
+Mreg_337 reg_n93 reg_n89 reg_n83 0 CMOSN w=1.8e-06 l=1.8e-07 ad=2.43e-12 pd=6.3e-06 as=2.268e-12 ps=6.12e-06
+Mreg_338 reg_n83 reg_n33 cout 0 CMOSN w=1.8e-06 l=1.8e-07 ad=2.43e-12 pd=6.3e-06 as=2.268e-12 ps=6.12e-06
+Mreg_339 vdd reg_n41 cout vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_340 vdd reg_n62 cout vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_341 vdd reg_n40 cout vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_342 reg_n84 reg_n85 s1 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_343 reg_n84 reg_n43 s1 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_344 reg_n97 reg_n43 s1 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_345 reg_n97 reg_n85 s1 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_346 0 reg_n84 reg_n97 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_347 vdd reg_n84 reg_n97 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_348 0 reg_n43 reg_n85 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_349 vdd reg_n43 reg_n85 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_350 reg_n76 reg_n54 s0 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_351 reg_n76 reg_n63 s0 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_352 cinq reg_n63 s0 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_353 cinq reg_n54 s0 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_354 0 reg_n77 reg_n59 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_355 vdd reg_n77 reg_n59 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_356 0 reg_n64 reg_n56 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_357 vdd reg_n64 reg_n56 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_358 reg_n35 reg_n42 s2 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_359 reg_n35 reg_n55 s2 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_360 reg_n72 reg_n55 s2 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_361 reg_n72 reg_n42 s2 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_362 0 reg_n35 reg_n72 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_363 vdd reg_n35 reg_n72 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_364 0 reg_n55 reg_n42 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_365 vdd reg_n55 reg_n42 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_366 reg_n77 reg_n56 s3 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_367 reg_n77 reg_n64 s3 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_368 reg_n59 reg_n64 s3 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_369 reg_n59 reg_n56 s3 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_370 0 reg_n187 reg_n185 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_371 vdd reg_n187 reg_n185 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_372 s0 clk reg_n187 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_373 s0 reg_n183 reg_n187 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_374 0 clk reg_n183 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_375 vdd clk reg_n183 vdd CMOSP w=2.88e-06 l=1.8e-07 ad=3.888e-12 pd=8.46e-06 as=3.6288e-12 ps=8.28e-06
+Mreg_376 reg_n182 reg_n183 reg_n186 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_377 reg_n182 clk reg_n186 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_378 reg_n182 reg_n183 reg_n187 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_379 reg_n182 clk reg_n187 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_380 0 reg_n185 reg_n182 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_381 vdd reg_n185 reg_n182 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_382 qs0 clk reg_n186 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_383 qs0 reg_n183 reg_n186 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_384 0 reg_n184 qs0 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_385 vdd reg_n184 qs0 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_386 0 reg_n186 reg_n184 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_387 vdd reg_n186 reg_n184 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_388 0 reg_n193 reg_n191 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_389 vdd reg_n193 reg_n191 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_390 s1 clk reg_n193 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_391 s1 reg_n189 reg_n193 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_392 0 clk reg_n189 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_393 vdd clk reg_n189 vdd CMOSP w=2.88e-06 l=1.8e-07 ad=3.888e-12 pd=8.46e-06 as=3.6288e-12 ps=8.28e-06
+Mreg_394 reg_n188 reg_n189 reg_n192 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_395 reg_n188 clk reg_n192 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_396 reg_n188 reg_n189 reg_n193 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_397 reg_n188 clk reg_n193 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_398 0 reg_n191 reg_n188 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_399 vdd reg_n191 reg_n188 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_400 qs1 clk reg_n192 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_401 qs1 reg_n189 reg_n192 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_402 0 reg_n190 qs1 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_403 vdd reg_n190 qs1 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_404 0 reg_n192 reg_n190 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_405 vdd reg_n192 reg_n190 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_406 0 reg_n199 reg_n197 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_407 vdd reg_n199 reg_n197 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_408 s2 clk reg_n199 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_409 s2 reg_n195 reg_n199 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_410 0 clk reg_n195 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_411 vdd clk reg_n195 vdd CMOSP w=2.88e-06 l=1.8e-07 ad=3.888e-12 pd=8.46e-06 as=3.6288e-12 ps=8.28e-06
+Mreg_412 reg_n194 reg_n195 reg_n198 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_413 reg_n194 clk reg_n198 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_414 reg_n194 reg_n195 reg_n199 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_415 reg_n194 clk reg_n199 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_416 0 reg_n197 reg_n194 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_417 vdd reg_n197 reg_n194 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_418 qs2 clk reg_n198 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_419 qs2 reg_n195 reg_n198 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_420 0 reg_n196 qs2 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_421 vdd reg_n196 qs2 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_422 0 reg_n198 reg_n196 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_423 vdd reg_n198 reg_n196 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_424 0 reg_n205 reg_n203 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_425 vdd reg_n205 reg_n203 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_426 s3 clk reg_n205 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_427 s3 reg_n201 reg_n205 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_428 0 clk reg_n201 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_429 vdd clk reg_n201 vdd CMOSP w=2.88e-06 l=1.8e-07 ad=3.888e-12 pd=8.46e-06 as=3.6288e-12 ps=8.28e-06
+Mreg_430 reg_n200 reg_n201 reg_n204 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_431 reg_n200 clk reg_n204 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_432 reg_n200 reg_n201 reg_n205 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_433 reg_n200 clk reg_n205 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_434 0 reg_n203 reg_n200 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_435 vdd reg_n203 reg_n200 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_436 qs3 clk reg_n204 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_437 qs3 reg_n201 reg_n204 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_438 0 reg_n202 qs3 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_439 vdd reg_n202 qs3 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_440 0 reg_n204 reg_n202 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_441 vdd reg_n204 reg_n202 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_442 0 reg_n181 reg_n179 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_443 vdd reg_n181 reg_n179 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_444 cout clk reg_n181 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_445 cout reg_n177 reg_n181 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_446 0 clk reg_n177 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_447 vdd clk reg_n177 vdd CMOSP w=2.88e-06 l=1.8e-07 ad=3.888e-12 pd=8.46e-06 as=3.6288e-12 ps=8.28e-06
+Mreg_448 reg_n176 reg_n177 reg_n180 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_449 reg_n176 clk reg_n180 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_450 reg_n176 reg_n177 reg_n181 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_451 reg_n176 clk reg_n181 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_452 0 reg_n179 reg_n176 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_453 vdd reg_n179 reg_n176 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_454 qcout clk reg_n180 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_455 qcout reg_n177 reg_n180 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_456 0 reg_n178 qcout 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mreg_457 vdd reg_n178 qcout vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mreg_458 0 reg_n180 reg_n178 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mreg_459 vdd reg_n180 reg_n178 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Creg_0 a0 clk 4.789043e-16
+Creg_1 a0 0 2.48276602e-15
+Creg_2 a0 vdd 5.23191e-17
+Creg_3 a0 reg_n123 1.79374e-16
+Creg_4 a0 reg_n125 3.02424e-16
+Creg_5 a0 reg_n127 3.54427e-16
+Creg_6 a1 clk 4.965369e-16
+Creg_7 a1 0 4.23294662e-15
+Creg_8 a1 vdd 6.69731e-17
+Creg_9 a1 aq0 1.4654e-17
+Creg_10 a1 reg_n129 1.79374e-16
+Creg_11 a1 reg_n131 3.02424e-16
+Creg_12 a1 reg_n133 3.54427e-16
+Creg_13 a2 clk 4.965369e-16
+Creg_14 a2 0 6.78254672e-15
+Creg_15 a2 vdd 6.69731e-17
+Creg_16 a2 aq0 1.4654e-17
+Creg_17 a2 aq1 2.12807e-16
+Creg_18 a2 reg_n135 1.79374e-16
+Creg_19 a2 reg_n137 3.02424e-16
+Creg_20 a2 reg_n139 3.54427e-16
+Creg_21 a3 clk 4.965369e-16
+Creg_22 a3 0 9.47666672e-15
+Creg_23 a3 vdd 6.69731e-17
+Creg_24 a3 aq0 1.4654e-17
+Creg_25 a3 aq1 1.51223e-17
+Creg_26 a3 aq2 2.12807e-16
+Creg_27 a3 reg_n141 1.79374e-16
+Creg_28 a3 reg_n143 3.02424e-16
+Creg_29 a3 reg_n145 3.54427e-16
+Creg_30 b0 clk 4.965369e-16
+Creg_31 b0 0 1.217078672e-14
+Creg_32 b0 vdd 6.69731e-17
+Creg_33 b0 aq0 1.4654e-17
+Creg_34 b0 aq1 1.51223e-17
+Creg_35 b0 aq2 1.51223e-17
+Creg_36 b0 aq3 2.12807e-16
+Creg_37 b0 reg_n147 1.79374e-16
+Creg_38 b0 reg_n149 3.02424e-16
+Creg_39 b0 reg_n151 3.54427e-16
+Creg_40 b1 clk 4.965369e-16
+Creg_41 b1 0 1.486493672e-14
+Creg_42 b1 vdd 6.69731e-17
+Creg_43 b1 aq0 1.4654e-17
+Creg_44 b1 aq1 1.51223e-17
+Creg_45 b1 aq2 1.51223e-17
+Creg_46 b1 aq3 1.51223e-17
+Creg_47 b1 bq0 2.12807e-16
+Creg_48 b1 reg_n153 1.79374e-16
+Creg_49 b1 reg_n155 3.02424e-16
+Creg_50 b1 reg_n157 3.54427e-16
+Creg_51 b2 clk 4.965369e-16
+Creg_52 b2 0 1.755903672e-14
+Creg_53 b2 vdd 6.69731e-17
+Creg_54 b2 aq0 1.4654e-17
+Creg_55 b2 aq1 1.51223e-17
+Creg_56 b2 aq2 1.51223e-17
+Creg_57 b2 aq3 1.51223e-17
+Creg_58 b2 bq0 1.51223e-17
+Creg_59 b2 bq1 2.12807e-16
+Creg_60 b2 reg_n159 1.79374e-16
+Creg_61 b2 reg_n161 3.02424e-16
+Creg_62 b2 reg_n163 3.54427e-16
+Creg_63 b3 clk 4.965369e-16
+Creg_64 b3 0 2.025313672e-14
+Creg_65 b3 vdd 6.69731e-17
+Creg_66 b3 aq0 1.4654e-17
+Creg_67 b3 aq1 1.51223e-17
+Creg_68 b3 aq2 1.51223e-17
+Creg_69 b3 aq3 1.51223e-17
+Creg_70 b3 bq0 1.51223e-17
+Creg_71 b3 bq1 1.51223e-17
+Creg_72 b3 bq2 2.12807e-16
+Creg_73 b3 reg_n165 1.79374e-16
+Creg_74 b3 reg_n167 3.02424e-16
+Creg_75 b3 reg_n169 3.54427e-16
+Creg_76 cin clk 4.965369e-16
+Creg_77 cin 0 2.294723672e-14
+Creg_78 cin vdd 6.69731e-17
+Creg_79 cin aq0 1.4654e-17
+Creg_80 cin aq1 1.51223e-17
+Creg_81 cin aq2 1.51223e-17
+Creg_82 cin aq3 1.51223e-17
+Creg_83 cin bq0 1.51223e-17
+Creg_84 cin bq1 1.51223e-17
+Creg_85 cin bq2 1.51223e-17
+Creg_86 cin bq3 2.12807e-16
+Creg_87 cin reg_n171 1.79374e-16
+Creg_88 cin reg_n173 3.02424e-16
+Creg_89 cin reg_n175 3.54427e-16
+Creg_90 clk 0 9.24398592e-14
+Creg_91 clk qcout 2.206992e-16
+Creg_92 clk qs0 2.347678e-16
+Creg_93 clk qs1 2.347678e-16
+Creg_94 clk qs2 2.347678e-16
+Creg_95 clk qs3 2.347678e-16
+Creg_96 clk vdd 8.69903e-15
+Creg_97 clk reg_n122 2.62483e-16
+Creg_98 clk reg_n123 1.31243e-15
+Creg_99 clk reg_n126 2.94406e-16
+Creg_100 clk reg_n127 6.48813e-16
+Creg_101 clk aq0 2.074268e-15
+Creg_102 clk reg_n128 2.62483e-16
+Creg_103 clk reg_n129 1.31243e-15
+Creg_104 clk reg_n132 2.94406e-16
+Creg_105 clk reg_n133 6.48813e-16
+Creg_106 clk aq1 2.489534e-16
+Creg_107 clk reg_n134 2.62483e-16
+Creg_108 clk reg_n135 1.31243e-15
+Creg_109 clk reg_n138 2.94406e-16
+Creg_110 clk reg_n139 6.48813e-16
+Creg_111 clk aq2 2.489534e-16
+Creg_112 clk reg_n140 2.62483e-16
+Creg_113 clk reg_n141 1.31243e-15
+Creg_114 clk reg_n144 2.94406e-16
+Creg_115 clk reg_n145 6.48813e-16
+Creg_116 clk aq3 2.489534e-16
+Creg_117 clk reg_n146 2.62483e-16
+Creg_118 clk reg_n147 1.31243e-15
+Creg_119 clk reg_n150 2.94406e-16
+Creg_120 clk reg_n151 6.48813e-16
+Creg_121 clk bq0 2.489534e-16
+Creg_122 clk reg_n152 2.62483e-16
+Creg_123 clk reg_n153 1.31243e-15
+Creg_124 clk reg_n156 2.94406e-16
+Creg_125 clk reg_n157 6.48813e-16
+Creg_126 clk bq1 2.489534e-16
+Creg_127 clk reg_n158 2.62483e-16
+Creg_128 clk reg_n159 1.31243e-15
+Creg_129 clk reg_n162 2.94406e-16
+Creg_130 clk reg_n163 6.48813e-16
+Creg_131 clk bq2 2.489534e-16
+Creg_132 clk reg_n164 2.62483e-16
+Creg_133 clk reg_n165 1.31243e-15
+Creg_134 clk reg_n168 2.94406e-16
+Creg_135 clk reg_n169 6.48813e-16
+Creg_136 clk bq3 2.489534e-16
+Creg_137 clk reg_n170 2.62483e-16
+Creg_138 clk reg_n171 1.31243e-15
+Creg_139 clk reg_n174 2.94406e-16
+Creg_140 clk reg_n175 6.48813e-16
+Creg_141 clk cinq 2.489534e-16
+Creg_142 clk reg_n176 2.62483e-16
+Creg_143 clk reg_n177 1.31243e-15
+Creg_144 clk reg_n180 2.94406e-16
+Creg_145 clk reg_n181 6.48813e-16
+Creg_146 clk cout 5.111908e-16
+Creg_147 clk reg_n182 2.62483e-16
+Creg_148 clk reg_n183 1.31243e-15
+Creg_149 clk reg_n186 2.94406e-16
+Creg_150 clk reg_n187 6.48813e-16
+Creg_151 clk s0 5.111908e-16
+Creg_152 clk reg_n188 2.62483e-16
+Creg_153 clk reg_n189 1.31243e-15
+Creg_154 clk reg_n192 2.94406e-16
+Creg_155 clk reg_n193 6.48813e-16
+Creg_156 clk s1 5.111908e-16
+Creg_157 clk reg_n194 2.62483e-16
+Creg_158 clk reg_n195 1.31243e-15
+Creg_159 clk reg_n198 2.94406e-16
+Creg_160 clk reg_n199 6.48813e-16
+Creg_161 clk s2 5.111908e-16
+Creg_162 clk reg_n200 2.62483e-16
+Creg_163 clk reg_n201 1.31243e-15
+Creg_164 clk reg_n204 2.94406e-16
+Creg_165 clk reg_n205 6.48813e-16
+Creg_166 clk s3 5.111908e-16
+Creg_167 0 qcout 2.932896654e-14
+Creg_168 0 qs0 1.819166654e-14
+Creg_169 0 qs1 8.42744654e-15
+Creg_170 0 qs2 8.68185654e-15
+Creg_171 0 qs3 8.93625654e-15
+Creg_172 0 vdd 7.338635867e-13
+Creg_173 0 reg_n31 2.182061e-15
+Creg_174 0 reg_n32 2.741739e-15
+Creg_175 0 reg_n33 6.06081e-15
+Creg_176 0 reg_n34 3.001604e-15
+Creg_177 0 reg_n35 6.511061e-15
+Creg_178 0 reg_n36 1.4798153e-14
+Creg_179 0 reg_n37 4.432225e-15
+Creg_180 0 reg_n38 2.440921e-15
+Creg_181 0 reg_n39 7.123134e-15
+Creg_182 0 reg_n40 6.0954774e-15
+Creg_183 0 reg_n41 4.189363e-15
+Creg_184 0 reg_n42 1.630775e-15
+Creg_185 0 reg_n43 9.124921e-15
+Creg_186 0 reg_n44 5.342337e-15
+Creg_187 0 reg_n45 2.538858e-15
+Creg_188 0 reg_n46 5.364776e-15
+Creg_189 0 reg_n47 1.6353101e-14
+Creg_190 0 reg_n48 5.882401e-15
+Creg_191 0 reg_n49 1.683576e-14
+Creg_192 0 reg_n50 5.741906e-15
+Creg_193 0 reg_n51 6.308906e-15
+Creg_194 0 reg_n52 1.2043583e-14
+Creg_195 0 reg_n53 9.948592e-15
+Creg_196 0 reg_n54 3.753296e-15
+Creg_197 0 reg_n55 1.1586361e-14
+Creg_198 0 reg_n56 2.9724376e-15
+Creg_199 0 reg_n57 4.2814133e-15
+Creg_200 0 reg_n58 1.625361e-15
+Creg_201 0 reg_n59 3.666062e-15
+Creg_202 0 reg_n60 1.2977167e-14
+Creg_203 0 reg_n61 6.35422e-15
+Creg_204 0 reg_n62 7.181336e-15
+Creg_205 0 reg_n63 1.531118e-14
+Creg_206 0 reg_n64 1.30711e-14
+Creg_207 0 reg_n65 1.67641e-15
+Creg_208 0 reg_n66 1.885413e-15
+Creg_209 0 reg_n67 4.68081e-15
+Creg_210 0 reg_n68 2.596232e-15
+Creg_211 0 reg_n69 3.180096e-15
+Creg_212 0 reg_n70 3.06814e-15
+Creg_213 0 reg_n71 5.1527e-15
+Creg_214 0 reg_n72 3.415088e-15
+Creg_215 0 reg_n73 7.924124e-15
+Creg_216 0 reg_n74 1.98833e-15
+Creg_217 0 reg_n75 2.2572372e-15
+Creg_218 0 reg_n76 5.3469914e-15
+Creg_219 0 reg_n77 9.715231e-15
+Creg_220 0 reg_n78 5.930569e-15
+Creg_221 0 reg_n79 2.95898e-15
+Creg_222 0 reg_n80 4.203281e-15
+Creg_223 0 reg_n81 4.391841e-15
+Creg_224 0 reg_n82 2.894119e-15
+Creg_225 0 reg_n83 2.211694e-15
+Creg_226 0 reg_n84 1.019728e-14
+Creg_227 0 reg_n85 2.9356516e-15
+Creg_228 0 reg_n86 5.169562e-15
+Creg_229 0 reg_n87 3.1112216e-15
+Creg_230 0 reg_n88 1.19992e-14
+Creg_231 0 reg_n89 7.920165e-15
+Creg_232 0 reg_n90 3.343485e-15
+Creg_233 0 reg_n91 2.2309244e-15
+Creg_234 0 reg_n92 3.056061e-15
+Creg_235 0 reg_n93 2.6715428e-15
+Creg_236 0 reg_n94 3.507588e-15
+Creg_237 0 reg_n95 3.11529e-15
+Creg_238 0 reg_n96 3.2480171e-15
+Creg_239 0 reg_n97 4.3195074e-15
+Creg_240 0 reg_n98 4.631033e-15
+Creg_241 0 reg_n99 2.9447774e-15
+Creg_242 0 reg_n100 4.916446e-15
+Creg_243 0 reg_n101 2.9187844e-15
+Creg_244 0 reg_n102 2.9058785e-15
+Creg_245 0 reg_n103 3.566816e-15
+Creg_246 0 reg_n104 3.3668071e-15
+Creg_247 0 reg_n105 3.1504702e-15
+Creg_248 0 reg_n106 5.889537e-15
+Creg_249 0 reg_n107 6.318159e-15
+Creg_250 0 reg_n108 3.0843571e-15
+Creg_251 0 reg_n109 3.2914629e-15
+Creg_252 0 reg_n110 3.3949658e-15
+Creg_253 0 reg_n111 3.2566971e-15
+Creg_254 0 reg_n112 3.0258215e-15
+Creg_255 0 reg_n113 3.2682115e-15
+Creg_256 0 reg_n114 3.36236e-15
+Creg_257 0 reg_n115 3.80568e-15
+Creg_258 0 reg_n116 3.5662172e-15
+Creg_259 0 reg_n117 3.7101229e-15
+Creg_260 0 reg_n118 4.1409257e-15
+Creg_261 0 reg_n119 3.5718515e-15
+Creg_262 0 reg_n120 3.8229272e-15
+Creg_263 0 reg_n121 3.65855e-15
+Creg_264 0 reg_n122 2.2800631e-15
+Creg_265 0 reg_n123 4.137629e-15
+Creg_266 0 reg_n124 1.453743e-15
+Creg_267 0 reg_n125 3.010564e-15
+Creg_268 0 reg_n126 3.942769e-15
+Creg_269 0 reg_n127 5.0642e-15
+Creg_270 0 aq0 1.41113589e-14
+Creg_271 0 reg_n128 2.2800631e-15
+Creg_272 0 reg_n129 4.137629e-15
+Creg_273 0 reg_n130 1.453743e-15
+Creg_274 0 reg_n131 3.010564e-15
+Creg_275 0 reg_n132 3.942769e-15
+Creg_276 0 reg_n133 5.0642e-15
+Creg_277 0 aq1 3.5713778e-14
+Creg_278 0 reg_n134 2.2800631e-15
+Creg_279 0 reg_n135 4.137629e-15
+Creg_280 0 reg_n136 1.453743e-15
+Creg_281 0 reg_n137 3.010564e-15
+Creg_282 0 reg_n138 3.942769e-15
+Creg_283 0 reg_n139 5.0642e-15
+Creg_284 0 aq2 2.84085177e-14
+Creg_285 0 reg_n140 2.2800631e-15
+Creg_286 0 reg_n141 4.137629e-15
+Creg_287 0 reg_n142 1.453743e-15
+Creg_288 0 reg_n143 3.010564e-15
+Creg_289 0 reg_n144 3.942769e-15
+Creg_290 0 reg_n145 5.0642e-15
+Creg_291 0 aq3 2.51474067e-14
+Creg_292 0 reg_n146 2.2800631e-15
+Creg_293 0 reg_n147 4.137629e-15
+Creg_294 0 reg_n148 1.453743e-15
+Creg_295 0 reg_n149 3.010564e-15
+Creg_296 0 reg_n150 3.942769e-15
+Creg_297 0 reg_n151 5.0642e-15
+Creg_298 0 bq0 2.56703377e-14
+Creg_299 0 reg_n152 2.2800631e-15
+Creg_300 0 reg_n153 4.137629e-15
+Creg_301 0 reg_n154 1.453743e-15
+Creg_302 0 reg_n155 3.010564e-15
+Creg_303 0 reg_n156 3.942769e-15
+Creg_304 0 reg_n157 5.0642e-15
+Creg_305 0 bq1 2.64341367e-14
+Creg_306 0 reg_n158 2.2800631e-15
+Creg_307 0 reg_n159 4.137629e-15
+Creg_308 0 reg_n160 1.453743e-15
+Creg_309 0 reg_n161 3.010564e-15
+Creg_310 0 reg_n162 3.942769e-15
+Creg_311 0 reg_n163 5.0642e-15
+Creg_312 0 bq2 2.02167027e-14
+Creg_313 0 reg_n164 2.2800631e-15
+Creg_314 0 reg_n165 4.137629e-15
+Creg_315 0 reg_n166 1.453743e-15
+Creg_316 0 reg_n167 3.010564e-15
+Creg_317 0 reg_n168 3.942769e-15
+Creg_318 0 reg_n169 5.0642e-15
+Creg_319 0 bq3 1.74373277e-14
+Creg_320 0 reg_n170 2.2800631e-15
+Creg_321 0 reg_n171 4.137629e-15
+Creg_322 0 reg_n172 1.453743e-15
+Creg_323 0 reg_n173 3.010564e-15
+Creg_324 0 reg_n174 3.942769e-15
+Creg_325 0 reg_n175 5.0642e-15
+Creg_326 0 cinq 2.57029667e-14
+Creg_327 0 reg_n176 2.2800631e-15
+Creg_328 0 reg_n177 4.137629e-15
+Creg_329 0 reg_n178 1.453743e-15
+Creg_330 0 reg_n179 3.010564e-15
+Creg_331 0 reg_n180 3.942769e-15
+Creg_332 0 reg_n181 5.0642e-15
+Creg_333 0 cout 1.77656562e-14
+Creg_334 0 reg_n182 2.2800631e-15
+Creg_335 0 reg_n183 4.137629e-15
+Creg_336 0 reg_n184 1.453743e-15
+Creg_337 0 reg_n185 3.010564e-15
+Creg_338 0 reg_n186 3.942769e-15
+Creg_339 0 reg_n187 5.0642e-15
+Creg_340 0 s0 1.06199089e-14
+Creg_341 0 reg_n188 2.2800631e-15
+Creg_342 0 reg_n189 4.137629e-15
+Creg_343 0 reg_n190 1.453743e-15
+Creg_344 0 reg_n191 3.010564e-15
+Creg_345 0 reg_n192 3.942769e-15
+Creg_346 0 reg_n193 5.0642e-15
+Creg_347 0 s1 1.20688533e-14
+Creg_348 0 reg_n194 2.2800631e-15
+Creg_349 0 reg_n195 4.137629e-15
+Creg_350 0 reg_n196 1.453743e-15
+Creg_351 0 reg_n197 3.010564e-15
+Creg_352 0 reg_n198 3.942769e-15
+Creg_353 0 reg_n199 5.0642e-15
+Creg_354 0 s2 1.09866393e-14
+Creg_355 0 reg_n200 2.2800631e-15
+Creg_356 0 reg_n201 4.137629e-15
+Creg_357 0 reg_n202 1.453743e-15
+Creg_358 0 reg_n203 3.010564e-15
+Creg_359 0 reg_n204 3.942769e-15
+Creg_360 0 reg_n205 5.0642e-15
+Creg_361 0 s3 8.2655089e-15
+Creg_362 qcout qs3 3.17009e-15
+Creg_363 qcout vdd 1.728409e-16
+Creg_364 qcout reg_n177 5.7315e-16
+Creg_365 qcout reg_n178 2.38918e-16
+Creg_366 qcout reg_n180 4.11606e-17
+Creg_367 qs0 qs1 2.56048e-15
+Creg_368 qs0 vdd 1.728409e-16
+Creg_369 qs0 cout 6.93848e-16
+Creg_370 qs0 reg_n183 5.7315e-16
+Creg_371 qs0 reg_n184 2.38918e-16
+Creg_372 qs0 reg_n186 4.11606e-17
+Creg_373 qs0 s1 1.48881e-17
+Creg_374 qs0 s2 1.4654e-17
+Creg_375 qs0 s3 1.4654e-17
+Creg_376 qs1 qs2 2.76368e-15
+Creg_377 qs1 vdd 1.728409e-16
+Creg_378 qs1 cout 1.48881e-17
+Creg_379 qs1 reg_n189 5.7315e-16
+Creg_380 qs1 reg_n190 2.38918e-16
+Creg_381 qs1 reg_n192 4.11606e-17
+Creg_382 qs1 s2 1.48881e-17
+Creg_383 qs1 s3 1.4654e-17
+Creg_384 qs2 qs3 2.96689e-15
+Creg_385 qs2 vdd 1.728409e-16
+Creg_386 qs2 cout 1.48881e-17
+Creg_387 qs2 reg_n195 5.7315e-16
+Creg_388 qs2 reg_n196 2.38918e-16
+Creg_389 qs2 reg_n198 4.11606e-17
+Creg_390 qs2 s3 1.48881e-17
+Creg_391 qs3 vdd 1.728409e-16
+Creg_392 qs3 cout 1.51223e-17
+Creg_393 qs3 reg_n201 5.7315e-16
+Creg_394 qs3 reg_n202 2.38918e-16
+Creg_395 qs3 reg_n204 4.11606e-17
+Creg_396 vdd reg_n31 1.02461e-16
+Creg_397 vdd reg_n32 9.61068e-16
+Creg_398 vdd reg_n33 3.55809e-16
+Creg_399 vdd reg_n34 3.26441e-16
+Creg_400 vdd reg_n35 3.8202e-16
+Creg_401 vdd reg_n36 7.85059e-16
+Creg_402 vdd reg_n37 3.90423e-16
+Creg_403 vdd reg_n38 1.02461e-16
+Creg_404 vdd reg_n39 2.64416e-16
+Creg_405 vdd reg_n40 1.00033e-15
+Creg_406 vdd reg_n41 4.18841e-16
+Creg_407 vdd reg_n42 1.02461e-16
+Creg_408 vdd reg_n43 5.17734e-16
+Creg_409 vdd reg_n44 1.93247e-16
+Creg_410 vdd reg_n45 2.43433e-16
+Creg_411 vdd reg_n46 9.76759e-16
+Creg_412 vdd reg_n47 4.54359e-15
+Creg_413 vdd reg_n48 8.11551e-16
+Creg_414 vdd reg_n49 3.56713e-15
+Creg_415 vdd reg_n50 1.2601e-15
+Creg_416 vdd reg_n51 2.56799e-16
+Creg_417 vdd reg_n52 1.7771e-15
+Creg_418 vdd reg_n53 3.29006e-15
+Creg_419 vdd reg_n54 7.50202e-17
+Creg_420 vdd reg_n55 1.69978e-15
+Creg_421 vdd reg_n56 7.44118e-17
+Creg_422 vdd reg_n57 7.41075e-17
+Creg_423 vdd reg_n59 3.32547e-17
+Creg_424 vdd reg_n60 2.14613e-15
+Creg_425 vdd reg_n61 2.52116e-16
+Creg_426 vdd reg_n62 1.00508e-15
+Creg_427 vdd reg_n63 1.63723e-15
+Creg_428 vdd reg_n64 1.29508e-15
+Creg_429 vdd reg_n66 2.68319e-17
+Creg_430 vdd reg_n67 7.38069e-17
+Creg_431 vdd reg_n68 4.70716e-17
+Creg_432 vdd reg_n69 7.06194e-17
+Creg_433 vdd reg_n70 4.70716e-17
+Creg_434 vdd reg_n71 7.38069e-17
+Creg_435 vdd reg_n72 7.38069e-17
+Creg_436 vdd reg_n73 2.62199e-16
+Creg_437 vdd reg_n75 2.71362e-17
+Creg_438 vdd reg_n76 4.09278e-16
+Creg_439 vdd reg_n77 1.5589e-15
+Creg_440 vdd reg_n78 1.18457e-15
+Creg_441 vdd reg_n79 2.71362e-17
+Creg_442 vdd reg_n80 2.41525e-16
+Creg_443 vdd reg_n81 2.41525e-16
+Creg_444 vdd reg_n82 2.77446e-17
+Creg_445 vdd reg_n83 2.68319e-17
+Creg_446 vdd reg_n84 4.32208e-16
+Creg_447 vdd reg_n85 8.84362e-17
+Creg_448 vdd reg_n86 2.86829e-16
+Creg_449 vdd reg_n87 1.66189e-15
+Creg_450 vdd reg_n88 6.00356e-16
+Creg_451 vdd reg_n89 1.16758e-15
+Creg_452 vdd reg_n90 2.80489e-17
+Creg_453 vdd reg_n91 2.74404e-17
+Creg_454 vdd reg_n92 2.77446e-17
+Creg_455 vdd reg_n93 2.71362e-17
+Creg_456 vdd reg_n94 2.80489e-17
+Creg_457 vdd reg_n95 2.77446e-17
+Creg_458 vdd reg_n96 2.77446e-17
+Creg_459 vdd reg_n97 7.56323e-17
+Creg_460 vdd reg_n98 7.47196e-17
+Creg_461 vdd reg_n99 4.67673e-17
+Creg_462 vdd reg_n100 2.30249e-16
+Creg_463 vdd reg_n101 2.74404e-17
+Creg_464 vdd reg_n102 2.80489e-17
+Creg_465 vdd reg_n103 2.80489e-17
+Creg_466 vdd reg_n104 2.80489e-17
+Creg_467 vdd reg_n105 2.80489e-17
+Creg_468 vdd reg_n106 2.28109e-16
+Creg_469 vdd reg_n107 2.26965e-16
+Creg_470 vdd reg_n108 2.80489e-17
+Creg_471 vdd reg_n109 2.80489e-17
+Creg_472 vdd reg_n111 2.80489e-17
+Creg_473 vdd reg_n115 4.79843e-17
+Creg_474 vdd reg_n122 7.14113e-17
+Creg_475 vdd reg_n123 1.68266e-16
+Creg_476 vdd reg_n124 1.82393e-16
+Creg_477 vdd reg_n125 3.55454e-16
+Creg_478 vdd reg_n126 6.54538e-16
+Creg_479 vdd reg_n127 3.13206e-16
+Creg_480 vdd aq0 4.418992e-15
+Creg_481 vdd reg_n128 7.14113e-17
+Creg_482 vdd reg_n129 1.68266e-16
+Creg_483 vdd reg_n130 1.82393e-16
+Creg_484 vdd reg_n131 3.55454e-16
+Creg_485 vdd reg_n132 6.54538e-16
+Creg_486 vdd reg_n133 3.13206e-16
+Creg_487 vdd aq1 2.6180437e-15
+Creg_488 vdd reg_n134 7.14113e-17
+Creg_489 vdd reg_n135 1.68266e-16
+Creg_490 vdd reg_n136 1.82393e-16
+Creg_491 vdd reg_n137 3.55454e-16
+Creg_492 vdd reg_n138 6.54538e-16
+Creg_493 vdd reg_n139 3.13206e-16
+Creg_494 vdd aq2 2.4700425e-15
+Creg_495 vdd reg_n140 7.14113e-17
+Creg_496 vdd reg_n141 1.68266e-16
+Creg_497 vdd reg_n142 1.82393e-16
+Creg_498 vdd reg_n143 3.55454e-16
+Creg_499 vdd reg_n144 6.54538e-16
+Creg_500 vdd reg_n145 3.13206e-16
+Creg_501 vdd aq3 2.5210525e-15
+Creg_502 vdd reg_n146 7.14113e-17
+Creg_503 vdd reg_n147 1.68266e-16
+Creg_504 vdd reg_n148 1.82393e-16
+Creg_505 vdd reg_n149 3.55454e-16
+Creg_506 vdd reg_n150 6.54538e-16
+Creg_507 vdd reg_n151 3.13206e-16
+Creg_508 vdd bq0 6.703715e-16
+Creg_509 vdd reg_n152 7.14113e-17
+Creg_510 vdd reg_n153 1.68266e-16
+Creg_511 vdd reg_n154 1.82393e-16
+Creg_512 vdd reg_n155 3.55454e-16
+Creg_513 vdd reg_n156 6.54538e-16
+Creg_514 vdd reg_n157 3.13206e-16
+Creg_515 vdd bq1 7.442825e-16
+Creg_516 vdd reg_n158 7.14113e-17
+Creg_517 vdd reg_n159 1.68266e-16
+Creg_518 vdd reg_n160 1.82393e-16
+Creg_519 vdd reg_n161 3.55454e-16
+Creg_520 vdd reg_n162 6.54538e-16
+Creg_521 vdd reg_n163 3.13206e-16
+Creg_522 vdd bq2 2.3640225e-15
+Creg_523 vdd reg_n164 7.14113e-17
+Creg_524 vdd reg_n165 1.68266e-16
+Creg_525 vdd reg_n166 1.82393e-16
+Creg_526 vdd reg_n167 3.55454e-16
+Creg_527 vdd reg_n168 6.54538e-16
+Creg_528 vdd reg_n169 3.13206e-16
+Creg_529 vdd bq3 6.703715e-16
+Creg_530 vdd reg_n170 7.14113e-17
+Creg_531 vdd reg_n171 1.68266e-16
+Creg_532 vdd reg_n172 1.82393e-16
+Creg_533 vdd reg_n173 3.55454e-16
+Creg_534 vdd reg_n174 6.54538e-16
+Creg_535 vdd reg_n175 3.13206e-16
+Creg_536 vdd cinq 1.2132225e-15
+Creg_537 vdd reg_n176 7.14113e-17
+Creg_538 vdd reg_n177 1.68266e-16
+Creg_539 vdd reg_n178 1.82393e-16
+Creg_540 vdd reg_n179 3.55454e-16
+Creg_541 vdd reg_n180 6.54538e-16
+Creg_542 vdd reg_n181 3.13206e-16
+Creg_543 vdd cout 9.859599e-16
+Creg_544 vdd reg_n182 7.14113e-17
+Creg_545 vdd reg_n183 1.68266e-16
+Creg_546 vdd reg_n184 1.82393e-16
+Creg_547 vdd reg_n185 3.55454e-16
+Creg_548 vdd reg_n186 6.54538e-16
+Creg_549 vdd reg_n187 3.13206e-16
+Creg_550 vdd s0 1.294924e-16
+Creg_551 vdd reg_n188 7.14113e-17
+Creg_552 vdd reg_n189 1.68266e-16
+Creg_553 vdd reg_n190 1.82393e-16
+Creg_554 vdd reg_n191 3.55454e-16
+Creg_555 vdd reg_n192 6.54538e-16
+Creg_556 vdd reg_n193 3.13206e-16
+Creg_557 vdd s1 1.715657e-16
+Creg_558 vdd reg_n194 7.14113e-17
+Creg_559 vdd reg_n195 1.68266e-16
+Creg_560 vdd reg_n196 1.82393e-16
+Creg_561 vdd reg_n197 3.55454e-16
+Creg_562 vdd reg_n198 6.54538e-16
+Creg_563 vdd reg_n199 3.13206e-16
+Creg_564 vdd s2 1.70653e-16
+Creg_565 vdd reg_n200 7.14113e-17
+Creg_566 vdd reg_n201 1.68266e-16
+Creg_567 vdd reg_n202 1.82393e-16
+Creg_568 vdd reg_n203 3.55454e-16
+Creg_569 vdd reg_n204 6.54538e-16
+Creg_570 vdd reg_n205 3.13206e-16
+Creg_571 vdd s3 1.294924e-16
+Creg_572 reg_n31 reg_n49 4.77925e-18
+Creg_573 reg_n31 reg_n64 2.66359e-16
+Creg_574 reg_n31 reg_n67 1.35421e-16
+Creg_575 reg_n31 aq3 1.50123e-15
+Creg_576 reg_n31 bq3 1.71794e-16
+Creg_577 reg_n32 reg_n33 9.3062e-16
+Creg_578 reg_n32 reg_n46 9.93935e-16
+Creg_579 reg_n32 reg_n51 1.40685e-17
+Creg_580 reg_n32 reg_n52 1.51223e-17
+Creg_581 reg_n32 reg_n53 1.44198e-17
+Creg_582 reg_n32 reg_n68 4.77925e-18
+Creg_583 reg_n32 reg_n88 1.51223e-17
+Creg_584 reg_n32 reg_n100 1.40685e-17
+Creg_585 reg_n32 aq3 1.51223e-17
+Creg_586 reg_n32 bq3 1.51223e-17
+Creg_587 reg_n33 reg_n35 2.98933e-17
+Creg_588 reg_n33 reg_n36 4.39618e-17
+Creg_589 reg_n33 reg_n40 2.814e-17
+Creg_590 reg_n33 reg_n41 4.55883e-16
+Creg_591 reg_n33 reg_n47 8.68698e-17
+Creg_592 reg_n33 reg_n49 7.31526e-17
+Creg_593 reg_n33 reg_n51 7.35421e-16
+Creg_594 reg_n33 reg_n52 2.91908e-17
+Creg_595 reg_n33 reg_n53 4.4313e-17
+Creg_596 reg_n33 reg_n60 5.69766e-17
+Creg_597 reg_n33 reg_n62 2.78357e-17
+Creg_598 reg_n33 reg_n69 4.77925e-18
+Creg_599 reg_n33 reg_n77 2.91908e-17
+Creg_600 reg_n33 reg_n83 5.27258e-16
+Creg_601 reg_n33 reg_n84 2.98933e-17
+Creg_602 reg_n33 reg_n88 1.4771e-17
+Creg_603 reg_n33 reg_n89 1.03848e-15
+Creg_604 reg_n33 reg_n100 1.4771e-17
+Creg_605 reg_n33 cinq 5.80303e-17
+Creg_606 reg_n33 cout 1.69796e-15
+Creg_607 reg_n34 reg_n47 9.70308e-16
+Creg_608 reg_n34 reg_n48 1.61837e-16
+Creg_609 reg_n34 reg_n60 1.32875e-16
+Creg_610 reg_n34 reg_n82 2.80489e-17
+Creg_611 reg_n34 reg_n90 2.80489e-17
+Creg_612 reg_n34 reg_n100 2.74404e-17
+Creg_613 reg_n34 reg_n107 2.74404e-17
+Creg_614 reg_n34 reg_n112 2.80489e-17
+Creg_615 reg_n34 reg_n118 1.22006e-16
+Creg_616 reg_n34 cinq 1.32875e-16
+Creg_617 reg_n35 reg_n36 2.91908e-17
+Creg_618 reg_n35 reg_n42 1.35117e-16
+Creg_619 reg_n35 reg_n43 1.51223e-17
+Creg_620 reg_n35 reg_n47 5.76791e-17
+Creg_621 reg_n35 reg_n48 7.81479e-16
+Creg_622 reg_n35 reg_n49 7.31526e-17
+Creg_623 reg_n35 reg_n51 2.9542e-17
+Creg_624 reg_n35 reg_n52 2.91908e-17
+Creg_625 reg_n35 reg_n53 4.4313e-17
+Creg_626 reg_n35 reg_n55 1.70304e-16
+Creg_627 reg_n35 reg_n60 2.84883e-17
+Creg_628 reg_n35 reg_n61 3.58984e-16
+Creg_629 reg_n35 reg_n63 2.9542e-17
+Creg_630 reg_n35 reg_n72 7.97351e-16
+Creg_631 reg_n35 reg_n77 1.4771e-17
+Creg_632 reg_n35 reg_n84 1.4771e-17
+Creg_633 reg_n35 reg_n88 1.4771e-17
+Creg_634 reg_n35 cinq 5.9084e-17
+Creg_635 reg_n35 cout 2.98933e-17
+Creg_636 reg_n35 s0 1.51223e-17
+Creg_637 reg_n35 s1 1.4771e-17
+Creg_638 reg_n35 s2 1.00408e-15
+Creg_639 reg_n36 reg_n40 1.4771e-17
+Creg_640 reg_n36 reg_n43 4.53668e-17
+Creg_641 reg_n36 reg_n47 3.12715e-15
+Creg_642 reg_n36 reg_n49 7.24089e-17
+Creg_643 reg_n36 reg_n50 1.27727e-15
+Creg_644 reg_n36 reg_n51 2.88395e-17
+Creg_645 reg_n36 reg_n52 3.02445e-17
+Creg_646 reg_n36 reg_n53 5.80332e-17
+Creg_647 reg_n36 reg_n55 4.46643e-17
+Creg_648 reg_n36 reg_n60 7.25029e-17
+Creg_649 reg_n36 reg_n61 1.44198e-17
+Creg_650 reg_n36 reg_n62 2.37884e-16
+Creg_651 reg_n36 reg_n64 4.46643e-17
+Creg_652 reg_n36 reg_n69 1.53004e-16
+Creg_653 reg_n36 reg_n70 4.77925e-18
+Creg_654 reg_n36 reg_n73 2.26102e-16
+Creg_655 reg_n36 reg_n77 1.44198e-17
+Creg_656 reg_n36 reg_n84 1.43871e-15
+Creg_657 reg_n36 reg_n88 2.98933e-17
+Creg_658 reg_n36 reg_n89 1.44198e-17
+Creg_659 reg_n36 reg_n100 1.44198e-17
+Creg_660 reg_n36 reg_n101 1.07078e-15
+Creg_661 reg_n36 reg_n107 2.51467e-16
+Creg_662 reg_n36 reg_n110 8.94328e-16
+Creg_663 reg_n36 reg_n113 1.14237e-15
+Creg_664 reg_n36 reg_n114 2.80489e-17
+Creg_665 reg_n36 reg_n117 2.37442e-16
+Creg_666 reg_n36 reg_n119 2.3715e-16
+Creg_667 reg_n36 reg_n121 2.3715e-16
+Creg_668 reg_n36 aq0 1.51223e-17
+Creg_669 reg_n36 aq1 4.4313e-17
+Creg_670 reg_n36 aq2 2.98933e-17
+Creg_671 reg_n36 aq3 2.98933e-17
+Creg_672 reg_n36 bq0 1.51223e-17
+Creg_673 reg_n36 bq1 4.46643e-17
+Creg_674 reg_n36 bq2 2.98933e-17
+Creg_675 reg_n36 bq3 3.02445e-17
+Creg_676 reg_n36 cinq 7.21987e-17
+Creg_677 reg_n37 reg_n39 1.87339e-16
+Creg_678 reg_n37 reg_n47 1.59077e-16
+Creg_679 reg_n37 reg_n49 9.40177e-16
+Creg_680 reg_n37 reg_n51 4.36135e-17
+Creg_681 reg_n37 reg_n60 1.59077e-16
+Creg_682 reg_n37 reg_n61 4.2911e-17
+Creg_683 reg_n37 reg_n73 4.36135e-17
+Creg_684 reg_n37 reg_n74 7.07941e-16
+Creg_685 reg_n37 reg_n77 5.32987e-16
+Creg_686 reg_n37 reg_n92 3.28281e-17
+Creg_687 reg_n37 reg_n94 2.80489e-17
+Creg_688 reg_n37 reg_n102 2.80489e-17
+Creg_689 reg_n37 cinq 1.59428e-16
+Creg_690 reg_n38 reg_n63 2.66359e-16
+Creg_691 reg_n38 reg_n71 1.35421e-16
+Creg_692 reg_n38 aq0 1.78457e-15
+Creg_693 reg_n38 bq0 1.71794e-16
+Creg_694 reg_n39 reg_n51 1.65673e-15
+Creg_695 reg_n39 reg_n58 2.80489e-17
+Creg_696 reg_n39 reg_n61 2.74526e-16
+Creg_697 reg_n39 reg_n65 2.80489e-17
+Creg_698 reg_n39 reg_n73 2.74877e-16
+Creg_699 reg_n39 reg_n74 2.80489e-17
+Creg_700 reg_n39 reg_n77 2.74874e-16
+Creg_701 reg_n39 reg_n102 8.43342e-16
+Creg_702 reg_n40 reg_n41 2.78357e-17
+Creg_703 reg_n40 reg_n47 2.91908e-17
+Creg_704 reg_n40 reg_n49 1.38215e-15
+Creg_705 reg_n40 reg_n52 4.97037e-16
+Creg_706 reg_n40 reg_n53 4.04939e-16
+Creg_707 reg_n40 reg_n60 1.44198e-17
+Creg_708 reg_n40 reg_n62 2.78357e-17
+Creg_709 reg_n40 reg_n66 4.77925e-18
+Creg_710 reg_n40 reg_n83 2.74404e-17
+Creg_711 reg_n40 reg_n89 2.8187e-17
+Creg_712 reg_n40 reg_n93 1.32881e-16
+Creg_713 reg_n40 reg_n96 1.05745e-16
+Creg_714 reg_n40 reg_n109 9.09168e-16
+Creg_715 reg_n40 cinq 1.4771e-17
+Creg_716 reg_n40 cout 6.63834e-16
+Creg_717 reg_n41 reg_n47 1.57139e-16
+Creg_718 reg_n41 reg_n49 1.57139e-16
+Creg_719 reg_n41 reg_n53 8.09408e-16
+Creg_720 reg_n41 reg_n60 1.57139e-16
+Creg_721 reg_n41 reg_n62 6.65066e-16
+Creg_722 reg_n41 reg_n83 2.74404e-17
+Creg_723 reg_n41 reg_n89 2.8187e-17
+Creg_724 reg_n41 reg_n93 2.77446e-17
+Creg_725 reg_n41 reg_n95 4.77925e-18
+Creg_726 reg_n41 reg_n96 2.80489e-17
+Creg_727 reg_n41 reg_n104 1.68246e-16
+Creg_728 reg_n41 cinq 1.5749e-16
+Creg_729 reg_n41 cout 1.72261e-16
+Creg_730 reg_n42 reg_n55 8.01648e-16
+Creg_731 reg_n42 reg_n72 1.72402e-16
+Creg_732 reg_n42 s2 2.66663e-16
+Creg_733 reg_n43 reg_n55 1.51223e-17
+Creg_734 reg_n43 reg_n57 1.3185e-15
+Creg_735 reg_n43 reg_n60 5.87328e-17
+Creg_736 reg_n43 reg_n63 2.9542e-17
+Creg_737 reg_n43 reg_n64 1.51223e-17
+Creg_738 reg_n43 reg_n77 1.51223e-17
+Creg_739 reg_n43 reg_n78 8.16272e-17
+Creg_740 reg_n43 reg_n84 2.51652e-16
+Creg_741 reg_n43 reg_n85 1.26259e-15
+Creg_742 reg_n43 reg_n86 4.77925e-18
+Creg_743 reg_n43 reg_n97 9.70871e-16
+Creg_744 reg_n43 aq1 2.67149e-16
+Creg_745 reg_n43 aq2 2.98933e-17
+Creg_746 reg_n43 aq3 2.98933e-17
+Creg_747 reg_n43 bq1 5.62799e-17
+Creg_748 reg_n43 bq2 2.98933e-17
+Creg_749 reg_n43 bq3 3.02445e-17
+Creg_750 reg_n43 cinq 8.89773e-17
+Creg_751 reg_n43 cout 3.02445e-17
+Creg_752 reg_n43 s0 1.51223e-17
+Creg_753 reg_n43 s1 4.36078e-16
+Creg_754 reg_n44 reg_n47 2.74874e-16
+Creg_755 reg_n44 reg_n115 1.59737e-15
+Creg_756 reg_n44 aq1 9.70493e-16
+Creg_757 reg_n44 bq1 2.73973e-16
+Creg_758 reg_n45 reg_n55 4.77925e-18
+Creg_759 reg_n45 reg_n79 2.74404e-17
+Creg_760 reg_n45 reg_n88 2.74265e-16
+Creg_761 reg_n45 aq2 1.3866e-15
+Creg_762 reg_n45 bq2 1.44353e-16
+Creg_763 reg_n46 reg_n64 1.25541e-15
+Creg_764 reg_n46 reg_n116 1.36168e-15
+Creg_765 reg_n46 aq3 2.99475e-16
+Creg_766 reg_n46 bq3 2.17623e-16
+Creg_767 reg_n47 reg_n49 1.26973e-15
+Creg_768 reg_n47 reg_n51 5.69766e-17
+Creg_769 reg_n47 reg_n52 4.50155e-17
+Creg_770 reg_n47 reg_n53 1.00289e-16
+Creg_771 reg_n47 reg_n55 8.86261e-17
+Creg_772 reg_n47 reg_n60 2.55499e-15
+Creg_773 reg_n47 reg_n61 2.84883e-17
+Creg_774 reg_n47 reg_n62 1.06056e-15
+Creg_775 reg_n47 reg_n64 8.82748e-17
+Creg_776 reg_n47 reg_n73 1.29651e-15
+Creg_777 reg_n47 reg_n77 2.84883e-17
+Creg_778 reg_n47 reg_n82 1.05745e-16
+Creg_779 reg_n47 reg_n84 8.82748e-17
+Creg_780 reg_n47 reg_n87 4.77925e-18
+Creg_781 reg_n47 reg_n88 5.9084e-17
+Creg_782 reg_n47 reg_n89 2.84883e-17
+Creg_783 reg_n47 reg_n92 1.55545e-16
+Creg_784 reg_n47 reg_n94 1.28713e-16
+Creg_785 reg_n47 reg_n95 2.74404e-17
+Creg_786 reg_n47 reg_n100 2.84883e-17
+Creg_787 reg_n47 reg_n103 1.67637e-16
+Creg_788 reg_n47 reg_n107 1.7494e-15
+Creg_789 reg_n47 reg_n108 1.40197e-16
+Creg_790 reg_n47 reg_n110 2.80489e-17
+Creg_791 reg_n47 reg_n113 2.25057e-16
+Creg_792 reg_n47 reg_n114 2.25057e-16
+Creg_793 reg_n47 reg_n117 1.48531e-15
+Creg_794 reg_n47 reg_n119 1.97617e-16
+Creg_795 reg_n47 reg_n121 1.97617e-16
+Creg_796 reg_n47 aq2 2.98933e-17
+Creg_797 reg_n47 aq3 2.98933e-17
+Creg_798 reg_n47 bq1 8.86921e-16
+Creg_799 reg_n47 bq2 2.98933e-17
+Creg_800 reg_n47 bq3 3.02445e-17
+Creg_801 reg_n47 cinq 8.51694e-17
+Creg_802 reg_n48 reg_n90 8.4048e-16
+Creg_803 reg_n48 reg_n100 1.53119e-15
+Creg_804 reg_n48 reg_n107 2.26102e-16
+Creg_805 reg_n48 reg_n112 4.77925e-18
+Creg_806 reg_n49 reg_n51 2.88395e-17
+Creg_807 reg_n49 reg_n52 1.15652e-15
+Creg_808 reg_n49 reg_n53 9.99874e-17
+Creg_809 reg_n49 reg_n60 7.07467e-17
+Creg_810 reg_n49 reg_n61 1.07437e-15
+Creg_811 reg_n49 reg_n62 2.70054e-16
+Creg_812 reg_n49 reg_n64 7.3855e-17
+Creg_813 reg_n49 reg_n66 1.51979e-16
+Creg_814 reg_n49 reg_n73 3.85404e-16
+Creg_815 reg_n49 reg_n75 6.71803e-16
+Creg_816 reg_n49 reg_n77 4.32593e-17
+Creg_817 reg_n49 reg_n84 7.3855e-17
+Creg_818 reg_n49 reg_n88 3.02445e-17
+Creg_819 reg_n49 reg_n89 4.32593e-17
+Creg_820 reg_n49 reg_n91 1.90599e-16
+Creg_821 reg_n49 reg_n92 1.05745e-16
+Creg_822 reg_n49 reg_n95 1.55545e-16
+Creg_823 reg_n49 reg_n103 1.28713e-16
+Creg_824 reg_n49 reg_n106 1.93732e-15
+Creg_825 reg_n49 reg_n110 1.90605e-16
+Creg_826 reg_n49 reg_n113 1.51681e-16
+Creg_827 reg_n49 reg_n114 1.63165e-16
+Creg_828 reg_n49 aq3 2.98933e-17
+Creg_829 reg_n49 bq3 3.02445e-17
+Creg_830 reg_n49 cinq 7.14492e-17
+Creg_831 reg_n50 reg_n63 1.53875e-15
+Creg_832 reg_n50 reg_n120 1.64502e-15
+Creg_833 reg_n50 aq0 2.99475e-16
+Creg_834 reg_n50 bq0 2.17623e-16
+Creg_835 reg_n51 reg_n52 1.2489e-15
+Creg_836 reg_n51 reg_n58 4.61288e-16
+Creg_837 reg_n51 reg_n60 4.18543e-17
+Creg_838 reg_n51 reg_n61 1.04646e-15
+Creg_839 reg_n51 reg_n73 2.98933e-17
+Creg_840 reg_n51 reg_n84 3.02445e-17
+Creg_841 reg_n51 reg_n88 1.89084e-15
+Creg_842 reg_n51 reg_n100 3.45395e-16
+Creg_843 reg_n51 cinq 4.25568e-17
+Creg_844 reg_n52 reg_n53 5.80332e-17
+Creg_845 reg_n52 reg_n55 4.50155e-17
+Creg_846 reg_n52 reg_n60 4.39618e-17
+Creg_847 reg_n52 reg_n61 1.79511e-16
+Creg_848 reg_n52 reg_n64 4.46643e-17
+Creg_849 reg_n52 reg_n66 2.74404e-17
+Creg_850 reg_n52 reg_n75 1.44663e-16
+Creg_851 reg_n52 reg_n77 1.44198e-17
+Creg_852 reg_n52 reg_n84 2.9542e-17
+Creg_853 reg_n52 reg_n86 4.3565e-16
+Creg_854 reg_n52 reg_n88 3.02445e-17
+Creg_855 reg_n52 reg_n89 1.44198e-17
+Creg_856 reg_n52 reg_n91 9.89485e-16
+Creg_857 reg_n52 reg_n100 1.71611e-15
+Creg_858 reg_n52 reg_n105 1.32607e-15
+Creg_859 reg_n52 reg_n115 1.45963e-15
+Creg_860 reg_n52 aq1 4.16029e-17
+Creg_861 reg_n52 aq2 2.98933e-17
+Creg_862 reg_n52 aq3 2.98933e-17
+Creg_863 reg_n52 bq1 4.22114e-17
+Creg_864 reg_n52 bq2 2.98933e-17
+Creg_865 reg_n52 bq3 3.02445e-17
+Creg_866 reg_n52 cinq 4.4313e-17
+Creg_867 reg_n53 reg_n60 5.6324e-17
+Creg_868 reg_n53 reg_n62 3.64058e-16
+Creg_869 reg_n53 reg_n66 5.77898e-16
+Creg_870 reg_n53 reg_n75 2.77446e-17
+Creg_871 reg_n53 reg_n77 4.32593e-17
+Creg_872 reg_n53 reg_n80 4.12682e-16
+Creg_873 reg_n53 reg_n84 4.4313e-17
+Creg_874 reg_n53 reg_n88 1.3121e-15
+Creg_875 reg_n53 reg_n89 1.40479e-15
+Creg_876 reg_n53 reg_n95 1.05745e-16
+Creg_877 reg_n53 reg_n100 1.44276e-15
+Creg_878 reg_n53 reg_n109 2.8277e-16
+Creg_879 reg_n53 reg_n110 1.28713e-16
+Creg_880 reg_n53 bq3 9.76902e-16
+Creg_881 reg_n53 cinq 5.70265e-17
+Creg_882 reg_n54 reg_n63 1.34285e-15
+Creg_883 reg_n54 reg_n76 2.29825e-16
+Creg_884 reg_n54 reg_n104 6.0198e-16
+Creg_885 reg_n54 cinq 3.7542e-16
+Creg_886 reg_n54 s0 5.63287e-16
+Creg_887 reg_n55 reg_n60 5.80303e-17
+Creg_888 reg_n55 reg_n63 2.9542e-17
+Creg_889 reg_n55 reg_n64 1.4771e-17
+Creg_890 reg_n55 reg_n72 1.59409e-16
+Creg_891 reg_n55 reg_n77 1.4771e-17
+Creg_892 reg_n55 reg_n87 4.03254e-16
+Creg_893 reg_n55 reg_n98 5.57935e-17
+Creg_894 reg_n55 aq2 4.27577e-16
+Creg_895 reg_n55 aq3 2.98933e-17
+Creg_896 reg_n55 bq2 1.46619e-15
+Creg_897 reg_n55 bq3 3.02445e-17
+Creg_898 reg_n55 cinq 8.89773e-17
+Creg_899 reg_n55 cout 3.02445e-17
+Creg_900 reg_n55 s0 1.51223e-17
+Creg_901 reg_n55 s1 1.51223e-17
+Creg_902 reg_n55 s2 2.74998e-16
+Creg_903 reg_n56 reg_n59 3.97199e-16
+Creg_904 reg_n56 reg_n64 1.14148e-15
+Creg_905 reg_n56 reg_n77 1.34236e-16
+Creg_906 reg_n56 s2 5.39624e-16
+Creg_907 reg_n56 s3 5.00323e-16
+Creg_908 reg_n57 reg_n60 1.49141e-15
+Creg_909 reg_n57 reg_n78 2.29521e-16
+Creg_910 reg_n57 aq1 2.02628e-15
+Creg_911 reg_n57 bq1 1.28072e-15
+Creg_912 reg_n58 reg_n61 1.17229e-16
+Creg_913 reg_n59 reg_n64 8.0864e-16
+Creg_914 reg_n59 reg_n77 1.28872e-15
+Creg_915 reg_n59 s3 4.18602e-17
+Creg_916 reg_n60 reg_n61 1.40685e-17
+Creg_917 reg_n60 reg_n62 1.44198e-17
+Creg_918 reg_n60 reg_n64 5.80303e-17
+Creg_919 reg_n60 reg_n69 1.02939e-15
+Creg_920 reg_n60 reg_n73 1.44198e-17
+Creg_921 reg_n60 reg_n77 1.40685e-17
+Creg_922 reg_n60 reg_n81 4.12682e-16
+Creg_923 reg_n60 reg_n82 1.55545e-16
+Creg_924 reg_n60 reg_n84 2.59057e-16
+Creg_925 reg_n60 reg_n88 4.36105e-17
+Creg_926 reg_n60 reg_n89 1.40685e-17
+Creg_927 reg_n60 reg_n90 1.28713e-16
+Creg_928 reg_n60 reg_n92 2.74404e-17
+Creg_929 reg_n60 reg_n94 1.67637e-16
+Creg_930 reg_n60 reg_n95 2.74404e-17
+Creg_931 reg_n60 reg_n100 2.77858e-17
+Creg_932 reg_n60 reg_n101 1.75245e-16
+Creg_933 reg_n60 reg_n102 1.40197e-16
+Creg_934 reg_n60 reg_n103 2.74404e-17
+Creg_935 reg_n60 reg_n107 1.44198e-17
+Creg_936 reg_n60 reg_n108 1.79121e-16
+Creg_937 reg_n60 reg_n111 1.51681e-16
+Creg_938 reg_n60 aq1 4.39618e-17
+Creg_939 reg_n60 aq2 2.98933e-17
+Creg_940 reg_n60 aq3 2.98933e-17
+Creg_941 reg_n60 bq0 1.26024e-15
+Creg_942 reg_n60 bq1 4.4313e-17
+Creg_943 reg_n60 bq2 2.98933e-17
+Creg_944 reg_n60 bq3 3.02445e-17
+Creg_945 reg_n60 cinq 5.41767e-15
+Creg_946 reg_n61 reg_n65 5.54888e-16
+Creg_947 reg_n61 reg_n73 1.09511e-15
+Creg_948 reg_n61 reg_n91 4.77925e-18
+Creg_949 reg_n61 cinq 1.44198e-17
+Creg_950 reg_n62 reg_n75 4.59834e-16
+Creg_951 reg_n62 reg_n83 2.68319e-17
+Creg_952 reg_n62 reg_n89 2.78827e-17
+Creg_953 reg_n62 reg_n93 2.71362e-17
+Creg_954 reg_n62 reg_n96 1.55545e-16
+Creg_955 reg_n62 reg_n104 1.28713e-16
+Creg_956 reg_n62 reg_n110 4.77925e-18
+Creg_957 reg_n62 cinq 1.4771e-17
+Creg_958 reg_n62 cout 1.72261e-16
+Creg_959 reg_n63 reg_n64 2.9542e-17
+Creg_960 reg_n63 reg_n71 5.48808e-17
+Creg_961 reg_n63 reg_n76 9.19445e-16
+Creg_962 reg_n63 reg_n77 2.9542e-17
+Creg_963 reg_n63 reg_n84 2.9542e-17
+Creg_964 reg_n63 aq0 3.0384e-16
+Creg_965 reg_n63 aq1 4.4313e-17
+Creg_966 reg_n63 aq2 2.98933e-17
+Creg_967 reg_n63 aq3 2.98933e-17
+Creg_968 reg_n63 bq0 1.52261e-15
+Creg_969 reg_n63 bq1 4.46643e-17
+Creg_970 reg_n63 bq2 2.98933e-17
+Creg_971 reg_n63 bq3 3.02445e-17
+Creg_972 reg_n63 cinq 2.20723e-16
+Creg_973 reg_n63 cout 3.02445e-17
+Creg_974 reg_n63 s0 2.53432e-16
+Creg_975 reg_n64 reg_n67 5.48808e-17
+Creg_976 reg_n64 reg_n77 1.93303e-16
+Creg_977 reg_n64 reg_n88 3.02445e-17
+Creg_978 reg_n64 aq3 3.0384e-16
+Creg_979 reg_n64 bq3 1.23927e-15
+Creg_980 reg_n64 cinq 8.89773e-17
+Creg_981 reg_n64 cout 3.02445e-17
+Creg_982 reg_n64 s0 1.51223e-17
+Creg_983 reg_n64 s1 1.51223e-17
+Creg_984 reg_n64 s2 1.51223e-17
+Creg_985 reg_n64 s3 2.53432e-16
+Creg_986 reg_n65 reg_n73 6.25825e-16
+Creg_987 reg_n67 aq3 1.83278e-16
+Creg_988 reg_n67 bq3 1.59372e-15
+Creg_989 reg_n68 reg_n80 1.3416e-17
+Creg_990 reg_n68 aq3 1.02241e-15
+Creg_991 reg_n68 bq3 1.53004e-16
+Creg_992 reg_n69 reg_n84 1.3416e-17
+Creg_993 reg_n69 cinq 1.53309e-16
+Creg_994 reg_n70 reg_n81 1.3416e-17
+Creg_995 reg_n70 aq0 1.30575e-15
+Creg_996 reg_n70 bq0 1.53004e-16
+Creg_997 reg_n71 aq0 1.83278e-16
+Creg_998 reg_n71 bq0 1.87705e-15
+Creg_999 reg_n72 s2 2.74404e-17
+Creg_1000 reg_n73 reg_n74 6.37004e-16
+Creg_1001 reg_n73 reg_n91 7.77516e-16
+Creg_1002 reg_n73 reg_n113 4.77925e-18
+Creg_1003 reg_n73 cinq 1.4771e-17
+Creg_1004 reg_n76 reg_n85 3.23412e-16
+Creg_1005 reg_n76 cinq 1.50451e-15
+Creg_1006 reg_n76 s0 2.814e-17
+Creg_1007 reg_n77 reg_n84 1.4771e-17
+Creg_1008 reg_n77 reg_n88 1.44198e-17
+Creg_1009 reg_n77 reg_n89 5.61934e-16
+Creg_1010 reg_n77 cinq 4.4313e-17
+Creg_1011 reg_n77 cout 2.91908e-17
+Creg_1012 reg_n77 s0 1.51223e-17
+Creg_1013 reg_n77 s1 1.4771e-17
+Creg_1014 reg_n77 s2 1.4771e-17
+Creg_1015 reg_n77 s3 2.88425e-17
+Creg_1016 reg_n78 reg_n86 1.08947e-15
+Creg_1017 reg_n78 aq1 1.72248e-15
+Creg_1018 reg_n78 bq1 2.21568e-15
+Creg_1019 reg_n79 aq2 1.55837e-16
+Creg_1020 reg_n79 bq2 1.14235e-15
+Creg_1021 reg_n80 aq3 1.13161e-15
+Creg_1022 reg_n80 bq3 1.3759e-15
+Creg_1023 reg_n81 aq0 1.41495e-15
+Creg_1024 reg_n81 bq0 1.65924e-15
+Creg_1025 reg_n82 cinq 8.18962e-16
+Creg_1026 reg_n83 reg_n89 1.63165e-16
+Creg_1027 reg_n84 reg_n85 2.16114e-16
+Creg_1028 reg_n84 reg_n88 1.4771e-17
+Creg_1029 reg_n84 reg_n97 1.21175e-15
+Creg_1030 reg_n84 reg_n100 1.51223e-17
+Creg_1031 reg_n84 reg_n101 4.77925e-18
+Creg_1032 reg_n84 cinq 1.09803e-15
+Creg_1033 reg_n84 cout 2.98933e-17
+Creg_1034 reg_n84 s0 1.51223e-17
+Creg_1035 reg_n84 s1 1.38758e-15
+Creg_1036 reg_n85 reg_n97 2.5279e-16
+Creg_1037 reg_n85 s1 4.27439e-16
+Creg_1038 reg_n86 reg_n105 1.36491e-15
+Creg_1039 reg_n86 aq1 3.93994e-16
+Creg_1040 reg_n86 bq1 2.08482e-16
+Creg_1041 reg_n87 reg_n98 2.03717e-16
+Creg_1042 reg_n87 aq2 1.9415e-15
+Creg_1043 reg_n87 bq2 2.40089e-16
+Creg_1044 reg_n88 reg_n89 2.71681e-16
+Creg_1045 reg_n88 reg_n99 1.08662e-15
+Creg_1046 reg_n88 reg_n100 1.44198e-17
+Creg_1047 reg_n88 reg_n109 1.21331e-15
+Creg_1048 reg_n88 aq2 2.74404e-17
+Creg_1049 reg_n88 aq3 2.98933e-17
+Creg_1050 reg_n88 bq2 2.80489e-17
+Creg_1051 reg_n88 bq3 3.02445e-17
+Creg_1052 reg_n88 cinq 4.4313e-17
+Creg_1053 reg_n89 reg_n93 6.20858e-16
+Creg_1054 reg_n89 reg_n109 4.77925e-18
+Creg_1055 reg_n89 cinq 1.44198e-17
+Creg_1056 reg_n89 cout 2.96606e-16
+Creg_1057 reg_n90 cinq 1.68246e-16
+Creg_1058 reg_n92 cinq 7.62676e-16
+Creg_1059 reg_n93 reg_n96 4.83684e-16
+Creg_1060 reg_n94 reg_n102 7.84194e-16
+Creg_1061 reg_n94 cinq 2.80489e-17
+Creg_1062 reg_n95 cinq 6.43426e-16
+Creg_1063 reg_n96 reg_n104 5.42832e-16
+Creg_1064 reg_n97 s1 2.74404e-17
+Creg_1065 reg_n98 aq2 1.71867e-15
+Creg_1066 reg_n98 bq2 1.91871e-15
+Creg_1067 reg_n99 reg_n106 1.24564e-15
+Creg_1068 reg_n99 aq2 1.32881e-16
+Creg_1069 reg_n99 bq2 1.56153e-16
+Creg_1070 reg_n100 reg_n107 1.21015e-15
+Creg_1071 reg_n100 reg_n112 1.97617e-16
+Creg_1072 reg_n100 cinq 2.8137e-17
+Creg_1073 reg_n101 reg_n107 1.03223e-15
+Creg_1074 reg_n101 cinq 2.14778e-16
+Creg_1075 reg_n102 cinq 1.7973e-16
+Creg_1076 reg_n103 reg_n108 6.64944e-16
+Creg_1077 reg_n103 cinq 2.80489e-17
+Creg_1078 reg_n105 aq1 1.90593e-16
+Creg_1079 reg_n105 bq1 1.6793e-16
+Creg_1080 reg_n106 aq2 1.68228e-16
+Creg_1081 reg_n106 bq2 3.33629e-16
+Creg_1082 reg_n107 reg_n112 1.41443e-15
+Creg_1083 reg_n107 reg_n117 4.77925e-18
+Creg_1084 reg_n107 reg_n118 2.09101e-16
+Creg_1085 reg_n107 cinq 1.4771e-17
+Creg_1086 reg_n108 reg_n111 7.24092e-16
+Creg_1087 reg_n108 cinq 2.80489e-17
+Creg_1088 reg_n110 reg_n114 8.56698e-16
+Creg_1089 reg_n111 cinq 1.91214e-16
+Creg_1090 reg_n111 cout 7.93734e-16
+Creg_1091 reg_n112 reg_n118 1.1677e-15
+Creg_1092 reg_n113 reg_n119 1.10474e-15
+Creg_1093 reg_n114 reg_n121 9.15846e-16
+Creg_1094 reg_n115 aq1 1.53613e-16
+Creg_1095 reg_n115 bq1 1.31253e-16
+Creg_1096 reg_n116 aq3 1.29309e-16
+Creg_1097 reg_n116 bq3 2.03294e-16
+Creg_1098 reg_n120 aq0 1.29309e-16
+Creg_1099 reg_n120 bq0 2.03294e-16
+Creg_1100 reg_n122 reg_n123 2.15354e-16
+Creg_1101 reg_n122 reg_n125 4.20588e-16
+Creg_1102 reg_n122 reg_n126 2.80489e-17
+Creg_1103 reg_n122 reg_n127 2.80489e-17
+Creg_1104 reg_n123 reg_n126 7.3215e-16
+Creg_1105 reg_n123 reg_n127 4.47682e-16
+Creg_1106 reg_n123 aq0 5.7315e-16
+Creg_1107 reg_n124 reg_n126 5.39492e-16
+Creg_1108 reg_n124 aq0 2.38918e-16
+Creg_1109 reg_n125 reg_n127 5.4892e-16
+Creg_1110 reg_n126 aq0 4.11606e-17
+Creg_1111 aq0 aq1 2.774354e-15
+Creg_1112 aq0 aq2 1.43028e-17
+Creg_1113 aq0 aq3 1.43028e-17
+Creg_1114 aq0 bq0 2.150568e-16
+Creg_1115 aq0 bq1 1.43028e-17
+Creg_1116 aq0 bq2 1.43028e-17
+Creg_1117 aq0 bq3 1.43028e-17
+Creg_1118 aq0 cinq 1.43028e-17
+Creg_1119 reg_n128 reg_n129 2.15354e-16
+Creg_1120 reg_n128 reg_n131 4.20588e-16
+Creg_1121 reg_n128 reg_n132 2.80489e-17
+Creg_1122 reg_n128 reg_n133 2.80489e-17
+Creg_1123 reg_n129 reg_n132 7.3215e-16
+Creg_1124 reg_n129 reg_n133 4.47682e-16
+Creg_1125 reg_n129 aq1 5.7315e-16
+Creg_1126 reg_n130 reg_n132 5.39492e-16
+Creg_1127 reg_n130 aq1 2.38918e-16
+Creg_1128 reg_n131 reg_n133 5.4892e-16
+Creg_1129 reg_n132 aq1 4.11606e-17
+Creg_1130 aq1 aq2 2.4973275e-15
+Creg_1131 aq1 aq3 1.51223e-17
+Creg_1132 aq1 bq0 5.97866e-17
+Creg_1133 aq1 bq1 2.289733e-16
+Creg_1134 aq1 bq2 1.51223e-17
+Creg_1135 aq1 bq3 1.51223e-17
+Creg_1136 aq1 cinq 1.51223e-17
+Creg_1137 reg_n134 reg_n135 2.15354e-16
+Creg_1138 reg_n134 reg_n137 4.20588e-16
+Creg_1139 reg_n134 reg_n138 2.80489e-17
+Creg_1140 reg_n134 reg_n139 2.80489e-17
+Creg_1141 reg_n135 reg_n138 7.3215e-16
+Creg_1142 reg_n135 reg_n139 4.47682e-16
+Creg_1143 reg_n135 aq2 5.7315e-16
+Creg_1144 reg_n136 reg_n138 5.39492e-16
+Creg_1145 reg_n136 aq2 2.38918e-16
+Creg_1146 reg_n137 reg_n139 5.4892e-16
+Creg_1147 reg_n138 aq2 4.11606e-17
+Creg_1148 aq2 aq3 2.258959e-15
+Creg_1149 aq2 bq0 4.46643e-17
+Creg_1150 aq2 bq1 4.43131e-17
+Creg_1151 aq2 bq2 2.981493e-16
+Creg_1152 aq2 bq3 1.51223e-17
+Creg_1153 aq2 cinq 1.51223e-17
+Creg_1154 reg_n140 reg_n141 2.15354e-16
+Creg_1155 reg_n140 reg_n143 4.20588e-16
+Creg_1156 reg_n140 reg_n144 2.80489e-17
+Creg_1157 reg_n140 reg_n145 2.80489e-17
+Creg_1158 reg_n141 reg_n144 7.3215e-16
+Creg_1159 reg_n141 reg_n145 4.47682e-16
+Creg_1160 reg_n141 aq3 5.7315e-16
+Creg_1161 reg_n142 reg_n144 5.39492e-16
+Creg_1162 reg_n142 aq3 2.38918e-16
+Creg_1163 reg_n143 reg_n145 5.4892e-16
+Creg_1164 reg_n144 aq3 4.11606e-17
+Creg_1165 aq3 bq0 2.304811e-15
+Creg_1166 aq3 bq1 4.39618e-17
+Creg_1167 aq3 bq2 4.43131e-17
+Creg_1168 aq3 bq3 2.155253e-16
+Creg_1169 aq3 cinq 1.51223e-17
+Creg_1170 reg_n146 reg_n147 2.15354e-16
+Creg_1171 reg_n146 reg_n149 4.20588e-16
+Creg_1172 reg_n146 reg_n150 2.80489e-17
+Creg_1173 reg_n146 reg_n151 2.80489e-17
+Creg_1174 reg_n147 reg_n150 7.3215e-16
+Creg_1175 reg_n147 reg_n151 4.47682e-16
+Creg_1176 reg_n147 bq0 5.7315e-16
+Creg_1177 reg_n148 reg_n150 5.39492e-16
+Creg_1178 reg_n148 bq0 2.38918e-16
+Creg_1179 reg_n149 reg_n151 5.4892e-16
+Creg_1180 reg_n150 bq0 4.11606e-17
+Creg_1181 bq0 bq1 2.847493e-15
+Creg_1182 bq0 bq2 1.51223e-17
+Creg_1183 bq0 bq3 1.51223e-17
+Creg_1184 bq0 cinq 1.51223e-17
+Creg_1185 reg_n152 reg_n153 2.15354e-16
+Creg_1186 reg_n152 reg_n155 4.20588e-16
+Creg_1187 reg_n152 reg_n156 2.80489e-17
+Creg_1188 reg_n152 reg_n157 2.80489e-17
+Creg_1189 reg_n153 reg_n156 7.3215e-16
+Creg_1190 reg_n153 reg_n157 4.47682e-16
+Creg_1191 reg_n153 bq1 5.7315e-16
+Creg_1192 reg_n154 reg_n156 5.39492e-16
+Creg_1193 reg_n154 bq1 2.38918e-16
+Creg_1194 reg_n155 reg_n157 5.4892e-16
+Creg_1195 reg_n156 bq1 4.11606e-17
+Creg_1196 bq1 bq2 2.551945e-15
+Creg_1197 bq1 bq3 1.51223e-17
+Creg_1198 bq1 cinq 1.51223e-17
+Creg_1199 reg_n158 reg_n159 2.15354e-16
+Creg_1200 reg_n158 reg_n161 4.20588e-16
+Creg_1201 reg_n158 reg_n162 2.80489e-17
+Creg_1202 reg_n158 reg_n163 2.80489e-17
+Creg_1203 reg_n159 reg_n162 7.3215e-16
+Creg_1204 reg_n159 reg_n163 4.47682e-16
+Creg_1205 reg_n159 bq2 5.7315e-16
+Creg_1206 reg_n160 reg_n162 5.39492e-16
+Creg_1207 reg_n160 bq2 2.38918e-16
+Creg_1208 reg_n161 reg_n163 5.4892e-16
+Creg_1209 reg_n162 bq2 4.11606e-17
+Creg_1210 bq2 bq3 2.297337e-15
+Creg_1211 bq2 cinq 1.51223e-17
+Creg_1212 reg_n164 reg_n165 2.15354e-16
+Creg_1213 reg_n164 reg_n167 4.20588e-16
+Creg_1214 reg_n164 reg_n168 2.80489e-17
+Creg_1215 reg_n164 reg_n169 2.80489e-17
+Creg_1216 reg_n165 reg_n168 7.3215e-16
+Creg_1217 reg_n165 reg_n169 4.47682e-16
+Creg_1218 reg_n165 bq3 5.7315e-16
+Creg_1219 reg_n166 reg_n168 5.39492e-16
+Creg_1220 reg_n166 bq3 2.38918e-16
+Creg_1221 reg_n167 reg_n169 5.4892e-16
+Creg_1222 reg_n168 bq3 4.11606e-17
+Creg_1223 bq3 cinq 1.995419e-15
+Creg_1224 reg_n170 reg_n171 2.15354e-16
+Creg_1225 reg_n170 reg_n173 4.20588e-16
+Creg_1226 reg_n170 reg_n174 2.80489e-17
+Creg_1227 reg_n170 reg_n175 2.80489e-17
+Creg_1228 reg_n171 reg_n174 7.3215e-16
+Creg_1229 reg_n171 reg_n175 4.47682e-16
+Creg_1230 reg_n171 cinq 5.7315e-16
+Creg_1231 reg_n172 reg_n174 5.39492e-16
+Creg_1232 reg_n172 cinq 2.38918e-16
+Creg_1233 reg_n173 reg_n175 5.4892e-16
+Creg_1234 reg_n174 cinq 4.11606e-17
+Creg_1235 cinq cout 2.9542e-17
+Creg_1236 cinq s0 6.1634e-16
+Creg_1237 reg_n176 reg_n177 2.15354e-16
+Creg_1238 reg_n176 reg_n179 4.20588e-16
+Creg_1239 reg_n176 reg_n180 2.80489e-17
+Creg_1240 reg_n176 reg_n181 2.80489e-17
+Creg_1241 reg_n177 reg_n180 7.3215e-16
+Creg_1242 reg_n177 reg_n181 4.47682e-16
+Creg_1243 reg_n177 cout 1.79374e-16
+Creg_1244 reg_n178 reg_n180 5.39492e-16
+Creg_1245 reg_n179 reg_n181 5.4892e-16
+Creg_1246 reg_n179 cout 3.02424e-16
+Creg_1247 reg_n181 cout 3.54427e-16
+Creg_1248 cout s0 2.93079e-17
+Creg_1249 cout s1 2.90738e-17
+Creg_1250 cout s2 2.90738e-17
+Creg_1251 cout s3 1.5977618e-15
+Creg_1252 reg_n182 reg_n183 2.15354e-16
+Creg_1253 reg_n182 reg_n185 4.20588e-16
+Creg_1254 reg_n182 reg_n186 2.80489e-17
+Creg_1255 reg_n182 reg_n187 2.80489e-17
+Creg_1256 reg_n183 reg_n186 7.3215e-16
+Creg_1257 reg_n183 reg_n187 4.47682e-16
+Creg_1258 reg_n183 s0 1.79374e-16
+Creg_1259 reg_n184 reg_n186 5.39492e-16
+Creg_1260 reg_n185 reg_n187 5.4892e-16
+Creg_1261 reg_n185 s0 3.02424e-16
+Creg_1262 reg_n187 s0 3.54427e-16
+Creg_1263 s0 s1 1.19051e-15
+Creg_1264 s0 s2 1.41857e-17
+Creg_1265 s0 s3 1.41857e-17
+Creg_1266 reg_n188 reg_n189 2.15354e-16
+Creg_1267 reg_n188 reg_n191 4.20588e-16
+Creg_1268 reg_n188 reg_n192 2.80489e-17
+Creg_1269 reg_n188 reg_n193 2.80489e-17
+Creg_1270 reg_n189 reg_n192 7.3215e-16
+Creg_1271 reg_n189 reg_n193 4.47682e-16
+Creg_1272 reg_n189 s1 1.79374e-16
+Creg_1273 reg_n190 reg_n192 5.39492e-16
+Creg_1274 reg_n191 reg_n193 5.4892e-16
+Creg_1275 reg_n191 s1 3.02424e-16
+Creg_1276 reg_n193 s1 3.54427e-16
+Creg_1277 s1 s2 1.274561e-15
+Creg_1278 s1 s3 1.39516e-17
+Creg_1279 reg_n194 reg_n195 2.15354e-16
+Creg_1280 reg_n194 reg_n197 4.20588e-16
+Creg_1281 reg_n194 reg_n198 2.80489e-17
+Creg_1282 reg_n194 reg_n199 2.80489e-17
+Creg_1283 reg_n195 reg_n198 7.3215e-16
+Creg_1284 reg_n195 reg_n199 4.47682e-16
+Creg_1285 reg_n195 s2 1.79374e-16
+Creg_1286 reg_n196 reg_n198 5.39492e-16
+Creg_1287 reg_n197 reg_n199 5.4892e-16
+Creg_1288 reg_n197 s2 3.02424e-16
+Creg_1289 reg_n199 s2 3.54427e-16
+Creg_1290 s2 s3 1.3750732e-15
+Creg_1291 reg_n200 reg_n201 2.15354e-16
+Creg_1292 reg_n200 reg_n203 4.20588e-16
+Creg_1293 reg_n200 reg_n204 2.80489e-17
+Creg_1294 reg_n200 reg_n205 2.80489e-17
+Creg_1295 reg_n201 reg_n204 7.3215e-16
+Creg_1296 reg_n201 reg_n205 4.47682e-16
+Creg_1297 reg_n201 s3 1.79374e-16
+Creg_1298 reg_n202 reg_n204 5.39492e-16
+Creg_1299 reg_n203 reg_n205 5.4892e-16
+Creg_1300 reg_n203 s3 3.02424e-16
+Creg_1301 reg_n205 s3 3.54427e-16
+
+
+
+* OPTIMIZED CLA
+
+
+* OUTPUT REGISTER BANK
+* 5 POSITIVE EDGE TRIGGERED DFFs
+
+
+
+* OUTPUT LOAD INVERTERS
+
+Mp0 l0 qs0 vdd vdd CMOSP W=1.8u L=0.18u
+Mn0 l0 qs0 0 0 CMOSN W=0.9u L=0.18u
+
+Mp1 l1 qs1 vdd vdd CMOSP W=1.8u L=0.18u
+Mn1 l1 qs1 0 0 CMOSN W=0.9u L=0.18u
+
+Mp2 l2 qs2 vdd vdd CMOSP W=1.8u L=0.18u
+Mn2 l2 qs2 0 0 CMOSN W=0.9u L=0.18u
+
+Mp3 l3 qs3 vdd vdd CMOSP W=1.8u L=0.18u
+Mn3 l3 qs3 0 0 CMOSN W=0.9u L=0.18u
+
+Mp4 l4 qcout vdd vdd CMOSP W=1.8u L=0.18u
+Mn4 l4 qcout 0 0 CMOSN W=0.9u L=0.18u
+
+* TRANSIENT ANALYSIS
+
+.temp 27
+.tran 1p {0.6n+10*tper} 0 1p
+
+.save v(clk) v(vdd) i(VDD) v(cinq) v(cout) v(qcout) v(aq0) v(aq1) v(aq2) v(aq3) v(bq0) v(bq1) v(bq2) v(bq3) v(s0) v(s1) v(s2) v(s3) v(qs0) v(qs1) v(qs2) v(qs3)
+.control
+
+set numdgt=9
+
+* AUTOMATIC FREQUENCY SWEEP
+
+foreach f 0.1 0.2 0.3 0.4 0.45 0.5 0.55 0.6 0.7 0.8 1.0 1.2 1.4 1.5 1.6
+
+    alterparam fghz = $f
+
+    reset
+    run
+
+    echo ======================================
+    echo TESTING FREQUENCY = $f GHz
+    echo ======================================
+
+    * Measure actual clock period
+
+    meas tran tclk TRIG v(clk) VAL=0.9 RISE=2 TARG v(clk) VAL=0.9 RISE=3
+
+    let period = tclk
+    let tclk_ps = period*1e12
+    let freq_ghz = 1e-9/period
+
+    print tclk_ps freq_ghz
+
+    * REGISTERED INPUT CONVERSION
+
+    let da0 = (v(aq0) gt 0.9)
+    let da1 = (v(aq1) gt 0.9)
+    let da2 = (v(aq2) gt 0.9)
+    let da3 = (v(aq3) gt 0.9)
+
+    let db0 = (v(bq0) gt 0.9)
+    let db1 = (v(bq1) gt 0.9)
+    let db2 = (v(bq2) gt 0.9)
+    let db3 = (v(bq3) gt 0.9)
+
+    let dc = (v(cinq) gt 0.9)
+
+    let aval = da0+2*da1+4*da2+8*da3
+    let bval = db0+2*db1+4*db2+8*db3
+
+    let launched_sum = aval+bval+dc
+
+    * COMBINATIONAL OUTPUT CONVERSION
+
+    let ds0 = (v(s0) gt 0.9)
+    let ds1 = (v(s1) gt 0.9)
+    let ds2 = (v(s2) gt 0.9)
+    let ds3 = (v(s3) gt 0.9)
+    let dco = (v(cout) gt 0.9)
+
+    let comb_sum = ds0+2*ds1+4*ds2+8*ds3+16*dco
+
+    * REGISTERED OUTPUT CONVERSION
+
+    let dq0 = (v(qs0) gt 0.9)
+    let dq1 = (v(qs1) gt 0.9)
+    let dq2 = (v(qs2) gt 0.9)
+    let dq3 = (v(qs3) gt 0.9)
+    let dqco = (v(qcout) gt 0.9)
+
+    let result = dq0+2*dq1+4*dq2+8*dq3+16*dqco
+
+    * AUTOMATIC FUNCTIONAL VERIFICATION
+
+    let total_error = 0
+    let failed_tests = 0
+    let k = 1
+
+    foreach exp 15 16 15 16 15 8 9 16
+
+        * Sample twice after each capture edge
+
+        let ts1 = 510p+(k+0.45)*period
+        let ts2 = 510p+(k+0.85)*period
+
+        meas tran out_early FIND result AT=$&ts1
+        meas tran out_late FIND result AT=$&ts2
+
+        let test_error = abs(out_early-$exp)+abs(out_late-$exp)
+
+        let total_error = total_error+test_error
+
+        echo ----------------------------------
+        echo TEST $&k EXPECTED = $exp
+
+        print out_early out_late
+
+        if (test_error lt 1e-6)
+
+            echo TEST PASSED
+
+        else
+
+            echo TEST FAILED
+
+            let failed_tests = failed_tests+1
+
+        end
+
+        let k = k+1
+
+    end
+
+    * FINAL RESULT FOR THIS FREQUENCY
+
+    echo ======================================
+    echo FREQUENCY SUMMARY
+    echo ======================================
+
+    print freq_ghz
+    print failed_tests
+    print total_error
+
+    if (total_error lt 1e-6)
+
+        echo PASS AT $f GHz
+
+    else
+
+        echo FAIL AT $f GHz
+
+    end
+
+end
+
+* VERIFIED 1.6 GHz WAVEFORMS
+* Navya-2025102017
+
+alterparam fghz = 1.6
+
+reset
+run
+
+let da0 = (v(aq0) gt 0.9)
+let da1 = (v(aq1) gt 0.9)
+let da2 = (v(aq2) gt 0.9)
+let da3 = (v(aq3) gt 0.9)
+
+let db0 = (v(bq0) gt 0.9)
+let db1 = (v(bq1) gt 0.9)
+let db2 = (v(bq2) gt 0.9)
+let db3 = (v(bq3) gt 0.9)
+
+let dc = (v(cinq) gt 0.9)
+
+let aval = da0+2*da1+4*da2+8*da3
+let bval = db0+2*db1+4*db2+8*db3
+
+let launched_sum = aval+bval+dc
+
+let ds0 = (v(s0) gt 0.9)
+let ds1 = (v(s1) gt 0.9)
+let ds2 = (v(s2) gt 0.9)
+let ds3 = (v(s3) gt 0.9)
+let dco = (v(cout) gt 0.9)
+
+let comb_sum = ds0+2*ds1+4*ds2+8*ds3+16*dco
+
+let dq0 = (v(qs0) gt 0.9)
+let dq1 = (v(qs1) gt 0.9)
+let dq2 = (v(qs2) gt 0.9)
+let dq3 = (v(qs3) gt 0.9)
+let dqco = (v(qcout) gt 0.9)
+
+let result = dq0+2*dq1+4*dq2+8*dq3+16*dqco
+
+set curplottitle="Navya-2025102017-Part1-CLA4-Attempted-1.6GHz-Clock-PostLayout"
+
+plot v(clk) xlimit 0 6.2n
+
+set curplottitle="Navya-2025102017-Part1-CLA4-Attempted-1.6GHz-Verification-PostLayout"
+
+plot launched_sum comb_sum result xlimit 0 6.2n
+
+set curplottitle="Navya-2025102017-Part1-CLA4-Attempted-1.6GHz-Output-DFF-PostLayout"
+
+plot v(clk) v(s3) v(qs3) xlimit 0 6.2n
+
+set curplottitle="Navya-2025102017-Part1-CLA4-Attempted-1.6GHz-Outputs-PostLayout"
+
+plot v(qs0) v(qs1) v(qs2) v(qs3) v(qcout) xlimit 0 6.2n
+
+.endc
+.end

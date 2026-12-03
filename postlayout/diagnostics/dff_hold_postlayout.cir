@@ -1,0 +1,255 @@
+* Navya-2025102017 | dff_hold | post-layout capacitance-inclusive simulation
+* Earlier extraction diagnostic used in report; not a verified MAGIC2 result.
+* Navya-2025102017
+* TSMC 180nm Technology
+
+.include "TSMC_180nm.lib"
+
+.param offset=300
+
+* NORMAL INVERTER
+
+
+* OUTPUT INVERTER
+
+
+* CLOCK INVERTER
+
+
+* TRANSMISSION GATE
+
+
+* POSITIVE EDGE TRIGGERED DFF
+
+
+* TESTBENCH
+
+VDD vdd 0 DC 1.8
+
+* First clock edge initializes Q
+* Second clock edge tests hold time
+* Second clock midpoint = 1.51ns
+
+VCLK clk 0 PULSE(0 1.8 0.5n 20p 20p 480p 1n)
+
+* CAPTURE LOGIC 1
+* FOLLOWED BY FALLING DATA TRANSITION
+
+VDR dr 0 PWL(0 0 1.2n 0 1.22n 1.8 {1.5n+offset*1p} 1.8 {1.52n+offset*1p} 0 2.3n 0)
+
+* CAPTURE LOGIC 0
+* FOLLOWED BY RISING DATA TRANSITION
+
+VDF df 0 PWL(0 1.8 1.2n 1.8 1.22n 0 {1.5n+offset*1p} 0 {1.52n+offset*1p} 1.8 2.3n 1.8)
+
+* Instantiate D flip flops
+
+Mxdr_0 dr clk xdr_m1 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mxdr_1 0 xdr_m1 xdr_m2 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mxdr_2 xdr_qm clk xdr_s1 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mxdr_3 xdr_qm xdr_clkb xdr_s1 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mxdr_4 xdr_qm xdr_clkb xdr_m1 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mxdr_5 xdr_qm clk xdr_m1 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mxdr_6 vdd clk xdr_clkb vdd CMOSP w=2.88e-06 l=1.8e-07 ad=4.9248e-12 pd=9.18e-06 as=4.9248e-12 ps=9.18e-06
+Mxdr_7 0 xdr_m2 xdr_qm 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mxdr_8 dr xdr_clkb xdr_m1 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mxdr_9 vdd xdr_m2 xdr_qm vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mxdr_10 qr clk xdr_s1 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mxdr_11 qr xdr_clkb xdr_s1 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mxdr_12 0 xdr_s2 qr 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mxdr_13 vdd xdr_m1 xdr_m2 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mxdr_14 vdd xdr_s2 qr vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mxdr_15 0 xdr_s1 xdr_s2 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mxdr_16 vdd xdr_s1 xdr_s2 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mxdr_17 0 clk xdr_clkb 0 CMOSN w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Cxdr_18 clk xdr_clkb 1.07007e-15
+Cxdr_19 clk dr 2.87167e-16
+Cxdr_20 clk 0 7.339841e-15
+Cxdr_21 clk xdr_m1 3.28812e-16
+Cxdr_22 clk qr 7.28818e-17
+Cxdr_23 clk xdr_qm 2.86574e-17
+Cxdr_24 clk xdr_s1 1.41259e-17
+Cxdr_25 clk vdd 4.97999e-16
+Cxdr_26 xdr_clkb dr 1.4654e-17
+Cxdr_27 xdr_clkb 0 6.790652e-15
+Cxdr_28 xdr_clkb xdr_m1 1.25294e-16
+Cxdr_29 xdr_clkb qr 4.08759e-16
+Cxdr_30 xdr_clkb xdr_qm 2.86574e-17
+Cxdr_31 xdr_clkb xdr_s1 4.43292e-16
+Cxdr_32 xdr_clkb vdd 1.7081e-16
+Cxdr_33 dr 0 3.0193033e-15
+Cxdr_34 dr xdr_m1 3.53751e-16
+Cxdr_35 dr xdr_m2 3.01945e-16
+Cxdr_36 dr vdd 5.27407e-17
+Cxdr_37 0 xdr_m1 7.747314e-15
+Cxdr_38 0 xdr_m2 4.6542455e-15
+Cxdr_39 0 qr 4.843567e-15
+Cxdr_40 0 xdr_qm 3.1641074e-15
+Cxdr_41 0 xdr_s1 6.170052e-15
+Cxdr_42 0 xdr_s2 2.1691143e-15
+Cxdr_43 0 vdd 3.195648e-14
+Cxdr_44 xdr_m1 xdr_m2 1.0252e-16
+Cxdr_45 xdr_m1 xdr_qm 2.86574e-17
+Cxdr_46 xdr_m1 vdd 1.27749e-16
+Cxdr_47 xdr_m2 xdr_qm 1.69556e-16
+Cxdr_48 xdr_m2 vdd 2.21839e-16
+Cxdr_49 qr xdr_s1 4.19721e-17
+Cxdr_50 qr xdr_s2 2.82518e-17
+Cxdr_51 qr vdd 1.34048e-16
+Cxdr_52 xdr_qm xdr_s1 2.86574e-17
+Cxdr_53 xdr_qm vdd 7.19185e-17
+Cxdr_54 xdr_s1 xdr_s2 2.93981e-16
+Cxdr_55 xdr_s1 vdd 5.28743e-16
+Cxdr_56 xdr_s2 vdd 8.94505e-17
+
+Mxdf_0 df clk xdf_m1 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mxdf_1 0 xdf_m1 xdf_m2 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mxdf_2 xdf_qm clk xdf_s1 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mxdf_3 xdf_qm xdf_clkb xdf_s1 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mxdf_4 xdf_qm xdf_clkb xdf_m1 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mxdf_5 xdf_qm clk xdf_m1 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mxdf_6 vdd clk xdf_clkb vdd CMOSP w=2.88e-06 l=1.8e-07 ad=4.9248e-12 pd=9.18e-06 as=4.9248e-12 ps=9.18e-06
+Mxdf_7 0 xdf_m2 xdf_qm 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mxdf_8 df xdf_clkb xdf_m1 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mxdf_9 vdd xdf_m2 xdf_qm vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mxdf_10 qf clk xdf_s1 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mxdf_11 qf xdf_clkb xdf_s1 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mxdf_12 0 xdf_s2 qf 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mxdf_13 vdd xdf_m1 xdf_m2 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mxdf_14 vdd xdf_s2 qf vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mxdf_15 0 xdf_s1 xdf_s2 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mxdf_16 vdd xdf_s1 xdf_s2 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mxdf_17 0 clk xdf_clkb 0 CMOSN w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Cxdf_18 clk xdf_clkb 1.07007e-15
+Cxdf_19 clk df 2.87167e-16
+Cxdf_20 clk 0 7.339841e-15
+Cxdf_21 clk xdf_m1 3.28812e-16
+Cxdf_22 clk qf 7.28818e-17
+Cxdf_23 clk xdf_qm 2.86574e-17
+Cxdf_24 clk xdf_s1 1.41259e-17
+Cxdf_25 clk vdd 4.97999e-16
+Cxdf_26 xdf_clkb df 1.4654e-17
+Cxdf_27 xdf_clkb 0 6.790652e-15
+Cxdf_28 xdf_clkb xdf_m1 1.25294e-16
+Cxdf_29 xdf_clkb qf 4.08759e-16
+Cxdf_30 xdf_clkb xdf_qm 2.86574e-17
+Cxdf_31 xdf_clkb xdf_s1 4.43292e-16
+Cxdf_32 xdf_clkb vdd 1.7081e-16
+Cxdf_33 df 0 3.0193033e-15
+Cxdf_34 df xdf_m1 3.53751e-16
+Cxdf_35 df xdf_m2 3.01945e-16
+Cxdf_36 df vdd 5.27407e-17
+Cxdf_37 0 xdf_m1 7.747314e-15
+Cxdf_38 0 xdf_m2 4.6542455e-15
+Cxdf_39 0 qf 4.843567e-15
+Cxdf_40 0 xdf_qm 3.1641074e-15
+Cxdf_41 0 xdf_s1 6.170052e-15
+Cxdf_42 0 xdf_s2 2.1691143e-15
+Cxdf_43 0 vdd 3.195648e-14
+Cxdf_44 xdf_m1 xdf_m2 1.0252e-16
+Cxdf_45 xdf_m1 xdf_qm 2.86574e-17
+Cxdf_46 xdf_m1 vdd 1.27749e-16
+Cxdf_47 xdf_m2 xdf_qm 1.69556e-16
+Cxdf_48 xdf_m2 vdd 2.21839e-16
+Cxdf_49 qf xdf_s1 4.19721e-17
+Cxdf_50 qf xdf_s2 2.82518e-17
+Cxdf_51 qf vdd 1.34048e-16
+Cxdf_52 xdf_qm xdf_s1 2.86574e-17
+Cxdf_53 xdf_qm vdd 7.19185e-17
+Cxdf_54 xdf_s1 xdf_s2 2.93981e-16
+Cxdf_55 xdf_s1 vdd 5.28743e-16
+Cxdf_56 xdf_s2 vdd 8.94505e-17
+
+* OUTPUT LOAD INVERTERS
+
+MPR lr qr vdd vdd CMOSP W=1.8u L=0.18u
+MNR lr qr 0 0 CMOSN W=0.9u L=0.18u
+
+MPF lf qf vdd vdd CMOSP W=1.8u L=0.18u
+MNF lf qf 0 0 CMOSN W=0.9u L=0.18u
+
+.temp 27
+
+.tran 1p 2.3n 0 1p
+
+.control
+
+* AUTOMATIC HOLD TIME SWEEP
+
+foreach off 300 250 200 150 120 100 80 60 50 40 30 20 10 5 0 -5 -10 -20 -30 -50
+
+    alterparam offset = $off
+
+    reset
+    run
+
+    echo ==================================
+    echo HOLD SEPARATION = $off ps
+    echo ==================================
+
+    * Check retained logic 1
+
+    meas tran qr_min MIN v(qr) FROM=1.85n TO=2.25n
+
+    * Check retained logic 0
+
+    meas tran qf_max MAX v(qf) FROM=1.85n TO=2.25n
+
+    * HOLD TEST FOR FALLING DATA
+
+    if (qr_min gt 1.44)
+
+        echo FALLING DATA HOLD: PASS
+
+        meas tran tcqr TRIG v(clk) VAL=0.9 TD=1.3n RISE=1 TARG v(qr) VAL=0.9 TD=1.3n RISE=1
+
+        let tcqr_ps = tcqr*1e12
+
+        print tcqr_ps
+
+    else
+
+        echo FALLING DATA HOLD: FAIL
+
+    end
+
+    * HOLD TEST FOR RISING DATA
+
+    if (qf_max lt 0.36)
+
+        echo RISING DATA HOLD: PASS
+
+        meas tran tcqf TRIG v(clk) VAL=0.9 TD=1.3n RISE=1 TARG v(qf) VAL=0.9 TD=1.3n FALL=1
+
+        let tcqf_ps = tcqf*1e12
+
+        print tcqf_ps
+
+    else
+
+        echo RISING DATA HOLD: FAIL
+
+    end
+
+    print qr_min qf_max
+
+end
+
+* REPRESENTATIVE HOLD WAVEFORMS
+
+alterparam offset = 100
+
+reset
+run
+
+set curplottitle="Navya-2025102017-Part1-DFF-Hold-Falling-PostLayout"
+
+plot v(dr) v(clk) v(qr) xlimit 1n 2.3n
+
+set curplottitle="Navya-2025102017-Part1-DFF-Hold-Rising-PostLayout"
+
+plot v(df) v(clk) v(qf) xlimit 1n 2.3n
+
+.endc
+
+.end

@@ -1,0 +1,199 @@
+* Navya-2025102017 | MAGIC2 compact extracted | dff
+* Transmission Gate Master Slave Architecture
+* Navya-2025102017
+* TSMC 180nm Technology
+
+.include "TSMC_180nm.lib"
+
+* NORMAL INVERTER
+
+
+* STRONG OUTPUT INVERTER
+
+
+* CLOCK INVERTER
+
+
+* TRANSMISSION GATE
+
+
+* POSITIVE EDGE TRIGGERED DFF
+
+
+* TESTBENCH
+
+VDD vdd 0 DC 1.8
+
+* Clock frequency = 0.25 GHz
+* Clock period = 4 ns
+
+VCLK clk 0 PULSE(0 1.8 2n 20p 20p 1.98n 4n)
+
+* Data input
+
+VD d 0 PWL(0 0 0.5n 0 0.52n 1.8 4.5n 1.8 4.52n 0 8.5n 0 8.52n 1.8 12.5n 1.8 12.52n 0 16n 0)
+
+* Instantiate D flip flop
+
+Mxdff_0 0 xdff_m1 xdff_m2 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mxdff_1 vdd xdff_m1 xdff_m2 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mxdff_2 d clk xdff_m1 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mxdff_3 d xdff_clkb xdff_m1 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mxdff_4 0 clk xdff_clkb 0 CMOSN w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mxdff_5 vdd clk xdff_clkb vdd CMOSP w=2.88e-06 l=1.8e-07 ad=3.888e-12 pd=8.46e-06 as=3.6288e-12 ps=8.28e-06
+Mxdff_6 xdff_qm xdff_clkb xdff_s1 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mxdff_7 xdff_qm clk xdff_s1 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mxdff_8 xdff_qm xdff_clkb xdff_m1 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mxdff_9 xdff_qm clk xdff_m1 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mxdff_10 0 xdff_m2 xdff_qm 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mxdff_11 vdd xdff_m2 xdff_qm vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mxdff_12 q clk xdff_s1 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mxdff_13 q xdff_clkb xdff_s1 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mxdff_14 0 xdff_s2 q 0 CMOSN w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Mxdff_15 vdd xdff_s2 q vdd CMOSP w=1.44e-06 l=1.8e-07 ad=1.944e-12 pd=5.58e-06 as=1.8144e-12 ps=5.4e-06
+Mxdff_16 0 xdff_s1 xdff_s2 0 CMOSN w=3.6e-07 l=1.8e-07 ad=4.86e-13 pd=3.42e-06 as=4.536e-13 ps=3.24e-06
+Mxdff_17 vdd xdff_s1 xdff_s2 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=9.72e-13 pd=4.14e-06 as=9.072e-13 ps=3.96e-06
+Cxdff_0 xdff_qm xdff_clkb 2.15354e-16
+Cxdff_1 xdff_qm xdff_m2 4.20588e-16
+Cxdff_2 xdff_qm xdff_s1 2.80489e-17
+Cxdff_3 xdff_qm xdff_m1 2.80489e-17
+Cxdff_4 xdff_qm clk 2.62483e-16
+Cxdff_5 xdff_qm 0 2.2800631e-15
+Cxdff_6 xdff_qm vdd 7.14113e-17
+Cxdff_7 xdff_clkb xdff_s1 7.3215e-16
+Cxdff_8 xdff_clkb xdff_m1 4.47682e-16
+Cxdff_9 xdff_clkb clk 1.31243e-15
+Cxdff_10 xdff_clkb d 1.79374e-16
+Cxdff_11 xdff_clkb 0 4.137629e-15
+Cxdff_12 xdff_clkb q 5.7315e-16
+Cxdff_13 xdff_clkb vdd 1.68266e-16
+Cxdff_14 xdff_s2 xdff_s1 5.39492e-16
+Cxdff_15 xdff_s2 0 1.453743e-15
+Cxdff_16 xdff_s2 q 2.38918e-16
+Cxdff_17 xdff_s2 vdd 1.82393e-16
+Cxdff_18 xdff_m2 xdff_m1 5.4892e-16
+Cxdff_19 xdff_m2 d 3.02424e-16
+Cxdff_20 xdff_m2 0 3.010564e-15
+Cxdff_21 xdff_m2 vdd 3.55454e-16
+Cxdff_22 xdff_s1 clk 2.94406e-16
+Cxdff_23 xdff_s1 0 3.942769e-15
+Cxdff_24 xdff_s1 q 4.11606e-17
+Cxdff_25 xdff_s1 vdd 6.54538e-16
+Cxdff_26 xdff_m1 clk 6.48813e-16
+Cxdff_27 xdff_m1 d 3.54427e-16
+Cxdff_28 xdff_m1 0 5.0642e-15
+Cxdff_29 xdff_m1 vdd 3.13206e-16
+Cxdff_30 clk d 4.57646e-16
+Cxdff_31 clk 0 4.228135e-15
+Cxdff_32 clk q 1.95994e-16
+Cxdff_33 clk vdd 6.0709e-16
+Cxdff_34 d 0 2.4178832e-15
+Cxdff_35 d vdd 5.23191e-17
+Cxdff_36 0 q 3.547694e-15
+Cxdff_37 0 vdd 2.79927e-14
+Cxdff_38 q vdd 1.16238e-16
+
+* Required output load inverter
+
+MPL loadout q vdd vdd CMOSP W=1.8u L=0.18u
+MNL loadout q 0 0 CMOSN W=0.9u L=0.18u
+
+.temp 27
+
+.tran 2p 16n 0 2p
+
+.control
+
+run
+
+* CLOCK TO Q DELAY
+
+* Q rising delay
+
+meas tran tcq_lh TRIG v(clk) VAL=0.9 TD=1.9n RISE=1 TARG v(q) VAL=0.9 TD=1.9n RISE=1
+
+* Q falling delay
+
+meas tran tcq_hl TRIG v(clk) VAL=0.9 TD=5.9n RISE=1 TARG v(q) VAL=0.9 TD=5.9n FALL=1
+
+* Q OUTPUT RISE AND FALL TIMES
+
+meas tran trise TRIG v(q) VAL=0.18 TD=1.9n RISE=1 TARG v(q) VAL=1.62 TD=1.9n RISE=1
+
+meas tran tfall TRIG v(q) VAL=1.62 TD=5.9n FALL=1 TARG v(q) VAL=0.18 TD=5.9n FALL=1
+
+* CONVERT TO PICOSECONDS
+
+let tcq_lh_ps = tcq_lh*1e12
+let tcq_hl_ps = tcq_hl*1e12
+
+let tcq_avg_ps = (tcq_lh_ps+tcq_hl_ps)/2
+
+let tcq_max_ps = tcq_lh_ps
+
+if (tcq_hl_ps gt tcq_max_ps)
+    let tcq_max_ps = tcq_hl_ps
+end
+
+let trise_ps = trise*1e12
+let tfall_ps = tfall*1e12
+
+echo ======================================
+echo D FLIP FLOP TIMING RESULTS
+echo ======================================
+
+print tcq_lh_ps
+print tcq_hl_ps
+print tcq_avg_ps
+print tcq_max_ps
+print trise_ps
+print tfall_ps
+
+* FUNCTIONAL VERIFICATION
+
+meas tran q1 FIND v(q) AT=3.5n
+meas tran q2 FIND v(q) AT=7.5n
+meas tran q3 FIND v(q) AT=11.5n
+meas tran q4 FIND v(q) AT=15.5n
+
+print q1 q2 q3 q4
+let failed_samples = (q1 lt 1.44)+(q2 gt 0.36)+(q3 lt 1.44)+(q4 gt 0.36)
+print failed_samples
+if (failed_samples eq 0)
+ echo ALL FOUR DFF RAIL CHECKS PASSED
+else
+ echo DFF RAIL CHECK FAILED
+end
+
+* WAVEFORMS
+
+set curplottitle="Navya-2025102017-Part1-DFF-0.25GHz-PostLayout"
+
+plot v(d) v(clk) v(q)
+
+set curplottitle="Navya-2025102017-Part1-DFF-Internal-PostLayout"
+
+plot v(clk) v(xdff_clkb) v(xdff_qm) v(q)
+
+set curplottitle="Navya-2025102017-Part1-DFF-Clock-to-Q-PostLayout"
+
+plot v(clk) v(q) xlimit 1.8n 7.5n
+
+
+* Supply power over the stated measurement interval, includes testbench loads.
+let post_power=-v(vdd)*i(VDD)
+meas tran post_energy INTEG post_power FROM=0n TO=16n
+meas tran post_peak MAX post_power FROM=0n TO=16n
+let post_pavg_uw=post_energy/16n*1e6
+let post_peak_mw=post_peak*1e3
+let post_max_delay_ps=tcq_lh_ps
+if (tcq_hl_ps gt post_max_delay_ps)
+ let post_max_delay_ps=tcq_hl_ps
+end
+let post_pdp_fj=post_pavg_uw*post_max_delay_ps*1e-3
+let post_edp_fjps=post_pdp_fj*post_max_delay_ps
+echo SLOW TEST SUPPLY POWER AND MEASURED-PATH METRICS (NOT MATCHED FREQUENCY)
+print post_pavg_uw post_peak_mw post_max_delay_ps post_pdp_fj post_edp_fjps
+.endc
+
+.end

@@ -1,0 +1,1931 @@
+* Navya-2025102017 | cla8_base | post-layout capacitance-inclusive simulation
+* Earlier extraction diagnostic used in report; not a verified MAGIC2 result.
+.include "TSMC_180nm.lib"
+VDD vdd 0 1.8
+VA a 0 1.8
+VB b 0 0
+VCIN cin 0 PULSE(0 1.8 0.5n 20p 20p 4980p 10n)
+Mdut_0 dut_n119 dut_n45 dut_n112 0 CMOSN w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_1 0 cin dut_n88 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.8468e-12 pd=5.58e-06 as=1.8468e-12 ps=5.58e-06
+Mdut_2 0 b dut_n77 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_3 0 dut_n50 dut_n73 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.8468e-12 pd=5.58e-06 as=1.8468e-12 ps=5.58e-06
+Mdut_4 vdd dut_n49 dut_n37 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_5 vdd dut_n45 dut_n71 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_6 dut_n74 dut_n52 s0 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_7 vdd dut_n45 dut_n35 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_8 vdd dut_n47 dut_n38 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_9 dut_n77 a dut_n43 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_10 0 dut_n34 dut_n119 0 CMOSN w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_11 0 dut_n79 dut_n58 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_12 vdd dut_n44 dut_n30 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_13 dut_n82 dut_n83 s1 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_14 vdd dut_n59 dut_n37 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_15 vdd a dut_n48 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_16 0 dut_n44 dut_n30 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_17 vdd dut_n58 dut_n35 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_18 vdd dut_n98 dut_n46 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_19 vdd dut_n50 dut_n98 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_20 vdd b dut_n43 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_21 0 dut_n50 dut_n98 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_22 vdd dut_n71 dut_n37 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_23 b a dut_n61 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_24 vdd dut_n79 dut_n58 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_25 0 b dut_n96 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_26 vdd dut_n38 dut_c4 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_27 vdd cin dut_n35 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_28 vdd dut_n105 dut_n46 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_29 0 b dut_n79 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_30 0 dut_n104 dut_n47 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_31 vdd a dut_n43 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_32 vdd a dut_n66 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_33 vdd dut_n61 dut_n52 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_34 vdd dut_n35 dut_n37 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_35 0 a dut_n79 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_36 dut_n118 a dut_n48 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_37 dut_n70 dut_n40 s2 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_38 vdd dut_n60 dut_c4 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_39 vdd b dut_n96 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_40 vdd dut_n86 dut_n49 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_41 dut_n57 dut_n54 s3 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_42 0 dut_n61 dut_n52 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_43 0 a dut_n85 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_44 vdd dut_n104 dut_n47 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_45 dut_n66 b dut_n78 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_46 0 b dut_n104 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_47 0 dut_n86 dut_n49 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_48 0 b dut_n103 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_49 vdd dut_n30 dut_n31 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_50 vdd dut_n39 dut_c4 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_51 vdd dut_n51 dut_n39 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_52 dut_n109 dut_n58 dut_n106 0 CMOSN w=1.8e-06 l=1.8e-07 ad=3.078e-12 pd=7.02e-06 as=3.078e-12 ps=7.02e-06
+Mdut_53 dut_n69 dut_n36 dut_n61 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_54 vdd a dut_n36 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_55 dut_n70 dut_n53 s2 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_56 0 dut_n30 dut_n31 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_57 dut_n81 dut_n31 dut_c4 0 CMOSN w=1.8e-06 l=1.8e-07 ad=3.078e-12 pd=7.02e-06 as=3.078e-12 ps=7.02e-06
+Mdut_58 vdd a dut_n85 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_59 0 a dut_n104 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_60 vdd dut_n45 dut_n105 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_61 vdd cin dut_n74 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_62 dut_n103 a dut_n84 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_63 dut_n57 dut_n62 s3 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_64 dut_n33 dut_n53 s2 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_65 vdd dut_n47 dut_n39 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_66 vdd dut_n37 dut_n75 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_67 0 cin dut_n74 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_68 0 cin dut_n109 0 CMOSN w=1.8e-06 l=1.8e-07 ad=3.078e-12 pd=7.02e-06 as=3.078e-12 ps=7.02e-06
+Mdut_69 dut_n75 dut_n62 s3 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_70 vdd dut_n41 dut_n83 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_71 0 dut_n37 dut_n75 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_72 vdd dut_n34 dut_n105 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_73 vdd dut_n51 dut_n60 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_74 vdd a dut_n29 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_75 vdd dut_n45 dut_n39 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_76 vdd b dut_n84 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_77 vdd dut_n58 dut_n67 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_78 0 dut_n41 dut_n83 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_79 dut_n115 dut_n45 dut_n105 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_80 0 a dut_n29 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_81 vdd dut_n46 dut_n33 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_82 dut_n33 dut_n40 s2 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_83 vdd b dut_n69 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_84 vdd a dut_n44 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_85 vdd dut_n31 dut_c4 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_86 vdd dut_n47 dut_n60 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_87 0 dut_n46 dut_n33 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_88 vdd a dut_n84 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_89 dut_n75 dut_n54 s3 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_90 vdd cin dut_n67 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_91 vdd dut_n58 dut_n39 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_92 dut_n90 dut_n47 dut_n35 0 CMOSN w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_93 vdd dut_n34 dut_n71 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_94 vdd dut_n51 dut_n87 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_95 0 dut_n34 dut_n115 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_96 dut_n111 dut_n47 dut_n71 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.8468e-12 pd=5.58e-06 as=1.8468e-12 ps=5.58e-06
+Mdut_97 vdd b dut_n44 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_98 vdd dut_n82 dut_n95 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_99 vdd dut_n87 dut_c4 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_100 vdd dut_n45 dut_n60 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_101 vdd b dut_n65 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_102 dut_n92 dut_n45 dut_n90 0 CMOSN w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_103 dut_n114 a dut_n44 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_104 0 dut_n82 dut_n95 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_105 vdd dut_n86 dut_n87 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_106 vdd dut_n47 dut_n59 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_107 vdd dut_n45 dut_n32 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_108 0 b dut_n65 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_109 0 a dut_n78 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_110 dut_n117 dut_n45 dut_n111 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.8468e-12 pd=5.58e-06 as=1.8468e-12 ps=5.58e-06
+Mdut_111 vdd dut_n34 dut_n60 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_112 dut_n68 b dut_n79 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_113 b dut_n36 dut_n61 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_114 0 b dut_n114 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_115 dut_n100 dut_n58 dut_n92 0 CMOSN w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_116 vdd dut_n32 dut_n46 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_117 vdd dut_n50 dut_n59 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_118 vdd dut_n58 dut_n32 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_119 vdd a dut_n68 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_120 0 dut_n42 dut_n45 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_121 0 b dut_n78 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_122 0 dut_n34 dut_n117 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.8468e-12 pd=5.58e-06 as=1.8468e-12 ps=5.58e-06
+Mdut_123 dut_n110 dut_n98 dut_n46 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.8468e-12 pd=5.58e-06 as=1.8468e-12 ps=5.58e-06
+Mdut_124 0 dut_n48 dut_n34 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_125 dut_n91 dut_n87 dut_n81 0 CMOSN w=1.8e-06 l=1.8e-07 ad=3.078e-12 pd=7.02e-06 as=3.078e-12 ps=7.02e-06
+Mdut_126 0 cin dut_n100 0 CMOSN w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_127 dut_n97 b dut_n104 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_128 vdd cin dut_n32 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_129 dut_n116 dut_n105 dut_n110 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.8468e-12 pd=5.58e-06 as=1.8468e-12 ps=5.58e-06
+Mdut_130 0 b dut_n76 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_131 vdd dut_n42 dut_n45 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_132 dut_n80 dut_n45 dut_n32 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.8468e-12 pd=5.58e-06 as=1.8468e-12 ps=5.58e-06
+Mdut_133 vdd dut_n48 dut_n34 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_134 0 b dut_n42 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_135 vdd a dut_n97 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_136 vdd dut_n78 dut_n51 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_137 dut_n94 dut_n38 dut_n91 0 CMOSN w=1.8e-06 l=1.8e-07 ad=3.078e-12 pd=7.02e-06 as=3.078e-12 ps=7.02e-06
+Mdut_138 vdd b dut_n48 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_139 0 dut_n43 dut_n86 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_140 dut_n69 a dut_n61 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_141 0 dut_n78 dut_n51 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_142 0 dut_n32 dut_n116 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.8468e-12 pd=5.58e-06 as=1.8468e-12 ps=5.58e-06
+Mdut_143 0 a dut_n42 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_144 dut_n102 dut_n60 dut_n94 0 CMOSN w=1.8e-06 l=1.8e-07 ad=3.078e-12 pd=7.02e-06 as=3.078e-12 ps=7.02e-06
+Mdut_145 vdd b dut_n76 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_146 dut_n76 dut_n55 dut_n41 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_147 0 a dut_n55 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_148 dut_n76 a dut_n41 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_149 dut_n67 dut_n34 dut_n82 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_150 vdd cin dut_n39 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_151 dut_n96 dut_n85 dut_n53 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_152 vdd dut_n43 dut_n86 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_153 vdd dut_n53 dut_n40 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_154 dut_n96 a dut_n53 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_155 dut_n93 dut_n51 dut_n39 0 CMOSN w=1.8e-06 l=1.8e-07 ad=3.078e-12 pd=7.02e-06 as=3.078e-12 ps=7.02e-06
+Mdut_156 0 b dut_n118 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_157 0 dut_n34 dut_n82 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_158 0 dut_n39 dut_n102 0 CMOSN w=1.8e-06 l=1.8e-07 ad=3.078e-12 pd=7.02e-06 as=3.078e-12 ps=7.02e-06
+Mdut_159 0 dut_n53 dut_n40 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_160 vdd dut_n62 dut_n54 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_161 vdd a dut_n55 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_162 b a dut_n41 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_163 0 a dut_n36 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_164 b dut_n29 dut_n62 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_165 b dut_n55 dut_n41 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_166 dut_n99 dut_n58 dut_n82 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_167 0 dut_n62 dut_n54 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_168 dut_n101 dut_n47 dut_n93 0 CMOSN w=1.8e-06 l=1.8e-07 ad=3.078e-12 pd=7.02e-06 as=3.078e-12 ps=7.02e-06
+Mdut_169 dut_n56 dut_n49 dut_n37 0 CMOSN w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_170 b a dut_n53 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_171 dut_n89 dut_n47 dut_n59 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_172 b dut_n85 dut_n53 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_173 cin dut_n52 s0 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_174 dut_n107 dut_n51 dut_n87 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_175 dut_n113 b dut_n42 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_176 vdd dut_n33 dut_n70 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_177 0 cin dut_n99 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_178 dut_n106 dut_n45 dut_n101 0 CMOSN w=1.8e-06 l=1.8e-07 ad=3.078e-12 pd=7.02e-06 as=3.078e-12 ps=7.02e-06
+Mdut_179 dut_n63 dut_n59 dut_n56 0 CMOSN w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_180 dut_n95 dut_n83 s1 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_181 vdd dut_n50 dut_n38 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_182 0 dut_n33 dut_n70 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_183 dut_n108 dut_n51 dut_n60 0 CMOSN w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_184 0 dut_n50 dut_n89 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_185 b a dut_n62 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_186 vdd a dut_n113 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_187 vdd dut_n75 dut_n57 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_188 dut_n64 dut_n51 dut_n38 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.8468e-12 pd=5.58e-06 as=1.8468e-12 ps=5.58e-06
+Mdut_189 0 dut_n86 dut_n107 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_190 0 dut_n84 dut_n50 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_191 dut_n65 a dut_n62 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_192 0 dut_n75 dut_n57 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_193 cin dut_n61 s0 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_194 dut_n72 dut_n71 dut_n63 0 CMOSN w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_195 0 b dut_n69 0 CMOSN w=3.6e-07 l=1.8e-07 ad=6.156e-13 pd=4.14e-06 as=6.156e-13 ps=4.14e-06
+Mdut_196 dut_n112 dut_n47 dut_n108 0 CMOSN w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_197 dut_n88 dut_n58 dut_n80 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.8468e-12 pd=5.58e-06 as=1.8468e-12 ps=5.58e-06
+Mdut_198 dut_n74 dut_n61 s0 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_199 dut_n95 dut_n41 s1 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_200 dut_n73 dut_n47 dut_n64 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.8468e-12 pd=5.58e-06 as=1.8468e-12 ps=5.58e-06
+Mdut_201 vdd dut_n47 dut_n71 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_202 0 dut_n35 dut_n72 0 CMOSN w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_203 vdd dut_n47 dut_n35 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_204 vdd dut_n84 dut_n50 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_205 dut_n82 dut_n41 s1 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_206 vdd dut_n51 dut_n38 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_207 dut_n65 dut_n29 dut_n62 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=2.4624e-12 ps=6.3e-06
+Mdut_208 dut_n210 dut_n136 dut_n203 0 CMOSN w=1.44e-06 l=1.8e-07 ad=4.9248e-12 pd=1.26e-05 as=4.9248e-12 ps=1.26e-05
+Mdut_209 0 dut_c4 dut_n179 0 CMOSN w=1.08e-06 l=1.8e-07 ad=1.083456e-10 pd=0.00050292 as=3.6936e-12 ps=1.116e-05
+Mdut_210 0 b dut_n168 0 CMOSN w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=2.4624e-12 ps=9.72e-06
+Mdut_211 0 dut_n141 dut_n164 0 CMOSN w=1.08e-06 l=1.8e-07 ad=0 pd=0 as=3.6936e-12 ps=1.116e-05
+Mdut_212 vdd dut_n140 dut_n128 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=2.191536e-10 pd=0.00082404 as=4.9248e-12 ps=1.944e-05
+Mdut_213 vdd dut_n136 dut_n162 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=3.6936e-12 ps=1.458e-05
+Mdut_214 dut_n165 dut_n143 s4 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=3.6936e-12 pd=1.116e-05 as=4.9248e-12 ps=1.26e-05
+Mdut_215 vdd dut_n136 dut_n126 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=4.9248e-12 ps=1.944e-05
+Mdut_216 vdd dut_n138 dut_n129 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=3.6936e-12 ps=1.458e-05
+Mdut_217 dut_n168 a dut_n134 0 CMOSN w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_218 0 dut_n125 dut_n210 0 CMOSN w=1.44e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_219 0 dut_n170 dut_n149 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-13 ps=4.14e-06
+Mdut_220 vdd dut_n135 dut_n121 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_221 dut_n173 dut_n174 s5 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=4.9248e-12 pd=1.26e-05 as=4.9248e-12 ps=1.26e-05
+Mdut_222 vdd dut_n150 dut_n128 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_223 vdd a dut_n139 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=2.4624e-12 ps=9.72e-06
+Mdut_224 0 dut_n135 dut_n121 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-13 ps=4.14e-06
+Mdut_225 vdd dut_n149 dut_n126 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_226 vdd dut_n189 dut_n137 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=3.6936e-12 ps=1.458e-05
+Mdut_227 vdd dut_n141 dut_n189 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_228 vdd b dut_n134 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=2.4624e-12 ps=9.72e-06
+Mdut_229 0 dut_n141 dut_n189 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-13 ps=4.14e-06
+Mdut_230 vdd dut_n162 dut_n128 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_231 b a dut_n152 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=4.9248e-12 ps=1.26e-05
+Mdut_232 vdd dut_n170 dut_n149 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_233 0 b dut_n187 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=1.8468e-12 ps=9e-06
+Mdut_234 vdd dut_n129 cout vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-12 ps=2.43e-05
+Mdut_235 vdd dut_c4 dut_n126 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_236 vdd dut_n196 dut_n137 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_237 0 b dut_n170 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=8.28e-06
+Mdut_238 0 dut_n195 dut_n138 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-13 ps=4.14e-06
+Mdut_239 vdd a dut_n134 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_240 vdd a dut_n157 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=0 pd=0 as=4.9248e-12 ps=1.26e-05
+Mdut_241 vdd dut_n152 dut_n143 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_242 vdd dut_n126 dut_n128 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_243 0 a dut_n170 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_244 dut_n209 a dut_n139 0 CMOSN w=7.2e-07 l=1.8e-07 ad=2.4624e-12 pd=9.72e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_245 dut_n161 dut_n131 s6 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.8468e-12 pd=9e-06 as=2.4624e-12 ps=9.72e-06
+Mdut_246 vdd dut_n151 cout vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_247 vdd b dut_n187 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=3.6936e-12 ps=1.116e-05
+Mdut_248 vdd dut_n177 dut_n140 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_249 dut_n148 dut_n145 s7 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.8468e-12 pd=9e-06 as=2.4624e-12 ps=9.72e-06
+Mdut_250 0 dut_n152 dut_n143 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-13 ps=4.14e-06
+Mdut_251 0 a dut_n176 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-13 ps=4.14e-06
+Mdut_252 vdd dut_n195 dut_n138 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_253 dut_n157 b dut_n169 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=0 pd=0 as=2.4624e-12 ps=6.3e-06
+Mdut_254 0 b dut_n195 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=8.28e-06
+Mdut_255 0 dut_n177 dut_n140 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-13 ps=4.14e-06
+Mdut_256 0 b dut_n194 0 CMOSN w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=2.4624e-12 ps=9.72e-06
+Mdut_257 vdd dut_n121 dut_n122 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_258 vdd dut_n130 cout vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_259 vdd dut_n142 dut_n130 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-12 ps=2.43e-05
+Mdut_260 dut_n200 dut_n149 dut_n197 0 CMOSN w=1.8e-06 l=1.8e-07 ad=6.156e-12 pd=1.404e-05 as=6.156e-12 ps=1.404e-05
+Mdut_261 dut_n160 dut_n127 dut_n152 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=3.6936e-12 pd=1.116e-05 as=0 ps=0
+Mdut_262 vdd a dut_n127 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_263 dut_n161 dut_n144 s6 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=3.6936e-12 pd=1.116e-05 as=4.9248e-12 ps=1.26e-05
+Mdut_264 0 dut_n121 dut_n122 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-13 ps=4.14e-06
+Mdut_265 dut_n172 dut_n122 cout 0 CMOSN w=1.8e-06 l=1.8e-07 ad=6.156e-12 pd=1.404e-05 as=3.078e-12 ps=7.02e-06
+Mdut_266 vdd a dut_n176 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_267 0 a dut_n195 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_268 vdd dut_n136 dut_n196 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=2.4624e-12 ps=9.72e-06
+Mdut_269 vdd dut_c4 dut_n165 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_270 dut_n194 a dut_n175 0 CMOSN w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_271 dut_n148 dut_n153 s7 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=3.6936e-12 pd=1.116e-05 as=4.9248e-12 ps=1.26e-05
+Mdut_272 dut_n124 dut_n144 s6 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.8468e-12 pd=9e-06 as=0 ps=0
+Mdut_273 vdd dut_n138 dut_n130 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_274 vdd dut_n128 dut_n166 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=3.6936e-12 ps=1.116e-05
+Mdut_275 0 dut_c4 dut_n165 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=1.8468e-12 ps=9e-06
+Mdut_276 0 dut_c4 dut_n200 0 CMOSN w=1.8e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_277 dut_n166 dut_n153 s7 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.8468e-12 pd=9e-06 as=0 ps=0
+Mdut_278 vdd dut_n132 dut_n174 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_279 0 dut_n128 dut_n166 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_280 vdd dut_n125 dut_n196 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_281 vdd dut_n142 dut_n151 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=4.9248e-12 ps=1.944e-05
+Mdut_282 vdd a dut_n120 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_283 vdd dut_n136 dut_n130 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_284 vdd b dut_n175 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=2.4624e-12 ps=9.72e-06
+Mdut_285 vdd dut_n149 dut_n158 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=0 pd=0 as=7.3872e-12 ps=1.89e-05
+Mdut_286 0 dut_n132 dut_n174 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-13 ps=4.14e-06
+Mdut_287 dut_n206 dut_n136 dut_n196 0 CMOSN w=7.2e-07 l=1.8e-07 ad=2.4624e-12 pd=9.72e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_288 0 a dut_n120 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-13 ps=4.14e-06
+Mdut_289 vdd dut_n137 dut_n124 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=3.6936e-12 ps=1.116e-05
+Mdut_290 dut_n124 dut_n131 s6 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_291 vdd b dut_n160 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_292 vdd a dut_n135 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=2.4624e-12 ps=9.72e-06
+Mdut_293 vdd dut_n122 cout vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_294 vdd dut_n138 dut_n151 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_295 0 dut_n137 dut_n124 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_296 vdd a dut_n175 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_297 dut_n166 dut_n145 s7 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_298 vdd dut_c4 dut_n158 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_299 vdd dut_n149 dut_n130 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_300 dut_n181 dut_n138 dut_n126 0 CMOSN w=1.44e-06 l=1.8e-07 ad=4.9248e-12 pd=1.26e-05 as=2.4624e-12 ps=6.3e-06
+Mdut_301 vdd dut_n125 dut_n162 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_302 vdd dut_n142 dut_n178 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=2.4624e-12 ps=9.72e-06
+Mdut_303 0 dut_n125 dut_n206 0 CMOSN w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_304 dut_n202 dut_n138 dut_n162 0 CMOSN w=1.08e-06 l=1.8e-07 ad=3.6936e-12 pd=1.116e-05 as=1.8468e-12 ps=5.58e-06
+Mdut_305 vdd b dut_n135 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_306 vdd dut_n173 dut_n186 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=3.6936e-12 ps=1.116e-05
+Mdut_307 vdd dut_n178 cout vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_308 vdd dut_n136 dut_n151 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_309 vdd b dut_n156 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=3.6936e-12 ps=1.116e-05
+Mdut_310 dut_n183 dut_n136 dut_n181 0 CMOSN w=1.44e-06 l=1.8e-07 ad=4.9248e-12 pd=1.26e-05 as=0 ps=0
+Mdut_311 dut_n205 a dut_n135 0 CMOSN w=7.2e-07 l=1.8e-07 ad=2.4624e-12 pd=9.72e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_312 0 dut_n173 dut_n186 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=1.8468e-12 ps=9e-06
+Mdut_313 vdd dut_n177 dut_n178 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_314 vdd dut_n138 dut_n150 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=2.4624e-12 ps=9.72e-06
+Mdut_315 vdd dut_n136 dut_n123 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=3.6936e-12 ps=1.458e-05
+Mdut_316 0 b dut_n156 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=1.8468e-12 ps=9e-06
+Mdut_317 0 a dut_n169 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=8.28e-06
+Mdut_318 dut_n208 dut_n136 dut_n202 0 CMOSN w=1.08e-06 l=1.8e-07 ad=3.6936e-12 pd=1.116e-05 as=0 ps=0
+Mdut_319 vdd dut_n125 dut_n151 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_320 dut_n159 b dut_n170 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=4.9248e-12 pd=1.26e-05 as=2.4624e-12 ps=6.3e-06
+Mdut_321 b dut_n127 dut_n152 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=2.4624e-12 ps=9.72e-06
+Mdut_322 0 b dut_n205 0 CMOSN w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_323 dut_n191 dut_n149 dut_n183 0 CMOSN w=1.44e-06 l=1.8e-07 ad=4.9248e-12 pd=1.26e-05 as=0 ps=0
+Mdut_324 vdd dut_n123 dut_n137 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_325 vdd dut_n141 dut_n150 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_326 vdd dut_n149 dut_n123 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_327 vdd a dut_n159 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_328 0 dut_n133 dut_n136 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-13 ps=4.14e-06
+Mdut_329 0 b dut_n169 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_330 0 dut_n125 dut_n208 0 CMOSN w=1.08e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_331 dut_n201 dut_n189 dut_n137 0 CMOSN w=1.08e-06 l=1.8e-07 ad=3.6936e-12 pd=1.116e-05 as=1.8468e-12 ps=5.58e-06
+Mdut_332 0 dut_n139 dut_n125 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-13 ps=4.14e-06
+Mdut_333 dut_n182 dut_n178 dut_n172 0 CMOSN w=1.8e-06 l=1.8e-07 ad=6.156e-12 pd=1.404e-05 as=0 ps=0
+Mdut_334 0 dut_c4 dut_n191 0 CMOSN w=1.44e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_335 dut_n188 b dut_n195 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=4.9248e-12 pd=1.26e-05 as=2.4624e-12 ps=6.3e-06
+Mdut_336 vdd dut_c4 dut_n123 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_337 dut_n207 dut_n196 dut_n201 0 CMOSN w=1.08e-06 l=1.8e-07 ad=3.6936e-12 pd=1.116e-05 as=0 ps=0
+Mdut_338 0 b dut_n167 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=1.8468e-12 ps=9e-06
+Mdut_339 vdd dut_n133 dut_n136 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_340 dut_n171 dut_n136 dut_n123 0 CMOSN w=1.08e-06 l=1.8e-07 ad=3.6936e-12 pd=1.116e-05 as=1.8468e-12 ps=5.58e-06
+Mdut_341 vdd dut_n139 dut_n125 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_342 0 b dut_n133 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=8.28e-06
+Mdut_343 vdd a dut_n188 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_344 vdd dut_n169 dut_n142 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_345 dut_n185 dut_n129 dut_n182 0 CMOSN w=1.8e-06 l=1.8e-07 ad=6.156e-12 pd=1.404e-05 as=0 ps=0
+Mdut_346 vdd b dut_n139 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_347 0 dut_n134 dut_n177 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-13 ps=4.14e-06
+Mdut_348 dut_n160 a dut_n152 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.8468e-12 pd=9e-06 as=0 ps=0
+Mdut_349 0 dut_n169 dut_n142 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-13 ps=4.14e-06
+Mdut_350 0 dut_n123 dut_n207 0 CMOSN w=1.08e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_351 0 a dut_n133 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_352 dut_n193 dut_n151 dut_n185 0 CMOSN w=1.8e-06 l=1.8e-07 ad=6.156e-12 pd=1.404e-05 as=0 ps=0
+Mdut_353 vdd b dut_n167 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=3.6936e-12 ps=1.116e-05
+Mdut_354 dut_n167 dut_n146 dut_n132 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=0 pd=0 as=4.9248e-12 ps=1.26e-05
+Mdut_355 0 a dut_n146 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-13 ps=4.14e-06
+Mdut_356 dut_n167 a dut_n132 0 CMOSN w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=2.4624e-12 ps=9.72e-06
+Mdut_357 dut_n158 dut_n125 dut_n173 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_358 vdd dut_c4 dut_n130 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_359 dut_n187 dut_n176 dut_n144 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=0 pd=0 as=4.9248e-12 ps=1.26e-05
+Mdut_360 vdd dut_n134 dut_n177 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_361 vdd dut_n144 dut_n131 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_362 dut_n187 a dut_n144 0 CMOSN w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=2.4624e-12 ps=9.72e-06
+Mdut_363 dut_n184 dut_n142 dut_n130 0 CMOSN w=1.8e-06 l=1.8e-07 ad=6.156e-12 pd=1.404e-05 as=3.078e-12 ps=7.02e-06
+Mdut_364 0 b dut_n209 0 CMOSN w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_365 0 dut_n125 dut_n173 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=3.078e-12 ps=1.386e-05
+Mdut_366 0 dut_n130 dut_n193 0 CMOSN w=1.8e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_367 0 dut_n144 dut_n131 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-13 ps=4.14e-06
+Mdut_368 vdd dut_n153 dut_n145 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_369 vdd a dut_n146 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_370 b a dut_n132 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=0 ps=0
+Mdut_371 0 a dut_n127 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-13 ps=4.14e-06
+Mdut_372 b dut_n120 dut_n153 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=2.4624e-12 ps=9.72e-06
+Mdut_373 b dut_n146 dut_n132 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=0 ps=0
+Mdut_374 dut_n190 dut_n149 dut_n173 0 CMOSN w=7.2e-07 l=1.8e-07 ad=2.4624e-12 pd=9.72e-06 as=0 ps=0
+Mdut_375 0 dut_n153 dut_n145 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-13 ps=4.14e-06
+Mdut_376 dut_n192 dut_n138 dut_n184 0 CMOSN w=1.8e-06 l=1.8e-07 ad=6.156e-12 pd=1.404e-05 as=0 ps=0
+Mdut_377 dut_n147 dut_n140 dut_n128 0 CMOSN w=1.44e-06 l=1.8e-07 ad=4.9248e-12 pd=1.26e-05 as=2.4624e-12 ps=6.3e-06
+Mdut_378 b a dut_n144 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=0 ps=0
+Mdut_379 dut_n180 dut_n138 dut_n150 0 CMOSN w=7.2e-07 l=1.8e-07 ad=2.4624e-12 pd=9.72e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_380 b dut_n176 dut_n144 0 CMOSN w=7.2e-07 l=1.8e-07 ad=1.2312e-12 pd=4.86e-06 as=0 ps=0
+Mdut_381 dut_c4 dut_n143 s4 0 CMOSN w=7.2e-07 l=1.8e-07 ad=4.3092e-12 pd=1.188e-05 as=2.4624e-12 ps=9.72e-06
+Mdut_382 dut_n198 dut_n142 dut_n178 0 CMOSN w=7.2e-07 l=1.8e-07 ad=2.4624e-12 pd=9.72e-06 as=1.2312e-12 ps=4.86e-06
+Mdut_383 dut_n204 b dut_n133 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=4.9248e-12 pd=1.26e-05 as=2.4624e-12 ps=6.3e-06
+Mdut_384 vdd dut_n124 dut_n161 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_385 0 dut_c4 dut_n190 0 CMOSN w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_386 dut_n197 dut_n136 dut_n192 0 CMOSN w=1.8e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_387 dut_n154 dut_n150 dut_n147 0 CMOSN w=1.44e-06 l=1.8e-07 ad=4.9248e-12 pd=1.26e-05 as=0 ps=0
+Mdut_388 dut_n186 dut_n174 s5 0 CMOSN w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=2.4624e-12 ps=9.72e-06
+Mdut_389 vdd dut_n141 dut_n129 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_390 0 dut_n124 dut_n161 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_391 dut_n199 dut_n142 dut_n151 0 CMOSN w=1.44e-06 l=1.8e-07 ad=4.9248e-12 pd=1.26e-05 as=2.4624e-12 ps=6.3e-06
+Mdut_392 0 dut_n141 dut_n180 0 CMOSN w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_393 b a dut_n153 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=2.4624e-12 pd=6.3e-06 as=4.9248e-12 ps=1.26e-05
+Mdut_394 vdd a dut_n204 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_395 vdd dut_n166 dut_n148 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_396 dut_n155 dut_n142 dut_n129 0 CMOSN w=1.08e-06 l=1.8e-07 ad=3.6936e-12 pd=1.116e-05 as=1.8468e-12 ps=5.58e-06
+Mdut_397 0 dut_n177 dut_n198 0 CMOSN w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_398 0 dut_n175 dut_n141 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=6.156e-13 ps=4.14e-06
+Mdut_399 dut_n156 a dut_n153 0 CMOSN w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_400 0 dut_n166 dut_n148 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_401 dut_c4 dut_n152 s4 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=8.6184e-12 pd=3.06e-05 as=0 ps=0
+Mdut_402 dut_n163 dut_n162 dut_n154 0 CMOSN w=1.44e-06 l=1.8e-07 ad=4.9248e-12 pd=1.26e-05 as=0 ps=0
+Mdut_403 0 b dut_n160 0 CMOSN w=3.6e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_404 dut_n203 dut_n138 dut_n199 0 CMOSN w=1.44e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_405 dut_n179 dut_n149 dut_n171 0 CMOSN w=1.08e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_406 dut_n165 dut_n152 s4 0 CMOSN w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_407 dut_n186 dut_n132 s5 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_408 dut_n164 dut_n138 dut_n155 0 CMOSN w=1.08e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_409 vdd dut_n138 dut_n162 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_410 0 dut_n126 dut_n163 0 CMOSN w=1.44e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_411 vdd dut_n138 dut_n126 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_412 vdd dut_n175 dut_n141 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=1.2312e-12 ps=4.86e-06
+Mdut_413 dut_n173 dut_n132 s5 0 CMOSN w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_414 vdd dut_n142 dut_n129 vdd CMOSP w=7.2e-07 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Mdut_415 dut_n156 dut_n120 dut_n153 vdd CMOSP w=1.44e-06 l=1.8e-07 ad=0 pd=0 as=0 ps=0
+Cdut_417 a b 9.88638e-17
+Cdut_418 a 0 1.23175452e-14
+Cdut_419 a dut_n34 1.51223e-17
+Cdut_420 a dut_n36 1.46311e-15
+Cdut_421 a dut_n48 4.25805e-17
+Cdut_422 a dut_n61 7.08147e-17
+Cdut_423 a dut_n68 1.08861e-15
+Cdut_424 a dut_n69 5.58953e-17
+Cdut_425 a dut_n79 1.15282e-15
+Cdut_426 a vdd 1.87227e-15
+Cdut_428 a b 4.48986e-17
+Cdut_429 a b 1.00203e-16
+Cdut_430 a 0 1.78577453e-14
+Cdut_431 a dut_n103 2.78462e-17
+Cdut_432 a dut_n113 1.41259e-17
+Cdut_433 a dut_n34 4.46644e-17
+Cdut_434 a dut_n41 5.75599e-17
+Cdut_435 a dut_n42 7.66633e-16
+Cdut_436 a dut_n50 4.27344e-17
+Cdut_437 a dut_n55 1.50711e-15
+Cdut_438 a dut_n58 4.44303e-17
+Cdut_439 a dut_n61 4.46644e-17
+Cdut_440 a dut_n76 1.49617e-15
+Cdut_441 a dut_n84 6.96156e-17
+Cdut_442 a vdd 1.91723e-15
+Cdut_444 a b 2.97763e-17
+Cdut_445 a b 2.95422e-17
+Cdut_446 a b 1.12553e-16
+Cdut_447 a 0 1.30106143e-14
+Cdut_448 a dut_n104 2.82518e-17
+Cdut_449 a dut_n34 3.00104e-17
+Cdut_450 a dut_n41 3.00104e-17
+Cdut_451 a dut_n43 1.09162e-15
+Cdut_452 a dut_n45 3.00104e-17
+Cdut_453 a dut_n50 3.00104e-17
+Cdut_454 a dut_n53 5.66575e-17
+Cdut_455 a dut_n58 3.00104e-17
+Cdut_456 a dut_n61 3.00104e-17
+Cdut_457 a dut_n77 2.78462e-17
+Cdut_458 a dut_n85 1.50502e-15
+Cdut_459 a dut_n86 2.78462e-17
+Cdut_460 a dut_n96 1.46784e-15
+Cdut_461 a dut_n97 2.82518e-17
+Cdut_462 a vdd 1.80183e-15
+Cdut_463 a b 1.9932282e-15
+Cdut_464 a b 2.93081e-17
+Cdut_465 a b 2.95422e-17
+Cdut_466 a b 9.86297e-17
+Cdut_467 a 0 1.04127664e-14
+Cdut_468 a dut_n29 1.20553e-15
+Cdut_469 a dut_n30 1.51223e-17
+Cdut_470 a dut_n34 3.00104e-17
+Cdut_471 a dut_n41 3.00104e-17
+Cdut_472 a dut_n44 4.25805e-17
+Cdut_473 a dut_n45 3.00104e-17
+Cdut_474 a dut_n47 3.00104e-17
+Cdut_475 a dut_n50 3.00104e-17
+Cdut_476 a dut_n53 3.00104e-17
+Cdut_477 a dut_n58 3.00104e-17
+Cdut_478 a dut_n61 3.00104e-17
+Cdut_479 a dut_n62 7.08147e-17
+Cdut_480 a dut_n65 5.58953e-17
+Cdut_481 a dut_n66 8.31028e-16
+Cdut_482 a dut_n78 8.95239e-16
+Cdut_483 a dut_n86 3.00104e-17
+Cdut_484 a vdd 1.88669e-15
+Cdut_486 a b 9.88638e-17
+Cdut_487 a dut_c4 1.4654e-17
+Cdut_488 a 0 1.43064194e-14
+Cdut_489 a dut_n125 1.51223e-17
+Cdut_490 a dut_n127 1.46311e-15
+Cdut_491 a dut_n139 4.25805e-17
+Cdut_492 a dut_n152 7.08147e-17
+Cdut_493 a dut_n159 1.08861e-15
+Cdut_494 a dut_n160 5.58953e-17
+Cdut_495 a dut_n170 1.15282e-15
+Cdut_496 a vdd 1.8866899e-15
+Cdut_498 a b 4.48986e-17
+Cdut_499 a b 1.00203e-16
+Cdut_500 a dut_c4 1.44199e-17
+Cdut_501 a 0 1.898523715e-14
+Cdut_502 a dut_n125 4.46644e-17
+Cdut_503 a dut_n132 5.75599e-17
+Cdut_504 a dut_n133 7.66633e-16
+Cdut_505 a dut_n141 4.27344e-17
+Cdut_506 a dut_n146 1.50711e-15
+Cdut_507 a dut_n149 4.44303e-17
+Cdut_508 a dut_n152 4.46644e-17
+Cdut_509 a dut_n167 1.49617e-15
+Cdut_510 a dut_n175 6.96156e-17
+Cdut_511 a dut_n194 2.78462e-17
+Cdut_512 a dut_n204 1.41259e-17
+Cdut_513 a vdd 1.9314158e-15
+Cdut_515 a b 2.97763e-17
+Cdut_516 a b 2.95422e-17
+Cdut_517 a b 1.12553e-16
+Cdut_518 a dut_c4 1.44199e-17
+Cdut_519 a 0 1.414772615e-14
+Cdut_520 a dut_n125 3.00104e-17
+Cdut_521 a dut_n132 3.00104e-17
+Cdut_522 a dut_n134 1.09162e-15
+Cdut_523 a dut_n136 3.00104e-17
+Cdut_524 a dut_n141 3.00104e-17
+Cdut_525 a dut_n144 5.66575e-17
+Cdut_526 a dut_n149 3.00104e-17
+Cdut_527 a dut_n152 3.00104e-17
+Cdut_528 a dut_n168 2.78462e-17
+Cdut_529 a dut_n176 1.50502e-15
+Cdut_530 a dut_n177 2.78462e-17
+Cdut_531 a dut_n187 1.46784e-15
+Cdut_532 a dut_n188 2.82518e-17
+Cdut_533 a dut_n195 2.82518e-17
+Cdut_534 a vdd 1.8160158e-15
+Cdut_535 a b 2.934133e-15
+Cdut_536 a b 2.93081e-17
+Cdut_537 a b 2.95422e-17
+Cdut_538 a b 9.86297e-17
+Cdut_539 a dut_c4 1.44199e-17
+Cdut_540 a 0 1.155949815e-14
+Cdut_541 a dut_n120 1.20553e-15
+Cdut_542 a dut_n121 1.51223e-17
+Cdut_543 a dut_n125 3.00104e-17
+Cdut_544 a dut_n132 3.00104e-17
+Cdut_545 a dut_n135 4.25805e-17
+Cdut_546 a dut_n136 3.00104e-17
+Cdut_547 a dut_n138 3.00104e-17
+Cdut_548 a dut_n141 3.00104e-17
+Cdut_549 a dut_n144 3.00104e-17
+Cdut_550 a dut_n149 3.00104e-17
+Cdut_551 a dut_n152 3.00104e-17
+Cdut_552 a dut_n153 7.08147e-17
+Cdut_553 a dut_n156 5.58953e-17
+Cdut_554 a dut_n157 8.31028e-16
+Cdut_555 a dut_n169 8.95239e-16
+Cdut_556 a dut_n177 3.00104e-17
+Cdut_557 a vdd 1.9008758e-15
+Cdut_559 b 0 1.50279164e-14
+Cdut_560 b dut_n118 2.86574e-17
+Cdut_561 b dut_n34 1.51223e-17
+Cdut_562 b dut_n36 5.65036e-17
+Cdut_563 b dut_n48 4.2986e-17
+Cdut_564 b dut_n58 1.18678e-15
+Cdut_565 b dut_n61 1.44562e-15
+Cdut_566 b dut_n68 1.39231e-17
+Cdut_567 b dut_n69 1.46468e-15
+Cdut_568 b dut_n79 1.22457e-15
+Cdut_569 b vdd 2.07095e-16
+Cdut_571 b 0 1.7971045e-14
+Cdut_572 b dut_n103 2.82518e-17
+Cdut_573 b dut_n113 1.43287e-17
+Cdut_574 b dut_n34 4.48986e-17
+Cdut_575 b dut_n41 5.75599e-17
+Cdut_576 b dut_n42 2.86574e-17
+Cdut_577 b dut_n45 8.14517e-16
+Cdut_578 b dut_n50 4.31399e-17
+Cdut_579 b dut_n55 1.07664e-15
+Cdut_580 b dut_n58 4.46644e-17
+Cdut_581 b dut_n61 4.48986e-17
+Cdut_582 b dut_n76 1.65529e-15
+Cdut_583 b dut_n84 7.06295e-17
+Cdut_584 b vdd 2.79703e-16
+Cdut_586 b 0 1.5110979e-14
+Cdut_587 b dut_n104 4.23777e-17
+Cdut_588 b dut_n34 3.00104e-17
+Cdut_589 b dut_n41 3.00104e-17
+Cdut_590 b dut_n43 2.82518e-17
+Cdut_591 b dut_n45 3.00104e-17
+Cdut_592 b dut_n50 3.00104e-17
+Cdut_593 b dut_n53 1.41356e-15
+Cdut_594 b dut_n58 3.00104e-17
+Cdut_595 b dut_n61 3.00104e-17
+Cdut_596 b dut_n77 9.25043e-16
+Cdut_597 b dut_n85 5.56925e-17
+Cdut_598 b dut_n86 2.82518e-17
+Cdut_599 b dut_n96 1.43566e-15
+Cdut_600 b dut_n97 2.82518e-17
+Cdut_601 b vdd 1.79096e-15
+Cdut_602 b cin 1.701448e-15
+Cdut_603 b 0 1.4313343e-14
+Cdut_604 b dut_n114 2.86574e-17
+Cdut_605 b dut_n29 5.65036e-17
+Cdut_606 b dut_n30 1.51223e-17
+Cdut_607 b dut_n34 3.02445e-17
+Cdut_608 b dut_n41 3.02445e-17
+Cdut_609 b dut_n44 4.2986e-17
+Cdut_610 b dut_n45 3.02445e-17
+Cdut_611 b dut_n47 3.02445e-17
+Cdut_612 b dut_n50 3.02445e-17
+Cdut_613 b dut_n51 9.292e-16
+Cdut_614 b dut_n53 3.02445e-17
+Cdut_615 b dut_n58 3.02445e-17
+Cdut_616 b dut_n61 3.02445e-17
+Cdut_617 b dut_n62 1.18804e-15
+Cdut_618 b dut_n65 1.2071e-15
+Cdut_619 b dut_n66 1.39231e-17
+Cdut_620 b dut_n78 9.66991e-16
+Cdut_621 b dut_n86 3.02445e-17
+Cdut_622 b vdd 2.07095e-16
+Cdut_624 b dut_c4 1.44199e-17
+Cdut_625 b 0 1.618426815e-14
+Cdut_626 b dut_n125 1.51223e-17
+Cdut_627 b dut_n127 5.65036e-17
+Cdut_628 b dut_n139 4.2986e-17
+Cdut_629 b dut_n149 1.18678e-15
+Cdut_630 b dut_n152 1.44562e-15
+Cdut_631 b dut_n159 1.39231e-17
+Cdut_632 b dut_n160 1.46468e-15
+Cdut_633 b dut_n170 1.22457e-15
+Cdut_634 b dut_n209 2.86574e-17
+Cdut_635 b vdd 2.212808e-16
+Cdut_637 b dut_c4 1.44199e-17
+Cdut_638 b 0 1.913701715e-14
+Cdut_639 b dut_n125 4.48986e-17
+Cdut_640 b dut_n132 5.75599e-17
+Cdut_641 b dut_n133 2.86574e-17
+Cdut_642 b dut_n136 8.14517e-16
+Cdut_643 b dut_n141 4.31399e-17
+Cdut_644 b dut_n146 1.07664e-15
+Cdut_645 b dut_n149 4.46644e-17
+Cdut_646 b dut_n152 4.48986e-17
+Cdut_647 b dut_n167 1.65529e-15
+Cdut_648 b dut_n175 7.06295e-17
+Cdut_649 b dut_n194 2.82518e-17
+Cdut_650 b dut_n204 1.43287e-17
+Cdut_651 b vdd 2.938888e-16
+Cdut_653 b dut_c4 1.44199e-17
+Cdut_654 b 0 1.628657115e-14
+Cdut_655 b dut_n125 3.00104e-17
+Cdut_656 b dut_n132 3.00104e-17
+Cdut_657 b dut_n134 2.82518e-17
+Cdut_658 b dut_n136 3.00104e-17
+Cdut_659 b dut_n141 3.00104e-17
+Cdut_660 b dut_n144 1.41356e-15
+Cdut_661 b dut_n149 3.00104e-17
+Cdut_662 b dut_n152 3.00104e-17
+Cdut_663 b dut_n168 9.25043e-16
+Cdut_664 b dut_n176 5.56925e-17
+Cdut_665 b dut_n177 2.82518e-17
+Cdut_666 b dut_n187 1.43566e-15
+Cdut_667 b dut_n188 2.82518e-17
+Cdut_668 b dut_n195 4.23777e-17
+Cdut_669 b vdd 1.8051458e-15
+Cdut_670 b dut_c4 1.725525e-15
+Cdut_671 b 0 1.574695225e-14
+Cdut_672 b dut_n120 5.65036e-17
+Cdut_673 b dut_n121 1.51223e-17
+Cdut_674 b dut_n125 3.02445e-17
+Cdut_675 b dut_n132 3.02445e-17
+Cdut_676 b dut_n135 4.2986e-17
+Cdut_677 b dut_n136 3.02445e-17
+Cdut_678 b dut_n138 3.02445e-17
+Cdut_679 b dut_n141 3.02445e-17
+Cdut_680 b dut_n142 9.292e-16
+Cdut_681 b dut_n144 3.02445e-17
+Cdut_682 b dut_n149 3.02445e-17
+Cdut_683 b dut_n152 3.02445e-17
+Cdut_684 b dut_n153 1.18804e-15
+Cdut_685 b dut_n156 1.2071e-15
+Cdut_686 b dut_n157 1.39231e-17
+Cdut_687 b dut_n169 9.66991e-16
+Cdut_688 b dut_n177 3.02445e-17
+Cdut_689 b dut_n205 2.86574e-17
+Cdut_690 b s4 8.57214e-16
+Cdut_691 b vdd 2.215149e-16
+Cdut_692 dut_c4 cin 2.97763e-17
+Cdut_693 dut_c4 cout 2.97763e-17
+Cdut_694 dut_c4 0 4.40041008e-14
+Cdut_695 dut_c4 dut_n109 7.9246e-16
+Cdut_696 dut_c4 dut_n122 5.88503e-17
+Cdut_697 dut_c4 dut_n123 2.84546e-17
+Cdut_698 dut_c4 dut_n124 5.95526e-17
+Cdut_699 dut_c4 dut_n125 7.3213e-17
+Cdut_700 dut_c4 dut_n126 4.33427e-17
+Cdut_701 dut_c4 dut_n129 1.48881e-17
+Cdut_702 dut_c4 dut_n130 2.9014e-17
+Cdut_703 dut_c4 dut_n132 8.9563e-17
+Cdut_704 dut_c4 dut_n136 8.64338e-17
+Cdut_705 dut_c4 dut_n138 7.25107e-17
+Cdut_706 dut_c4 dut_n140 4.34939e-17
+Cdut_707 dut_c4 dut_n141 4.46644e-17
+Cdut_708 dut_c4 dut_n142 5.81194e-17
+Cdut_709 dut_c4 dut_n143 2.39536e-16
+Cdut_710 dut_c4 dut_n144 8.9563e-17
+Cdut_711 dut_c4 dut_n149 5.13297e-15
+Cdut_712 dut_c4 dut_n150 1.4654e-17
+Cdut_713 dut_c4 dut_n151 1.48881e-17
+Cdut_714 dut_c4 dut_n152 1.04423e-16
+Cdut_715 dut_c4 dut_n153 8.9563e-17
+Cdut_716 dut_c4 dut_n158 1.39231e-17
+Cdut_717 dut_c4 dut_n162 1.48881e-17
+Cdut_718 dut_c4 dut_n165 9.2152e-16
+Cdut_719 dut_c4 dut_n166 4.46644e-17
+Cdut_720 dut_c4 dut_n171 7.77173e-16
+Cdut_721 dut_c4 dut_n173 1.05657e-15
+Cdut_722 dut_c4 dut_n177 4.46644e-17
+Cdut_723 dut_c4 dut_n178 1.4654e-17
+Cdut_724 dut_c4 dut_n179 2.86574e-17
+Cdut_725 dut_c4 dut_n181 7.34243e-16
+Cdut_726 dut_c4 dut_n183 2.82518e-17
+Cdut_727 dut_c4 dut_n184 6.34073e-16
+Cdut_728 dut_c4 dut_n189 2.88399e-17
+Cdut_729 dut_c4 dut_n190 2.86574e-17
+Cdut_730 dut_c4 dut_n191 2.86574e-17
+Cdut_731 dut_c4 dut_n192 2.82518e-17
+Cdut_732 dut_c4 dut_n196 1.48881e-17
+Cdut_733 dut_c4 dut_n197 2.82518e-17
+Cdut_734 dut_c4 dut_n200 2.86574e-17
+Cdut_735 dut_c4 dut_n31 1.30203e-15
+Cdut_736 dut_c4 dut_n33 3.00104e-17
+Cdut_737 dut_c4 dut_n38 5.12173e-16
+Cdut_738 dut_c4 dut_n39 4.39022e-17
+Cdut_739 dut_c4 dut_n41 3.02445e-17
+Cdut_740 dut_c4 dut_n53 3.02445e-17
+Cdut_741 dut_c4 dut_n60 4.39022e-17
+Cdut_742 dut_c4 dut_n61 3.02445e-17
+Cdut_743 dut_c4 dut_n62 3.02445e-17
+Cdut_744 dut_c4 dut_n75 2.95422e-17
+Cdut_745 dut_c4 dut_n82 3.00104e-17
+Cdut_746 dut_c4 dut_n87 2.95422e-17
+Cdut_747 dut_c4 s0 1.48881e-17
+Cdut_748 dut_c4 s1 1.48881e-17
+Cdut_749 dut_c4 s2 1.48881e-17
+Cdut_750 dut_c4 s3 1.89548e-16
+Cdut_751 dut_c4 s4 5.06088e-16
+Cdut_752 dut_c4 vdd 2.069335e-15
+Cdut_753 cin 0 2.845731925e-14
+Cdut_754 cin dut_n100 2.86574e-17
+Cdut_755 cin dut_n101 2.82518e-17
+Cdut_756 cin dut_n105 1.48881e-17
+Cdut_757 cin dut_n106 2.82518e-17
+Cdut_758 cin dut_n109 2.86574e-17
+Cdut_759 cin dut_n31 5.88503e-17
+Cdut_760 cin dut_n32 2.84546e-17
+Cdut_761 cin dut_n33 5.95526e-17
+Cdut_762 cin dut_n34 7.3213e-17
+Cdut_763 cin dut_n35 4.33427e-17
+Cdut_764 cin dut_n38 1.48881e-17
+Cdut_765 cin dut_n39 2.9014e-17
+Cdut_766 cin dut_n41 8.9563e-17
+Cdut_767 cin dut_n45 8.64338e-17
+Cdut_768 cin dut_n47 7.25107e-17
+Cdut_769 cin dut_n49 4.34939e-17
+Cdut_770 cin dut_n50 4.46644e-17
+Cdut_771 cin dut_n51 5.81194e-17
+Cdut_772 cin dut_n52 2.39536e-16
+Cdut_773 cin dut_n53 8.9563e-17
+Cdut_774 cin dut_n58 5.13297e-15
+Cdut_775 cin dut_n59 1.4654e-17
+Cdut_776 cin dut_n60 1.48881e-17
+Cdut_777 cin dut_n61 1.04423e-16
+Cdut_778 cin dut_n62 8.9563e-17
+Cdut_779 cin dut_n67 1.39231e-17
+Cdut_780 cin dut_n71 1.48881e-17
+Cdut_781 cin dut_n74 9.2152e-16
+Cdut_782 cin dut_n75 4.46644e-17
+Cdut_783 cin dut_n80 7.77173e-16
+Cdut_784 cin dut_n82 1.05657e-15
+Cdut_785 cin dut_n86 4.46644e-17
+Cdut_786 cin dut_n87 1.4654e-17
+Cdut_787 cin dut_n88 2.86574e-17
+Cdut_788 cin dut_n90 7.34243e-16
+Cdut_789 cin dut_n92 2.82518e-17
+Cdut_790 cin dut_n93 6.34073e-16
+Cdut_791 cin dut_n98 2.88399e-17
+Cdut_792 cin dut_n99 2.86574e-17
+Cdut_793 cin s0 5.07717e-16
+Cdut_794 cin vdd 3.42079e-16
+Cdut_795 cout 0 1.637912355e-14
+Cdut_796 cout dut_n122 1.30203e-15
+Cdut_797 cout dut_n124 3.00104e-17
+Cdut_798 cout dut_n129 5.12173e-16
+Cdut_799 cout dut_n130 4.39022e-17
+Cdut_800 cout dut_n132 3.02445e-17
+Cdut_801 cout dut_n144 3.02445e-17
+Cdut_802 cout dut_n151 4.39022e-17
+Cdut_803 cout dut_n152 3.02445e-17
+Cdut_804 cout dut_n153 3.02445e-17
+Cdut_805 cout dut_n166 2.95422e-17
+Cdut_806 cout dut_n173 3.00104e-17
+Cdut_807 cout dut_n178 2.95422e-17
+Cdut_808 cout dut_n200 7.9246e-16
+Cdut_809 cout s4 1.48881e-17
+Cdut_810 cout s5 1.48881e-17
+Cdut_811 cout s6 1.48881e-17
+Cdut_812 cout s7 1.178159e-15
+Cdut_813 cout vdd 9.29973e-16
+Cdut_814 0 dut_n100 4.0311085e-15
+Cdut_815 0 dut_n101 4.556741e-15
+Cdut_816 0 dut_n102 4.4089971e-15
+Cdut_817 0 dut_n103 4.1243703e-15
+Cdut_818 0 dut_n104 9.128737e-15
+Cdut_819 0 dut_n105 1.1493407e-14
+Cdut_820 0 dut_n106 4.2316071e-15
+Cdut_821 0 dut_n107 5.4695614e-15
+Cdut_822 0 dut_n108 4.576273e-15
+Cdut_823 0 dut_n109 4.5503671e-15
+Cdut_824 0 dut_n110 4.80143e-15
+Cdut_825 0 dut_n111 4.75568e-15
+Cdut_826 0 dut_n112 4.9217285e-15
+Cdut_827 0 dut_n113 4.86844e-15
+Cdut_828 0 dut_n114 4.6310914e-15
+Cdut_829 0 dut_n115 5.5938014e-15
+Cdut_830 0 dut_n116 5.49293e-15
+Cdut_831 0 dut_n117 5.43067e-15
+Cdut_832 0 dut_n118 4.9112414e-15
+Cdut_833 0 dut_n119 5.5244785e-15
+Cdut_834 0 dut_n120 3.129508e-15
+Cdut_835 0 dut_n121 3.7373746e-15
+Cdut_836 0 dut_n122 8.615e-15
+Cdut_837 0 dut_n123 4.163137e-15
+Cdut_838 0 dut_n124 8.884357e-15
+Cdut_839 0 dut_n125 2.3722357e-14
+Cdut_840 0 dut_n126 6.502376e-15
+Cdut_841 0 dut_n127 3.411798e-15
+Cdut_842 0 dut_n128 1.0668841e-14
+Cdut_843 0 dut_n129 9.5637974e-15
+Cdut_844 0 dut_n130 6.31484e-15
+Cdut_845 0 dut_n131 2.529911e-15
+Cdut_846 0 dut_n132 1.4578851e-14
+Cdut_847 0 dut_n133 6.7685578e-15
+Cdut_848 0 dut_n134 3.4839886e-15
+Cdut_849 0 dut_n135 7.2964113e-15
+Cdut_850 0 dut_n136 2.8361419e-14
+Cdut_851 0 dut_n137 8.9313039e-15
+Cdut_852 0 dut_n138 2.903337e-14
+Cdut_853 0 dut_n139 7.7082313e-15
+Cdut_854 0 dut_n140 9.931453e-15
+Cdut_855 0 dut_n141 1.8144563e-14
+Cdut_856 0 dut_n142 1.9300103e-14
+Cdut_857 0 dut_n143 6.5410989e-15
+Cdut_858 0 dut_n144 1.6035512e-14
+Cdut_859 0 dut_n145 5.0629533e-15
+Cdut_860 0 dut_n146 6.7396806e-15
+Cdut_861 0 dut_n147 2.120327e-15
+Cdut_862 0 dut_n148 5.811102e-15
+Cdut_863 0 dut_n149 2.0268447e-14
+Cdut_864 0 dut_n150 9.55336e-15
+Cdut_865 0 dut_n151 1.1304865e-14
+Cdut_866 0 dut_n152 2.051204e-14
+Cdut_867 0 dut_n153 1.733639e-14
+Cdut_868 0 dut_n154 2.6241685e-15
+Cdut_869 0 dut_n155 2.673365e-15
+Cdut_870 0 dut_n156 6.03368e-15
+Cdut_871 0 dut_n157 3.415641e-15
+Cdut_872 0 dut_n158 4.412374e-15
+Cdut_873 0 dut_n159 3.87913e-15
+Cdut_874 0 dut_n160 6.49717e-15
+Cdut_875 0 dut_n161 4.761265e-15
+Cdut_876 0 dut_n162 1.2870341e-14
+Cdut_877 0 dut_n163 3.2191885e-15
+Cdut_878 0 dut_n164 3.1779044e-15
+Cdut_879 0 dut_n165 8.4520384e-15
+Cdut_880 0 dut_n166 1.3434261e-14
+Cdut_881 0 dut_n167 8.7122704e-15
+Cdut_882 0 dut_n168 3.612197e-15
+Cdut_883 0 dut_n169 7.47572e-15
+Cdut_884 0 dut_n170 7.68163e-15
+Cdut_885 0 dut_n171 3.574405e-15
+Cdut_886 0 dut_n172 3.296305e-15
+Cdut_887 0 dut_n173 1.5935693e-14
+Cdut_888 0 dut_n174 6.5869286e-15
+Cdut_889 0 dut_n175 8.492706e-15
+Cdut_890 0 dut_n176 6.3888386e-15
+Cdut_891 0 dut_n177 1.81514e-14
+Cdut_892 0 dut_n178 1.3395268e-14
+Cdut_893 0 dut_n179 4.253094e-15
+Cdut_894 0 dut_n180 3.4119458e-15
+Cdut_895 0 dut_n181 3.775574e-15
+Cdut_896 0 dut_n182 3.7607471e-15
+Cdut_897 0 dut_n183 4.456423e-15
+Cdut_898 0 dut_n184 3.875902e-15
+Cdut_899 0 dut_n185 4.0867071e-15
+Cdut_900 0 dut_n186 7.2980344e-15
+Cdut_901 0 dut_n187 7.4136157e-15
+Cdut_902 0 dut_n188 3.7744174e-15
+Cdut_903 0 dut_n189 9.042726e-15
+Cdut_904 0 dut_n190 4.1818158e-15
+Cdut_905 0 dut_n191 4.0311085e-15
+Cdut_906 0 dut_n192 4.556741e-15
+Cdut_907 0 dut_n193 4.4089971e-15
+Cdut_908 0 dut_n194 4.1243703e-15
+Cdut_909 0 dut_n195 9.128737e-15
+Cdut_910 0 dut_n196 1.1493407e-14
+Cdut_911 0 dut_n197 4.2316071e-15
+Cdut_912 0 dut_n198 5.4695614e-15
+Cdut_913 0 dut_n199 4.576273e-15
+Cdut_914 0 dut_n200 4.5503671e-15
+Cdut_915 0 dut_n201 4.80143e-15
+Cdut_916 0 dut_n202 4.75568e-15
+Cdut_917 0 dut_n203 4.9217285e-15
+Cdut_918 0 dut_n204 4.86844e-15
+Cdut_919 0 dut_n205 4.6310914e-15
+Cdut_920 0 dut_n206 5.5938014e-15
+Cdut_921 0 dut_n207 5.49293e-15
+Cdut_922 0 dut_n208 5.43067e-15
+Cdut_923 0 dut_n209 4.9112414e-15
+Cdut_924 0 dut_n210 5.5244785e-15
+Cdut_925 0 dut_n29 3.129508e-15
+Cdut_926 0 dut_n30 3.7373746e-15
+Cdut_927 0 dut_n31 8.615e-15
+Cdut_928 0 dut_n32 4.163137e-15
+Cdut_929 0 dut_n33 8.884357e-15
+Cdut_930 0 dut_n34 2.3722357e-14
+Cdut_931 0 dut_n35 6.502376e-15
+Cdut_932 0 dut_n36 3.411798e-15
+Cdut_933 0 dut_n37 1.0668841e-14
+Cdut_934 0 dut_n38 9.5637974e-15
+Cdut_935 0 dut_n39 6.31484e-15
+Cdut_936 0 dut_n40 2.529911e-15
+Cdut_937 0 dut_n41 1.4578851e-14
+Cdut_938 0 dut_n42 6.7685578e-15
+Cdut_939 0 dut_n43 3.4839886e-15
+Cdut_940 0 dut_n44 7.2964113e-15
+Cdut_941 0 dut_n45 2.8361419e-14
+Cdut_942 0 dut_n46 8.9313039e-15
+Cdut_943 0 dut_n47 2.903337e-14
+Cdut_944 0 dut_n48 7.7082313e-15
+Cdut_945 0 dut_n49 9.931453e-15
+Cdut_946 0 dut_n50 1.8144563e-14
+Cdut_947 0 dut_n51 1.9300103e-14
+Cdut_948 0 dut_n52 6.5410989e-15
+Cdut_949 0 dut_n53 1.6035512e-14
+Cdut_950 0 dut_n54 5.0629533e-15
+Cdut_951 0 dut_n55 6.7396806e-15
+Cdut_952 0 dut_n56 2.120327e-15
+Cdut_953 0 dut_n57 5.811102e-15
+Cdut_954 0 dut_n58 2.0268447e-14
+Cdut_955 0 dut_n59 9.55336e-15
+Cdut_956 0 dut_n60 1.1304865e-14
+Cdut_957 0 dut_n61 2.051204e-14
+Cdut_958 0 dut_n62 1.733639e-14
+Cdut_959 0 dut_n63 2.6241685e-15
+Cdut_960 0 dut_n64 2.673365e-15
+Cdut_961 0 dut_n65 6.03368e-15
+Cdut_962 0 dut_n66 3.415641e-15
+Cdut_963 0 dut_n67 4.412374e-15
+Cdut_964 0 dut_n68 3.87913e-15
+Cdut_965 0 dut_n69 6.49717e-15
+Cdut_966 0 dut_n70 4.761265e-15
+Cdut_967 0 dut_n71 1.2870341e-14
+Cdut_968 0 dut_n72 3.2191885e-15
+Cdut_969 0 dut_n73 3.1779044e-15
+Cdut_970 0 dut_n74 8.4520384e-15
+Cdut_971 0 dut_n75 1.3434261e-14
+Cdut_972 0 dut_n76 8.7122704e-15
+Cdut_973 0 dut_n77 3.612197e-15
+Cdut_974 0 dut_n78 7.47572e-15
+Cdut_975 0 dut_n79 7.68163e-15
+Cdut_976 0 dut_n80 3.574405e-15
+Cdut_977 0 dut_n81 3.296305e-15
+Cdut_978 0 dut_n82 1.5935693e-14
+Cdut_979 0 dut_n83 6.5869286e-15
+Cdut_980 0 dut_n84 8.492706e-15
+Cdut_981 0 dut_n85 6.3888386e-15
+Cdut_982 0 dut_n86 1.81514e-14
+Cdut_983 0 dut_n87 1.3395268e-14
+Cdut_984 0 dut_n88 4.253094e-15
+Cdut_985 0 dut_n89 3.4119458e-15
+Cdut_986 0 dut_n90 3.775574e-15
+Cdut_987 0 dut_n91 3.7607471e-15
+Cdut_988 0 dut_n92 4.456423e-15
+Cdut_989 0 dut_n93 3.875902e-15
+Cdut_990 0 dut_n94 4.0867071e-15
+Cdut_991 0 dut_n95 7.2980344e-15
+Cdut_992 0 dut_n96 7.4136157e-15
+Cdut_993 0 dut_n97 3.7744174e-15
+Cdut_994 0 dut_n98 9.042726e-15
+Cdut_995 0 dut_n99 4.1818158e-15
+Cdut_996 0 s0 3.66573135e-15
+Cdut_997 0 s1 1.018116555e-14
+Cdut_998 0 s2 6.94616755e-15
+Cdut_999 0 s3 3.77530335e-15
+Cdut_1000 0 s4 4.79500335e-15
+Cdut_1001 0 s5 1.124237345e-14
+Cdut_1002 0 s6 8.00737545e-15
+Cdut_1003 0 s7 4.50894925e-15
+Cdut_1004 0 vdd 7.605864245e-13
+Cdut_1005 dut_n100 dut_n35 2.86574e-17
+Cdut_1006 dut_n100 dut_n37 8.2108e-16
+Cdut_1007 dut_n100 dut_n92 7.5907e-16
+Cdut_1008 dut_n100 vdd 2.86574e-17
+Cdut_1009 dut_n101 dut_n106 6.589e-16
+Cdut_1010 dut_n101 dut_n45 2.82518e-17
+Cdut_1011 dut_n101 dut_n58 2.78462e-17
+Cdut_1012 dut_n101 vdd 2.86574e-17
+Cdut_1013 dut_n102 dut_n39 2.86574e-17
+Cdut_1014 dut_n102 dut_n52 6.0166e-16
+Cdut_1015 dut_n102 dut_n94 5.3965e-16
+Cdut_1016 dut_n102 vdd 2.86574e-17
+Cdut_1017 dut_n103 dut_n50 1.25992e-15
+Cdut_1018 dut_n103 dut_n84 1.29791e-15
+Cdut_1019 dut_n103 vdd 2.82518e-17
+Cdut_1020 dut_n104 dut_n47 1.4603e-15
+Cdut_1021 dut_n104 dut_n97 1.19375e-15
+Cdut_1022 dut_n104 vdd 8.93444e-17
+Cdut_1023 dut_n105 dut_n110 1.17826e-15
+Cdut_1024 dut_n105 dut_n115 3.9241e-18
+Cdut_1025 dut_n105 dut_n32 2.86574e-17
+Cdut_1026 dut_n105 dut_n34 4.2986e-17
+Cdut_1027 dut_n105 dut_n45 1.25132e-15
+Cdut_1028 dut_n105 dut_n46 2.9014e-17
+Cdut_1029 dut_n105 dut_n58 1.4654e-17
+Cdut_1030 dut_n105 dut_n98 1.1772e-15
+Cdut_1031 dut_n105 dut_n99 9.928e-16
+Cdut_1032 dut_n105 vdd 9.99125e-17
+Cdut_1033 dut_n106 dut_n109 7.2091e-16
+Cdut_1034 dut_n106 dut_n58 2.82518e-17
+Cdut_1035 dut_n106 vdd 2.86574e-17
+Cdut_1036 dut_n107 dut_n38 8.974e-16
+Cdut_1037 dut_n107 dut_n51 2.82518e-17
+Cdut_1038 dut_n107 dut_n86 9.34583e-16
+Cdut_1039 dut_n107 dut_n87 3.9241e-18
+Cdut_1040 dut_n107 vdd 2.86574e-17
+Cdut_1041 dut_n108 dut_n112 8.497e-16
+Cdut_1042 dut_n108 dut_n34 8.86883e-16
+Cdut_1043 dut_n108 dut_n45 2.82518e-17
+Cdut_1044 dut_n108 dut_n47 2.82518e-17
+Cdut_1045 dut_n108 dut_n60 3.9241e-18
+Cdut_1046 dut_n109 vdd 2.86574e-17
+Cdut_1047 dut_n110 dut_n116 1.14067e-15
+Cdut_1048 dut_n110 dut_n32 2.86574e-17
+Cdut_1049 dut_n110 dut_n46 3.9241e-18
+Cdut_1050 dut_n111 dut_n117 1.08343e-15
+Cdut_1051 dut_n111 dut_n34 1.12061e-15
+Cdut_1052 dut_n111 dut_n45 2.82518e-17
+Cdut_1053 dut_n111 dut_n71 3.9241e-18
+Cdut_1054 dut_n112 dut_n119 9.1171e-16
+Cdut_1055 dut_n112 dut_n34 2.82518e-17
+Cdut_1056 dut_n112 dut_n45 2.82518e-17
+Cdut_1057 dut_n113 dut_n42 1.54096e-15
+Cdut_1058 dut_n113 dut_n50 1.3974e-15
+Cdut_1059 dut_n113 vdd 4.80857e-17
+Cdut_1060 dut_n114 dut_n44 1.31652e-15
+Cdut_1061 dut_n115 dut_n34 2.86574e-17
+Cdut_1062 dut_n115 dut_n45 1.21063e-15
+Cdut_1063 dut_n116 dut_n32 2.86574e-17
+Cdut_1064 dut_n117 dut_n34 2.86574e-17
+Cdut_1065 dut_n118 dut_n48 1.5741e-15
+Cdut_1066 dut_n119 dut_n34 2.86574e-17
+Cdut_1067 dut_n120 dut_n138 3.9241e-18
+Cdut_1068 dut_n120 dut_n153 5.65036e-17
+Cdut_1069 dut_n120 dut_n156 4.23777e-17
+Cdut_1070 dut_n120 vdd 1.03576e-16
+Cdut_1071 dut_n121 dut_n122 6.29971e-16
+Cdut_1072 dut_n121 dut_n135 6.87445e-16
+Cdut_1073 dut_n121 dut_n140 1.44199e-17
+Cdut_1074 dut_n121 dut_n141 1.51223e-17
+Cdut_1075 dut_n121 dut_n142 1.4654e-17
+Cdut_1076 dut_n121 dut_n157 3.9241e-18
+Cdut_1077 dut_n121 dut_n177 1.51223e-17
+Cdut_1078 dut_n121 dut_n189 1.44199e-17
+Cdut_1079 dut_n121 vdd 7.75319e-16
+Cdut_1080 dut_n122 dut_n124 3.00104e-17
+Cdut_1081 dut_n122 dut_n125 4.44303e-17
+Cdut_1082 dut_n122 dut_n129 2.87799e-17
+Cdut_1083 dut_n122 dut_n130 4.42414e-16
+Cdut_1084 dut_n122 dut_n136 8.81584e-17
+Cdut_1085 dut_n122 dut_n138 7.39725e-17
+Cdut_1086 dut_n122 dut_n140 6.487e-16
+Cdut_1087 dut_n122 dut_n141 2.95422e-17
+Cdut_1088 dut_n122 dut_n142 4.46644e-17
+Cdut_1089 dut_n122 dut_n149 5.8148e-17
+Cdut_1090 dut_n122 dut_n151 2.85772e-17
+Cdut_1091 dut_n122 dut_n158 3.9241e-18
+Cdut_1092 dut_n122 dut_n166 2.95422e-17
+Cdut_1093 dut_n122 dut_n172 3.66137e-16
+Cdut_1094 dut_n122 dut_n173 3.00104e-17
+Cdut_1095 dut_n122 dut_n177 1.48881e-17
+Cdut_1096 dut_n122 dut_n178 1.02962e-15
+Cdut_1097 dut_n122 dut_n189 1.48881e-17
+Cdut_1098 dut_n122 vdd 2.06917e-16
+Cdut_1099 dut_n123 dut_n136 7.28897e-16
+Cdut_1100 dut_n123 dut_n137 5.73147e-17
+Cdut_1101 dut_n123 dut_n149 2.84546e-17
+Cdut_1102 dut_n123 dut_n171 2.86574e-17
+Cdut_1103 dut_n123 dut_n179 2.86574e-17
+Cdut_1104 dut_n123 dut_n189 2.86574e-17
+Cdut_1105 dut_n123 dut_n196 2.86574e-17
+Cdut_1106 dut_n123 dut_n201 2.86574e-17
+Cdut_1107 dut_n123 dut_n207 2.86574e-17
+Cdut_1108 dut_n123 vdd 2.23136e-16
+Cdut_1109 dut_n124 dut_n125 2.95422e-17
+Cdut_1110 dut_n124 dut_n131 4.25805e-17
+Cdut_1111 dut_n124 dut_n132 1.51223e-17
+Cdut_1112 dut_n124 dut_n136 5.86162e-17
+Cdut_1113 dut_n124 dut_n137 5.15725e-16
+Cdut_1114 dut_n124 dut_n138 7.39725e-17
+Cdut_1115 dut_n124 dut_n140 2.97763e-17
+Cdut_1116 dut_n124 dut_n141 2.95422e-17
+Cdut_1117 dut_n124 dut_n142 4.46644e-17
+Cdut_1118 dut_n124 dut_n144 4.27344e-17
+Cdut_1119 dut_n124 dut_n149 2.9074e-17
+Cdut_1120 dut_n124 dut_n150 3.14352e-16
+Cdut_1121 dut_n124 dut_n152 2.97763e-17
+Cdut_1122 dut_n124 dut_n161 4.63756e-16
+Cdut_1123 dut_n124 dut_n166 1.48881e-17
+Cdut_1124 dut_n124 dut_n173 1.48881e-17
+Cdut_1125 dut_n124 dut_n177 1.48881e-17
+Cdut_1126 dut_n124 s4 1.51223e-17
+Cdut_1127 dut_n124 s5 1.48881e-17
+Cdut_1128 dut_n124 s6 9.7278e-16
+Cdut_1129 dut_n124 vdd 2.45269e-16
+Cdut_1130 dut_n125 dut_n129 1.48881e-17
+Cdut_1131 dut_n125 dut_n132 4.53668e-17
+Cdut_1132 dut_n125 dut_n136 3.01827e-15
+Cdut_1133 dut_n125 dut_n138 7.33531e-17
+Cdut_1134 dut_n125 dut_n139 9.45025e-16
+Cdut_1135 dut_n125 dut_n140 2.93081e-17
+Cdut_1136 dut_n125 dut_n141 3.02445e-17
+Cdut_1137 dut_n125 dut_n142 5.87903e-17
+Cdut_1138 dut_n125 dut_n144 4.48986e-17
+Cdut_1139 dut_n125 dut_n149 7.34158e-17
+Cdut_1140 dut_n125 dut_n150 1.4654e-17
+Cdut_1141 dut_n125 dut_n151 2.9014e-17
+Cdut_1142 dut_n125 dut_n153 4.48986e-17
+Cdut_1143 dut_n125 dut_n158 1.39231e-17
+Cdut_1144 dut_n125 dut_n159 3.9241e-18
+Cdut_1145 dut_n125 dut_n162 2.9014e-17
+Cdut_1146 dut_n125 dut_n166 1.4654e-17
+Cdut_1147 dut_n125 dut_n173 1.01281e-15
+Cdut_1148 dut_n125 dut_n177 3.00104e-17
+Cdut_1149 dut_n125 dut_n178 1.4654e-17
+Cdut_1150 dut_n125 dut_n189 1.4654e-17
+Cdut_1151 dut_n125 dut_n190 1.03059e-15
+Cdut_1152 dut_n125 dut_n196 4.2986e-17
+Cdut_1153 dut_n125 dut_n199 8.86883e-16
+Cdut_1154 dut_n125 dut_n202 1.12061e-15
+Cdut_1155 dut_n125 dut_n203 2.82518e-17
+Cdut_1156 dut_n125 dut_n206 2.86574e-17
+Cdut_1157 dut_n125 dut_n208 2.86574e-17
+Cdut_1158 dut_n125 dut_n210 2.86574e-17
+Cdut_1159 dut_n125 vdd 3.80602e-16
+Cdut_1160 dut_n126 dut_n128 7.16434e-17
+Cdut_1161 dut_n126 dut_n136 4.31086e-17
+Cdut_1162 dut_n126 dut_n138 7.0059e-16
+Cdut_1163 dut_n126 dut_n140 4.43391e-17
+Cdut_1164 dut_n126 dut_n149 4.31086e-17
+Cdut_1165 dut_n126 dut_n150 4.38709e-17
+Cdut_1166 dut_n126 dut_n162 4.43391e-17
+Cdut_1167 dut_n126 dut_n163 5.0626e-16
+Cdut_1168 dut_n126 dut_n166 5.09237e-16
+Cdut_1169 dut_n126 dut_n181 3.25815e-17
+Cdut_1170 dut_n126 dut_n183 2.86574e-17
+Cdut_1171 dut_n126 dut_n191 2.86574e-17
+Cdut_1172 dut_n126 vdd 2.75773e-16
+Cdut_1173 dut_n127 dut_n152 5.65036e-17
+Cdut_1174 dut_n127 dut_n160 4.23777e-17
+Cdut_1175 dut_n127 vdd 1.03576e-16
+Cdut_1176 dut_n128 dut_n140 1.28057e-15
+Cdut_1177 dut_n128 dut_n147 2.86574e-17
+Cdut_1178 dut_n128 dut_n150 4.33114e-17
+Cdut_1179 dut_n128 dut_n154 2.86574e-17
+Cdut_1180 dut_n128 dut_n162 4.35455e-17
+Cdut_1181 dut_n128 dut_n163 2.86574e-17
+Cdut_1182 dut_n128 dut_n166 2.86574e-17
+Cdut_1183 dut_n128 dut_n191 8.2108e-16
+Cdut_1184 dut_n128 vdd 1.48112e-16
+Cdut_1185 dut_n129 dut_n130 2.85772e-17
+Cdut_1186 dut_n129 dut_n136 2.95422e-17
+Cdut_1187 dut_n129 dut_n138 1.0847e-15
+Cdut_1188 dut_n129 dut_n141 3.53545e-16
+Cdut_1189 dut_n129 dut_n142 4.4105e-17
+Cdut_1190 dut_n129 dut_n149 1.4654e-17
+Cdut_1191 dut_n129 dut_n151 2.85772e-17
+Cdut_1192 dut_n129 dut_n155 3.9241e-18
+Cdut_1193 dut_n129 dut_n172 2.82518e-17
+Cdut_1194 dut_n129 dut_n178 2.9014e-17
+Cdut_1195 dut_n129 dut_n182 2.82518e-17
+Cdut_1196 dut_n129 dut_n198 8.974e-16
+Cdut_1197 dut_n129 vdd 8.46085e-16
+Cdut_1198 dut_n130 dut_n136 2.87799e-17
+Cdut_1199 dut_n130 dut_n138 2.87799e-17
+Cdut_1200 dut_n130 dut_n142 5.73777e-16
+Cdut_1201 dut_n130 dut_n149 2.87799e-17
+Cdut_1202 dut_n130 dut_n151 6.57033e-16
+Cdut_1203 dut_n130 dut_n172 2.82518e-17
+Cdut_1204 dut_n130 dut_n178 2.9014e-17
+Cdut_1205 dut_n130 dut_n182 2.82518e-17
+Cdut_1206 dut_n130 dut_n184 3.9241e-18
+Cdut_1207 dut_n130 dut_n185 2.82518e-17
+Cdut_1208 dut_n130 dut_n193 2.86574e-17
+Cdut_1209 dut_n130 vdd 2.7069e-16
+Cdut_1210 dut_n131 dut_n144 5.61376e-16
+Cdut_1211 dut_n131 dut_n161 5.65036e-17
+Cdut_1212 dut_n131 s6 5.67064e-17
+Cdut_1213 dut_n131 vdd 1.03576e-16
+Cdut_1214 dut_n132 dut_n144 1.51223e-17
+Cdut_1215 dut_n132 dut_n146 1.03106e-15
+Cdut_1216 dut_n132 dut_n149 5.93185e-17
+Cdut_1217 dut_n132 dut_n152 2.97763e-17
+Cdut_1218 dut_n132 dut_n153 1.51223e-17
+Cdut_1219 dut_n132 dut_n166 1.51223e-17
+Cdut_1220 dut_n132 dut_n167 7.6984e-17
+Cdut_1221 dut_n132 dut_n173 4.29685e-17
+Cdut_1222 dut_n132 dut_n174 8.66656e-16
+Cdut_1223 dut_n132 dut_n175 3.9241e-18
+Cdut_1224 dut_n132 dut_n186 7.9668e-16
+Cdut_1225 dut_n132 s4 1.51223e-17
+Cdut_1226 dut_n132 s5 4.19721e-17
+Cdut_1227 dut_n132 vdd 3.4643e-16
+Cdut_1228 dut_n133 dut_n136 2.86574e-17
+Cdut_1229 dut_n133 dut_n204 1.54096e-15
+Cdut_1230 dut_n133 vdd 7.60296e-17
+Cdut_1231 dut_n134 dut_n144 3.9241e-18
+Cdut_1232 dut_n134 dut_n168 2.82518e-17
+Cdut_1233 dut_n134 dut_n177 2.82518e-17
+Cdut_1234 dut_n134 vdd 1.27433e-16
+Cdut_1235 dut_n135 dut_n153 1.18933e-15
+Cdut_1236 dut_n135 dut_n205 1.31652e-15
+Cdut_1237 dut_n135 vdd 7.8907e-16
+Cdut_1238 dut_n136 dut_n138 1.21735e-15
+Cdut_1239 dut_n136 dut_n140 5.8148e-17
+Cdut_1240 dut_n136 dut_n141 4.51327e-17
+Cdut_1241 dut_n136 dut_n142 1.02022e-16
+Cdut_1242 dut_n136 dut_n144 8.93289e-17
+Cdut_1243 dut_n136 dut_n149 2.43067e-15
+Cdut_1244 dut_n136 dut_n150 2.9074e-17
+Cdut_1245 dut_n136 dut_n151 8.41038e-16
+Cdut_1246 dut_n136 dut_n153 8.90948e-17
+Cdut_1247 dut_n136 dut_n162 1.07457e-15
+Cdut_1248 dut_n136 dut_n166 2.9074e-17
+Cdut_1249 dut_n136 dut_n173 8.90948e-17
+Cdut_1250 dut_n136 dut_n176 3.9241e-18
+Cdut_1251 dut_n136 dut_n177 5.95526e-17
+Cdut_1252 dut_n136 dut_n178 2.9074e-17
+Cdut_1253 dut_n136 dut_n181 2.78462e-17
+Cdut_1254 dut_n136 dut_n184 2.78462e-17
+Cdut_1255 dut_n136 dut_n189 2.9074e-17
+Cdut_1256 dut_n136 dut_n192 2.82518e-17
+Cdut_1257 dut_n136 dut_n196 1.25132e-15
+Cdut_1258 dut_n136 dut_n199 2.82518e-17
+Cdut_1259 dut_n136 dut_n202 2.82518e-17
+Cdut_1260 dut_n136 dut_n203 2.82518e-17
+Cdut_1261 dut_n136 dut_n206 1.21063e-15
+Cdut_1262 dut_n136 vdd 3.52738e-15
+Cdut_1263 dut_n137 dut_n179 8.02e-16
+Cdut_1264 dut_n137 dut_n189 1.11715e-15
+Cdut_1265 dut_n137 dut_n196 2.9014e-17
+Cdut_1266 dut_n137 dut_n201 3.9241e-18
+Cdut_1267 dut_n137 vdd 6.51761e-16
+Cdut_1268 dut_n138 dut_n140 2.93081e-17
+Cdut_1269 dut_n138 dut_n141 1.1019e-15
+Cdut_1270 dut_n138 dut_n142 1.01962e-16
+Cdut_1271 dut_n138 dut_n149 7.20425e-17
+Cdut_1272 dut_n138 dut_n150 7.35255e-16
+Cdut_1273 dut_n138 dut_n151 8.52835e-17
+Cdut_1274 dut_n138 dut_n153 7.44407e-17
+Cdut_1275 dut_n138 dut_n162 7.22029e-17
+Cdut_1276 dut_n138 dut_n164 4.76663e-16
+Cdut_1277 dut_n138 dut_n166 4.39621e-17
+Cdut_1278 dut_n138 dut_n173 7.44407e-17
+Cdut_1279 dut_n138 dut_n177 3.02445e-17
+Cdut_1280 dut_n138 dut_n178 4.39621e-17
+Cdut_1281 dut_n138 dut_n180 2.82518e-17
+Cdut_1282 dut_n138 dut_n184 2.78462e-17
+Cdut_1283 dut_n138 dut_n195 1.4603e-15
+Cdut_1284 dut_n138 dut_n199 2.82518e-17
+Cdut_1285 dut_n138 vdd 2.55234e-15
+Cdut_1286 dut_n139 dut_n152 1.44691e-15
+Cdut_1287 dut_n139 dut_n209 1.5741e-15
+Cdut_1288 dut_n139 vdd 1.04665e-15
+Cdut_1289 dut_n140 dut_n141 1.21097e-15
+Cdut_1290 dut_n140 dut_n147 3.23207e-16
+Cdut_1291 dut_n140 dut_n149 4.30257e-17
+Cdut_1292 dut_n140 dut_n150 1.02031e-15
+Cdut_1293 dut_n140 dut_n162 3.00104e-17
+Cdut_1294 dut_n140 dut_n173 3.02445e-17
+Cdut_1295 dut_n140 dut_n177 1.35525e-15
+Cdut_1296 dut_n140 dut_n189 3.03938e-16
+Cdut_1297 dut_n140 vdd 1.18847e-16
+Cdut_1298 dut_n141 dut_n142 5.87903e-17
+Cdut_1299 dut_n141 dut_n144 4.51327e-17
+Cdut_1300 dut_n141 dut_n149 4.44303e-17
+Cdut_1301 dut_n141 dut_n150 2.85772e-17
+Cdut_1302 dut_n141 dut_n153 4.48986e-17
+Cdut_1303 dut_n141 dut_n155 2.82518e-17
+Cdut_1304 dut_n141 dut_n164 2.82518e-17
+Cdut_1305 dut_n141 dut_n166 1.4654e-17
+Cdut_1306 dut_n141 dut_n173 2.97763e-17
+Cdut_1307 dut_n141 dut_n175 2.86574e-17
+Cdut_1308 dut_n141 dut_n177 3.02445e-17
+Cdut_1309 dut_n141 dut_n178 1.4654e-17
+Cdut_1310 dut_n141 dut_n180 7.81943e-16
+Cdut_1311 dut_n141 dut_n189 1.22169e-15
+Cdut_1312 dut_n141 dut_n194 1.25992e-15
+Cdut_1313 dut_n141 dut_n204 1.3974e-15
+Cdut_1314 dut_n141 vdd 1.31265e-15
+Cdut_1315 dut_n142 dut_n149 5.76512e-17
+Cdut_1316 dut_n142 dut_n151 8.57204e-17
+Cdut_1317 dut_n142 dut_n155 4.14653e-16
+Cdut_1318 dut_n142 dut_n164 2.82518e-17
+Cdut_1319 dut_n142 dut_n166 4.39621e-17
+Cdut_1320 dut_n142 dut_n169 2.86574e-17
+Cdut_1321 dut_n142 dut_n173 4.46644e-17
+Cdut_1322 dut_n142 dut_n177 1.27299e-15
+Cdut_1323 dut_n142 dut_n178 9.02549e-16
+Cdut_1324 dut_n142 dut_n189 1.35432e-15
+Cdut_1325 dut_n142 dut_n198 2.82518e-17
+Cdut_1326 dut_n142 vdd 2.45899e-15
+Cdut_1327 dut_n143 dut_n152 8.01589e-16
+Cdut_1328 dut_n143 dut_n165 1.0996e-16
+Cdut_1329 dut_n143 dut_n193 6.0166e-16
+Cdut_1330 dut_n143 s4 3.44411e-16
+Cdut_1331 dut_n143 vdd 7.57302e-17
+Cdut_1332 dut_n144 dut_n149 5.88503e-17
+Cdut_1333 dut_n144 dut_n152 2.97763e-17
+Cdut_1334 dut_n144 dut_n153 1.48881e-17
+Cdut_1335 dut_n144 dut_n161 5.56925e-17
+Cdut_1336 dut_n144 dut_n166 1.48881e-17
+Cdut_1337 dut_n144 dut_n176 5.58953e-17
+Cdut_1338 dut_n144 dut_n187 5.63008e-17
+Cdut_1339 dut_n144 s4 1.51223e-17
+Cdut_1340 dut_n144 s5 1.51223e-17
+Cdut_1341 dut_n144 s6 4.17694e-17
+Cdut_1342 dut_n144 vdd 1.51512e-15
+Cdut_1343 dut_n145 dut_n148 2.53468e-16
+Cdut_1344 dut_n145 dut_n153 7.44349e-16
+Cdut_1345 dut_n145 dut_n166 2.9014e-17
+Cdut_1346 dut_n145 s6 5.44825e-16
+Cdut_1347 dut_n145 s7 2.87171e-16
+Cdut_1348 dut_n145 vdd 7.53246e-17
+Cdut_1349 dut_n146 dut_n149 1.40403e-15
+Cdut_1350 dut_n146 dut_n167 1.09757e-16
+Cdut_1351 dut_n146 vdd 7.51218e-17
+Cdut_1352 dut_n148 dut_n153 7.04623e-16
+Cdut_1353 dut_n148 dut_n166 8.49625e-16
+Cdut_1354 dut_n148 s7 4.29058e-17
+Cdut_1355 dut_n148 vdd 3.36604e-17
+Cdut_1356 dut_n149 dut_n150 1.44199e-17
+Cdut_1357 dut_n149 dut_n151 1.4654e-17
+Cdut_1358 dut_n149 dut_n153 5.88503e-17
+Cdut_1359 dut_n149 dut_n158 8.45541e-16
+Cdut_1360 dut_n149 dut_n162 1.4654e-17
+Cdut_1361 dut_n149 dut_n166 1.44199e-17
+Cdut_1362 dut_n149 dut_n170 2.86574e-17
+Cdut_1363 dut_n149 dut_n171 2.78462e-17
+Cdut_1364 dut_n149 dut_n173 8.61371e-17
+Cdut_1365 dut_n149 dut_n177 4.41962e-17
+Cdut_1366 dut_n149 dut_n178 1.44199e-17
+Cdut_1367 dut_n149 dut_n181 2.78462e-17
+Cdut_1368 dut_n149 dut_n183 2.82518e-17
+Cdut_1369 dut_n149 dut_n184 2.78462e-17
+Cdut_1370 dut_n149 dut_n189 2.86058e-17
+Cdut_1371 dut_n149 dut_n192 2.78462e-17
+Cdut_1372 dut_n149 dut_n196 1.4654e-17
+Cdut_1373 dut_n149 dut_n197 2.82518e-17
+Cdut_1374 dut_n149 vdd 1.53882e-15
+Cdut_1375 dut_n150 dut_n154 3.85217e-16
+Cdut_1376 dut_n150 dut_n162 1.07278e-15
+Cdut_1377 dut_n150 dut_n180 3.9241e-18
+Cdut_1378 dut_n150 vdd 1.13804e-16
+Cdut_1379 dut_n151 dut_n164 4.3948e-16
+Cdut_1380 dut_n151 dut_n172 2.78462e-17
+Cdut_1381 dut_n151 dut_n178 2.88113e-17
+Cdut_1382 dut_n151 dut_n182 2.78462e-17
+Cdut_1383 dut_n151 dut_n185 2.78462e-17
+Cdut_1384 dut_n151 dut_n199 3.9241e-18
+Cdut_1385 dut_n151 vdd 8.43427e-16
+Cdut_1386 dut_n152 dut_n153 2.97763e-17
+Cdut_1387 dut_n152 dut_n160 5.56925e-17
+Cdut_1388 dut_n152 dut_n165 7.62594e-16
+Cdut_1389 dut_n152 dut_n166 2.97763e-17
+Cdut_1390 dut_n152 dut_n173 2.97763e-17
+Cdut_1391 dut_n152 s4 4.33741e-17
+Cdut_1392 dut_n152 vdd 1.40333e-15
+Cdut_1393 dut_n153 dut_n156 5.56925e-17
+Cdut_1394 dut_n153 dut_n166 2.97763e-17
+Cdut_1395 dut_n153 dut_n177 3.02445e-17
+Cdut_1396 dut_n153 s4 1.51223e-17
+Cdut_1397 dut_n153 s5 1.51223e-17
+Cdut_1398 dut_n153 s6 1.51223e-17
+Cdut_1399 dut_n153 s7 4.33741e-17
+Cdut_1400 dut_n153 vdd 1.09928e-15
+Cdut_1401 dut_n154 dut_n162 4.4425e-16
+Cdut_1402 dut_n155 vdd 2.78462e-17
+Cdut_1403 dut_n156 vdd 7.5227e-17
+Cdut_1404 dut_n157 dut_n169 1.39231e-17
+Cdut_1405 dut_n157 vdd 4.7883e-17
+Cdut_1406 dut_n158 dut_n173 1.39231e-17
+Cdut_1407 dut_n158 vdd 7.18365e-17
+Cdut_1408 dut_n159 dut_n170 1.39231e-17
+Cdut_1409 dut_n159 vdd 4.7883e-17
+Cdut_1410 dut_n160 vdd 7.5227e-17
+Cdut_1411 dut_n161 s6 2.78462e-17
+Cdut_1412 dut_n161 vdd 7.5227e-17
+Cdut_1413 dut_n162 dut_n163 4.47227e-16
+Cdut_1414 dut_n162 dut_n180 7.4476e-16
+Cdut_1415 dut_n162 dut_n202 3.9241e-18
+Cdut_1416 dut_n162 vdd 1.23769e-16
+Cdut_1417 dut_n164 vdd 2.78462e-17
+Cdut_1418 dut_n165 dut_n174 3.21025e-16
+Cdut_1419 dut_n165 s4 2.87799e-17
+Cdut_1420 dut_n165 vdd 4.06897e-16
+Cdut_1421 dut_n166 dut_n173 1.48881e-17
+Cdut_1422 dut_n166 dut_n177 1.4654e-17
+Cdut_1423 dut_n166 dut_n178 4.92702e-16
+Cdut_1424 dut_n166 s4 1.51223e-17
+Cdut_1425 dut_n166 s5 1.48881e-17
+Cdut_1426 dut_n166 s6 1.48881e-17
+Cdut_1427 dut_n166 s7 2.92482e-17
+Cdut_1428 dut_n166 vdd 1.37671e-15
+Cdut_1429 dut_n167 dut_n175 1.01744e-15
+Cdut_1430 dut_n167 vdd 1.11201e-15
+Cdut_1431 dut_n168 vdd 2.78462e-17
+Cdut_1432 dut_n169 vdd 1.03673e-16
+Cdut_1433 dut_n170 vdd 1.03673e-16
+Cdut_1434 dut_n171 vdd 2.82518e-17
+Cdut_1435 dut_n172 vdd 2.78462e-17
+Cdut_1436 dut_n173 dut_n174 4.25805e-17
+Cdut_1437 dut_n173 dut_n177 1.48881e-17
+Cdut_1438 dut_n173 dut_n186 7.69036e-16
+Cdut_1439 dut_n173 dut_n189 1.51223e-17
+Cdut_1440 dut_n173 dut_n190 3.9241e-18
+Cdut_1441 dut_n173 s4 1.51223e-17
+Cdut_1442 dut_n173 s5 1.35438e-15
+Cdut_1443 dut_n173 vdd 2.61176e-16
+Cdut_1444 dut_n174 dut_n186 5.65036e-17
+Cdut_1445 dut_n174 s5 5.67064e-17
+Cdut_1446 dut_n174 vdd 9.02616e-17
+Cdut_1447 dut_n175 dut_n194 1.29791e-15
+Cdut_1448 dut_n175 vdd 1.13307e-16
+Cdut_1449 dut_n176 dut_n187 4.19721e-17
+Cdut_1450 dut_n176 vdd 1.61114e-15
+Cdut_1451 dut_n177 dut_n178 2.85772e-17
+Cdut_1452 dut_n177 dut_n188 1.02534e-15
+Cdut_1453 dut_n177 dut_n189 1.4654e-17
+Cdut_1454 dut_n177 dut_n198 9.34583e-16
+Cdut_1455 dut_n177 vdd 2.30572e-16
+Cdut_1456 dut_n178 dut_n182 4.28147e-16
+Cdut_1457 dut_n178 dut_n198 3.9241e-18
+Cdut_1458 dut_n178 vdd 1.00278e-15
+Cdut_1459 dut_n179 vdd 2.86574e-17
+Cdut_1460 dut_n180 vdd 2.82518e-17
+Cdut_1461 dut_n181 vdd 2.82518e-17
+Cdut_1462 dut_n182 dut_n185 4.7764e-16
+Cdut_1463 dut_n182 vdd 2.78462e-17
+Cdut_1464 dut_n183 dut_n191 7.5907e-16
+Cdut_1465 dut_n183 vdd 2.86574e-17
+Cdut_1466 dut_n184 vdd 2.82518e-17
+Cdut_1467 dut_n185 dut_n193 5.3965e-16
+Cdut_1468 dut_n185 vdd 2.82518e-17
+Cdut_1469 dut_n186 s5 2.78462e-17
+Cdut_1470 dut_n186 vdd 7.68492e-17
+Cdut_1471 dut_n187 vdd 7.62409e-17
+Cdut_1472 dut_n188 dut_n195 1.19375e-15
+Cdut_1473 dut_n188 vdd 4.74774e-17
+Cdut_1474 dut_n189 dut_n196 1.1772e-15
+Cdut_1475 dut_n189 vdd 1.03899e-16
+Cdut_1476 dut_n190 dut_n196 9.928e-16
+Cdut_1477 dut_n190 vdd 2.82518e-17
+Cdut_1478 dut_n191 vdd 2.86574e-17
+Cdut_1479 dut_n192 dut_n197 6.589e-16
+Cdut_1480 dut_n192 vdd 2.86574e-17
+Cdut_1481 dut_n193 vdd 2.86574e-17
+Cdut_1482 dut_n194 vdd 2.82518e-17
+Cdut_1483 dut_n195 vdd 8.93444e-17
+Cdut_1484 dut_n196 dut_n201 1.17826e-15
+Cdut_1485 dut_n196 dut_n206 3.9241e-18
+Cdut_1486 dut_n196 vdd 9.99125e-17
+Cdut_1487 dut_n197 dut_n200 7.2091e-16
+Cdut_1488 dut_n197 vdd 2.86574e-17
+Cdut_1489 dut_n198 vdd 2.86574e-17
+Cdut_1490 dut_n199 dut_n203 8.497e-16
+Cdut_1491 dut_n200 vdd 2.86574e-17
+Cdut_1492 dut_n201 dut_n207 1.14067e-15
+Cdut_1493 dut_n202 dut_n208 1.08343e-15
+Cdut_1494 dut_n203 dut_n210 9.1171e-16
+Cdut_1495 dut_n204 vdd 4.80857e-17
+Cdut_1496 dut_n29 dut_n47 3.9241e-18
+Cdut_1497 dut_n29 dut_n62 5.65036e-17
+Cdut_1498 dut_n29 dut_n65 4.23777e-17
+Cdut_1499 dut_n29 vdd 1.03576e-16
+Cdut_1500 dut_n30 dut_n31 6.29971e-16
+Cdut_1501 dut_n30 dut_n44 6.87445e-16
+Cdut_1502 dut_n30 dut_n49 1.44199e-17
+Cdut_1503 dut_n30 dut_n50 1.51223e-17
+Cdut_1504 dut_n30 dut_n51 1.4654e-17
+Cdut_1505 dut_n30 dut_n66 3.9241e-18
+Cdut_1506 dut_n30 dut_n86 1.51223e-17
+Cdut_1507 dut_n30 dut_n98 1.44199e-17
+Cdut_1508 dut_n30 vdd 7.75319e-16
+Cdut_1509 dut_n31 dut_n33 3.00104e-17
+Cdut_1510 dut_n31 dut_n34 4.44303e-17
+Cdut_1511 dut_n31 dut_n38 2.87799e-17
+Cdut_1512 dut_n31 dut_n39 4.42414e-16
+Cdut_1513 dut_n31 dut_n45 8.81584e-17
+Cdut_1514 dut_n31 dut_n47 7.39725e-17
+Cdut_1515 dut_n31 dut_n49 6.487e-16
+Cdut_1516 dut_n31 dut_n50 2.95422e-17
+Cdut_1517 dut_n31 dut_n51 4.46644e-17
+Cdut_1518 dut_n31 dut_n58 5.8148e-17
+Cdut_1519 dut_n31 dut_n60 2.85772e-17
+Cdut_1520 dut_n31 dut_n67 3.9241e-18
+Cdut_1521 dut_n31 dut_n75 2.95422e-17
+Cdut_1522 dut_n31 dut_n81 3.66137e-16
+Cdut_1523 dut_n31 dut_n82 3.00104e-17
+Cdut_1524 dut_n31 dut_n86 1.48881e-17
+Cdut_1525 dut_n31 dut_n87 1.02962e-15
+Cdut_1526 dut_n31 dut_n98 1.48881e-17
+Cdut_1527 dut_n31 vdd 2.06917e-16
+Cdut_1528 dut_n32 dut_n45 7.28897e-16
+Cdut_1529 dut_n32 dut_n46 5.73147e-17
+Cdut_1530 dut_n32 dut_n58 2.84546e-17
+Cdut_1531 dut_n32 dut_n80 2.86574e-17
+Cdut_1532 dut_n32 dut_n88 2.86574e-17
+Cdut_1533 dut_n32 dut_n98 2.86574e-17
+Cdut_1534 dut_n32 vdd 2.23136e-16
+Cdut_1535 dut_n33 dut_n34 2.95422e-17
+Cdut_1536 dut_n33 dut_n40 4.25805e-17
+Cdut_1537 dut_n33 dut_n41 1.51223e-17
+Cdut_1538 dut_n33 dut_n45 5.86162e-17
+Cdut_1539 dut_n33 dut_n46 5.15725e-16
+Cdut_1540 dut_n33 dut_n47 7.39725e-17
+Cdut_1541 dut_n33 dut_n49 2.97763e-17
+Cdut_1542 dut_n33 dut_n50 2.95422e-17
+Cdut_1543 dut_n33 dut_n51 4.46644e-17
+Cdut_1544 dut_n33 dut_n53 4.27344e-17
+Cdut_1545 dut_n33 dut_n58 2.9074e-17
+Cdut_1546 dut_n33 dut_n59 3.14352e-16
+Cdut_1547 dut_n33 dut_n61 2.97763e-17
+Cdut_1548 dut_n33 dut_n70 4.63756e-16
+Cdut_1549 dut_n33 dut_n75 1.48881e-17
+Cdut_1550 dut_n33 dut_n82 1.48881e-17
+Cdut_1551 dut_n33 dut_n86 1.48881e-17
+Cdut_1552 dut_n33 s0 1.51223e-17
+Cdut_1553 dut_n33 s1 1.48881e-17
+Cdut_1554 dut_n33 s2 9.7278e-16
+Cdut_1555 dut_n33 vdd 2.45269e-16
+Cdut_1556 dut_n34 dut_n38 1.48881e-17
+Cdut_1557 dut_n34 dut_n41 4.53668e-17
+Cdut_1558 dut_n34 dut_n45 3.01827e-15
+Cdut_1559 dut_n34 dut_n47 7.33531e-17
+Cdut_1560 dut_n34 dut_n48 9.45025e-16
+Cdut_1561 dut_n34 dut_n49 2.93081e-17
+Cdut_1562 dut_n34 dut_n50 3.02445e-17
+Cdut_1563 dut_n34 dut_n51 5.87903e-17
+Cdut_1564 dut_n34 dut_n53 4.48986e-17
+Cdut_1565 dut_n34 dut_n58 7.34158e-17
+Cdut_1566 dut_n34 dut_n59 1.4654e-17
+Cdut_1567 dut_n34 dut_n60 2.9014e-17
+Cdut_1568 dut_n34 dut_n62 4.48986e-17
+Cdut_1569 dut_n34 dut_n67 1.39231e-17
+Cdut_1570 dut_n34 dut_n68 3.9241e-18
+Cdut_1571 dut_n34 dut_n71 2.9014e-17
+Cdut_1572 dut_n34 dut_n75 1.4654e-17
+Cdut_1573 dut_n34 dut_n82 1.01281e-15
+Cdut_1574 dut_n34 dut_n86 3.00104e-17
+Cdut_1575 dut_n34 dut_n87 1.4654e-17
+Cdut_1576 dut_n34 dut_n98 1.4654e-17
+Cdut_1577 dut_n34 dut_n99 1.03059e-15
+Cdut_1578 dut_n34 vdd 3.80602e-16
+Cdut_1579 dut_n35 dut_n37 7.16434e-17
+Cdut_1580 dut_n35 dut_n45 4.31086e-17
+Cdut_1581 dut_n35 dut_n47 7.0059e-16
+Cdut_1582 dut_n35 dut_n49 4.43391e-17
+Cdut_1583 dut_n35 dut_n58 4.31086e-17
+Cdut_1584 dut_n35 dut_n59 4.38709e-17
+Cdut_1585 dut_n35 dut_n71 4.43391e-17
+Cdut_1586 dut_n35 dut_n72 5.0626e-16
+Cdut_1587 dut_n35 dut_n75 5.09237e-16
+Cdut_1588 dut_n35 dut_n90 3.25815e-17
+Cdut_1589 dut_n35 dut_n92 2.86574e-17
+Cdut_1590 dut_n35 vdd 2.75773e-16
+Cdut_1591 dut_n36 dut_n61 5.65036e-17
+Cdut_1592 dut_n36 dut_n69 4.23777e-17
+Cdut_1593 dut_n36 vdd 1.03576e-16
+Cdut_1594 dut_n37 dut_n49 1.28057e-15
+Cdut_1595 dut_n37 dut_n56 2.86574e-17
+Cdut_1596 dut_n37 dut_n59 4.33114e-17
+Cdut_1597 dut_n37 dut_n63 2.86574e-17
+Cdut_1598 dut_n37 dut_n71 4.35455e-17
+Cdut_1599 dut_n37 dut_n72 2.86574e-17
+Cdut_1600 dut_n37 dut_n75 2.86574e-17
+Cdut_1601 dut_n37 vdd 1.48112e-16
+Cdut_1602 dut_n38 dut_n39 2.85772e-17
+Cdut_1603 dut_n38 dut_n45 2.95422e-17
+Cdut_1604 dut_n38 dut_n47 1.0847e-15
+Cdut_1605 dut_n38 dut_n50 3.53545e-16
+Cdut_1606 dut_n38 dut_n51 4.4105e-17
+Cdut_1607 dut_n38 dut_n58 1.4654e-17
+Cdut_1608 dut_n38 dut_n60 2.85772e-17
+Cdut_1609 dut_n38 dut_n64 3.9241e-18
+Cdut_1610 dut_n38 dut_n81 2.82518e-17
+Cdut_1611 dut_n38 dut_n87 2.9014e-17
+Cdut_1612 dut_n38 dut_n91 2.82518e-17
+Cdut_1613 dut_n38 vdd 8.46085e-16
+Cdut_1614 dut_n39 dut_n45 2.87799e-17
+Cdut_1615 dut_n39 dut_n47 2.87799e-17
+Cdut_1616 dut_n39 dut_n51 5.73777e-16
+Cdut_1617 dut_n39 dut_n58 2.87799e-17
+Cdut_1618 dut_n39 dut_n60 6.57033e-16
+Cdut_1619 dut_n39 dut_n81 2.82518e-17
+Cdut_1620 dut_n39 dut_n87 2.9014e-17
+Cdut_1621 dut_n39 dut_n91 2.82518e-17
+Cdut_1622 dut_n39 dut_n93 3.9241e-18
+Cdut_1623 dut_n39 dut_n94 2.82518e-17
+Cdut_1624 dut_n39 vdd 2.7069e-16
+Cdut_1625 dut_n40 dut_n53 5.61376e-16
+Cdut_1626 dut_n40 dut_n70 5.65036e-17
+Cdut_1627 dut_n40 s2 5.67064e-17
+Cdut_1628 dut_n40 vdd 1.03576e-16
+Cdut_1629 dut_n41 dut_n53 1.51223e-17
+Cdut_1630 dut_n41 dut_n55 1.03106e-15
+Cdut_1631 dut_n41 dut_n58 5.93185e-17
+Cdut_1632 dut_n41 dut_n61 2.97763e-17
+Cdut_1633 dut_n41 dut_n62 1.51223e-17
+Cdut_1634 dut_n41 dut_n75 1.51223e-17
+Cdut_1635 dut_n41 dut_n76 7.6984e-17
+Cdut_1636 dut_n41 dut_n82 4.29685e-17
+Cdut_1637 dut_n41 dut_n83 8.66656e-16
+Cdut_1638 dut_n41 dut_n84 3.9241e-18
+Cdut_1639 dut_n41 dut_n95 7.9668e-16
+Cdut_1640 dut_n41 s0 1.51223e-17
+Cdut_1641 dut_n41 s1 4.19721e-17
+Cdut_1642 dut_n41 vdd 3.4643e-16
+Cdut_1643 dut_n42 dut_n45 2.86574e-17
+Cdut_1644 dut_n42 vdd 7.60296e-17
+Cdut_1645 dut_n43 dut_n53 3.9241e-18
+Cdut_1646 dut_n43 dut_n77 2.82518e-17
+Cdut_1647 dut_n43 dut_n86 2.82518e-17
+Cdut_1648 dut_n43 vdd 1.27433e-16
+Cdut_1649 dut_n44 dut_n62 1.18933e-15
+Cdut_1650 dut_n44 vdd 7.8907e-16
+Cdut_1651 dut_n45 dut_n47 1.21735e-15
+Cdut_1652 dut_n45 dut_n49 5.8148e-17
+Cdut_1653 dut_n45 dut_n50 4.51327e-17
+Cdut_1654 dut_n45 dut_n51 1.02022e-16
+Cdut_1655 dut_n45 dut_n53 8.93289e-17
+Cdut_1656 dut_n45 dut_n58 2.43067e-15
+Cdut_1657 dut_n45 dut_n59 2.9074e-17
+Cdut_1658 dut_n45 dut_n60 8.41038e-16
+Cdut_1659 dut_n45 dut_n62 8.90948e-17
+Cdut_1660 dut_n45 dut_n71 1.07457e-15
+Cdut_1661 dut_n45 dut_n75 2.9074e-17
+Cdut_1662 dut_n45 dut_n82 8.90948e-17
+Cdut_1663 dut_n45 dut_n85 3.9241e-18
+Cdut_1664 dut_n45 dut_n86 5.95526e-17
+Cdut_1665 dut_n45 dut_n87 2.9074e-17
+Cdut_1666 dut_n45 dut_n90 2.78462e-17
+Cdut_1667 dut_n45 dut_n93 2.78462e-17
+Cdut_1668 dut_n45 dut_n98 2.9074e-17
+Cdut_1669 dut_n45 vdd 3.52738e-15
+Cdut_1670 dut_n46 dut_n88 8.02e-16
+Cdut_1671 dut_n46 dut_n98 1.11715e-15
+Cdut_1672 dut_n46 vdd 6.51761e-16
+Cdut_1673 dut_n47 dut_n49 2.93081e-17
+Cdut_1674 dut_n47 dut_n50 1.1019e-15
+Cdut_1675 dut_n47 dut_n51 1.01962e-16
+Cdut_1676 dut_n47 dut_n58 7.20425e-17
+Cdut_1677 dut_n47 dut_n59 7.35255e-16
+Cdut_1678 dut_n47 dut_n60 8.52835e-17
+Cdut_1679 dut_n47 dut_n62 7.44407e-17
+Cdut_1680 dut_n47 dut_n71 7.22029e-17
+Cdut_1681 dut_n47 dut_n73 4.76663e-16
+Cdut_1682 dut_n47 dut_n75 4.39621e-17
+Cdut_1683 dut_n47 dut_n82 7.44407e-17
+Cdut_1684 dut_n47 dut_n86 3.02445e-17
+Cdut_1685 dut_n47 dut_n87 4.39621e-17
+Cdut_1686 dut_n47 dut_n89 2.82518e-17
+Cdut_1687 dut_n47 dut_n93 2.78462e-17
+Cdut_1688 dut_n47 vdd 2.55234e-15
+Cdut_1689 dut_n48 dut_n61 1.44691e-15
+Cdut_1690 dut_n48 vdd 1.04665e-15
+Cdut_1691 dut_n49 dut_n50 1.21097e-15
+Cdut_1692 dut_n49 dut_n56 3.23207e-16
+Cdut_1693 dut_n49 dut_n58 4.30257e-17
+Cdut_1694 dut_n49 dut_n59 1.02031e-15
+Cdut_1695 dut_n49 dut_n71 3.00104e-17
+Cdut_1696 dut_n49 dut_n82 3.02445e-17
+Cdut_1697 dut_n49 dut_n86 1.35525e-15
+Cdut_1698 dut_n49 dut_n98 3.03938e-16
+Cdut_1699 dut_n49 vdd 1.18847e-16
+Cdut_1700 dut_n50 dut_n51 5.87903e-17
+Cdut_1701 dut_n50 dut_n53 4.51327e-17
+Cdut_1702 dut_n50 dut_n58 4.44303e-17
+Cdut_1703 dut_n50 dut_n59 2.85772e-17
+Cdut_1704 dut_n50 dut_n62 4.48986e-17
+Cdut_1705 dut_n50 dut_n64 2.82518e-17
+Cdut_1706 dut_n50 dut_n73 2.82518e-17
+Cdut_1707 dut_n50 dut_n75 1.4654e-17
+Cdut_1708 dut_n50 dut_n82 2.97763e-17
+Cdut_1709 dut_n50 dut_n84 2.86574e-17
+Cdut_1710 dut_n50 dut_n86 3.02445e-17
+Cdut_1711 dut_n50 dut_n87 1.4654e-17
+Cdut_1712 dut_n50 dut_n89 7.81943e-16
+Cdut_1713 dut_n50 dut_n98 1.22169e-15
+Cdut_1714 dut_n50 vdd 1.31265e-15
+Cdut_1715 dut_n51 dut_n58 5.76512e-17
+Cdut_1716 dut_n51 dut_n60 8.57204e-17
+Cdut_1717 dut_n51 dut_n64 4.14653e-16
+Cdut_1718 dut_n51 dut_n73 2.82518e-17
+Cdut_1719 dut_n51 dut_n75 4.39621e-17
+Cdut_1720 dut_n51 dut_n78 2.86574e-17
+Cdut_1721 dut_n51 dut_n82 4.46644e-17
+Cdut_1722 dut_n51 dut_n86 1.27299e-15
+Cdut_1723 dut_n51 dut_n87 9.02549e-16
+Cdut_1724 dut_n51 dut_n98 1.35432e-15
+Cdut_1725 dut_n51 vdd 2.45899e-15
+Cdut_1726 dut_n52 dut_n61 8.01589e-16
+Cdut_1727 dut_n52 dut_n74 1.0996e-16
+Cdut_1728 dut_n52 s0 3.44411e-16
+Cdut_1729 dut_n52 vdd 7.57302e-17
+Cdut_1730 dut_n53 dut_n58 5.88503e-17
+Cdut_1731 dut_n53 dut_n61 2.97763e-17
+Cdut_1732 dut_n53 dut_n62 1.48881e-17
+Cdut_1733 dut_n53 dut_n70 5.56925e-17
+Cdut_1734 dut_n53 dut_n75 1.48881e-17
+Cdut_1735 dut_n53 dut_n85 5.58953e-17
+Cdut_1736 dut_n53 dut_n96 5.63008e-17
+Cdut_1737 dut_n53 s0 1.51223e-17
+Cdut_1738 dut_n53 s1 1.51223e-17
+Cdut_1739 dut_n53 s2 4.17694e-17
+Cdut_1740 dut_n53 vdd 1.51512e-15
+Cdut_1741 dut_n54 dut_n57 2.53468e-16
+Cdut_1742 dut_n54 dut_n62 7.44349e-16
+Cdut_1743 dut_n54 dut_n75 2.9014e-17
+Cdut_1744 dut_n54 s2 5.44825e-16
+Cdut_1745 dut_n54 s3 2.87171e-16
+Cdut_1746 dut_n54 vdd 7.53246e-17
+Cdut_1747 dut_n55 dut_n58 1.40403e-15
+Cdut_1748 dut_n55 dut_n76 1.09757e-16
+Cdut_1749 dut_n55 vdd 7.51218e-17
+Cdut_1750 dut_n57 dut_n62 7.04623e-16
+Cdut_1751 dut_n57 dut_n75 8.49625e-16
+Cdut_1752 dut_n57 s3 4.29058e-17
+Cdut_1753 dut_n57 vdd 3.36604e-17
+Cdut_1754 dut_n58 dut_n59 1.44199e-17
+Cdut_1755 dut_n58 dut_n60 1.4654e-17
+Cdut_1756 dut_n58 dut_n62 5.88503e-17
+Cdut_1757 dut_n58 dut_n67 8.45541e-16
+Cdut_1758 dut_n58 dut_n71 1.4654e-17
+Cdut_1759 dut_n58 dut_n75 1.44199e-17
+Cdut_1760 dut_n58 dut_n79 2.86574e-17
+Cdut_1761 dut_n58 dut_n80 2.78462e-17
+Cdut_1762 dut_n58 dut_n82 8.61371e-17
+Cdut_1763 dut_n58 dut_n86 4.41962e-17
+Cdut_1764 dut_n58 dut_n87 1.44199e-17
+Cdut_1765 dut_n58 dut_n90 2.78462e-17
+Cdut_1766 dut_n58 dut_n92 2.82518e-17
+Cdut_1767 dut_n58 dut_n93 2.78462e-17
+Cdut_1768 dut_n58 dut_n98 2.86058e-17
+Cdut_1769 dut_n58 vdd 1.53882e-15
+Cdut_1770 dut_n59 dut_n63 3.85217e-16
+Cdut_1771 dut_n59 dut_n71 1.07278e-15
+Cdut_1772 dut_n59 dut_n89 3.9241e-18
+Cdut_1773 dut_n59 vdd 1.13804e-16
+Cdut_1774 dut_n60 dut_n73 4.3948e-16
+Cdut_1775 dut_n60 dut_n81 2.78462e-17
+Cdut_1776 dut_n60 dut_n87 2.88113e-17
+Cdut_1777 dut_n60 dut_n91 2.78462e-17
+Cdut_1778 dut_n60 dut_n94 2.78462e-17
+Cdut_1779 dut_n60 vdd 8.43427e-16
+Cdut_1780 dut_n61 dut_n62 2.97763e-17
+Cdut_1781 dut_n61 dut_n69 5.56925e-17
+Cdut_1782 dut_n61 dut_n74 7.62594e-16
+Cdut_1783 dut_n61 dut_n75 2.97763e-17
+Cdut_1784 dut_n61 dut_n82 2.97763e-17
+Cdut_1785 dut_n61 s0 4.33741e-17
+Cdut_1786 dut_n61 vdd 1.40333e-15
+Cdut_1787 dut_n62 dut_n65 5.56925e-17
+Cdut_1788 dut_n62 dut_n75 2.97763e-17
+Cdut_1789 dut_n62 dut_n86 3.02445e-17
+Cdut_1790 dut_n62 s0 1.51223e-17
+Cdut_1791 dut_n62 s1 1.51223e-17
+Cdut_1792 dut_n62 s2 1.51223e-17
+Cdut_1793 dut_n62 s3 4.33741e-17
+Cdut_1794 dut_n62 vdd 1.09928e-15
+Cdut_1795 dut_n63 dut_n71 4.4425e-16
+Cdut_1796 dut_n64 vdd 2.78462e-17
+Cdut_1797 dut_n65 vdd 7.5227e-17
+Cdut_1798 dut_n66 dut_n78 1.39231e-17
+Cdut_1799 dut_n66 vdd 4.7883e-17
+Cdut_1800 dut_n67 dut_n82 1.39231e-17
+Cdut_1801 dut_n67 vdd 7.18365e-17
+Cdut_1802 dut_n68 dut_n79 1.39231e-17
+Cdut_1803 dut_n68 vdd 4.7883e-17
+Cdut_1804 dut_n69 vdd 7.5227e-17
+Cdut_1805 dut_n70 s2 2.78462e-17
+Cdut_1806 dut_n70 vdd 7.5227e-17
+Cdut_1807 dut_n71 dut_n72 4.47227e-16
+Cdut_1808 dut_n71 dut_n89 7.4476e-16
+Cdut_1809 dut_n71 vdd 1.23769e-16
+Cdut_1810 dut_n73 vdd 2.78462e-17
+Cdut_1811 dut_n74 dut_n83 3.21025e-16
+Cdut_1812 dut_n74 s0 2.87799e-17
+Cdut_1813 dut_n74 vdd 4.06897e-16
+Cdut_1814 dut_n75 dut_n82 1.48881e-17
+Cdut_1815 dut_n75 dut_n86 1.4654e-17
+Cdut_1816 dut_n75 dut_n87 4.92702e-16
+Cdut_1817 dut_n75 s0 1.51223e-17
+Cdut_1818 dut_n75 s1 1.48881e-17
+Cdut_1819 dut_n75 s2 1.48881e-17
+Cdut_1820 dut_n75 s3 2.92482e-17
+Cdut_1821 dut_n75 vdd 1.37671e-15
+Cdut_1822 dut_n76 dut_n84 1.01744e-15
+Cdut_1823 dut_n76 vdd 1.11201e-15
+Cdut_1824 dut_n77 vdd 2.78462e-17
+Cdut_1825 dut_n78 vdd 1.03673e-16
+Cdut_1826 dut_n79 vdd 1.03673e-16
+Cdut_1827 dut_n80 vdd 2.82518e-17
+Cdut_1828 dut_n81 vdd 2.78462e-17
+Cdut_1829 dut_n82 dut_n83 4.25805e-17
+Cdut_1830 dut_n82 dut_n86 1.48881e-17
+Cdut_1831 dut_n82 dut_n95 7.69036e-16
+Cdut_1832 dut_n82 dut_n98 1.51223e-17
+Cdut_1833 dut_n82 dut_n99 3.9241e-18
+Cdut_1834 dut_n82 s0 1.51223e-17
+Cdut_1835 dut_n82 s1 1.35438e-15
+Cdut_1836 dut_n82 vdd 2.61176e-16
+Cdut_1837 dut_n83 dut_n95 5.65036e-17
+Cdut_1838 dut_n83 s1 5.67064e-17
+Cdut_1839 dut_n83 vdd 9.02616e-17
+Cdut_1840 dut_n84 vdd 1.13307e-16
+Cdut_1841 dut_n85 dut_n96 4.19721e-17
+Cdut_1842 dut_n85 vdd 1.61114e-15
+Cdut_1843 dut_n86 dut_n87 2.85772e-17
+Cdut_1844 dut_n86 dut_n97 1.02534e-15
+Cdut_1845 dut_n86 dut_n98 1.4654e-17
+Cdut_1846 dut_n86 vdd 2.30572e-16
+Cdut_1847 dut_n87 dut_n91 4.28147e-16
+Cdut_1848 dut_n87 vdd 1.00278e-15
+Cdut_1849 dut_n88 vdd 2.86574e-17
+Cdut_1850 dut_n89 vdd 2.82518e-17
+Cdut_1851 dut_n90 vdd 2.82518e-17
+Cdut_1852 dut_n91 dut_n94 4.7764e-16
+Cdut_1853 dut_n91 vdd 2.78462e-17
+Cdut_1854 dut_n92 vdd 2.86574e-17
+Cdut_1855 dut_n93 vdd 2.82518e-17
+Cdut_1856 dut_n94 vdd 2.82518e-17
+Cdut_1857 dut_n95 s1 2.78462e-17
+Cdut_1858 dut_n95 vdd 7.68492e-17
+Cdut_1859 dut_n96 vdd 7.62409e-17
+Cdut_1860 dut_n97 vdd 4.74774e-17
+Cdut_1861 dut_n98 vdd 1.03899e-16
+Cdut_1862 dut_n99 vdd 2.82518e-17
+Cdut_1863 s0 s1 3.94917e-16
+Cdut_1864 s0 vdd 4.84353e-17
+Cdut_1865 s1 s2 2.99427e-16
+Cdut_1866 s1 vdd 9.16241e-17
+Cdut_1867 s2 s3 2.186971e-16
+Cdut_1868 s2 vdd 9.02046e-17
+Cdut_1869 s3 vdd 4.84353e-17
+Cdut_1870 s4 s5 1.328439e-15
+Cdut_1871 s4 vdd 6.30893e-17
+Cdut_1872 s5 s6 1.232949e-15
+Cdut_1873 s5 vdd 1.06044e-16
+Cdut_1874 s6 s7 1.1522191e-15
+Cdut_1875 s6 vdd 1.046245e-16
+Cdut_1876 s7 vdd 6.28552e-17
+MLP0 load0 s0 vdd vdd CMOSP W=1.8u L=0.18u
+MLN0 load0 s0 0 0 CMOSN W=0.9u L=0.18u
+MLP1 load1 s1 vdd vdd CMOSP W=1.8u L=0.18u
+MLN1 load1 s1 0 0 CMOSN W=0.9u L=0.18u
+MLP2 load2 s2 vdd vdd CMOSP W=1.8u L=0.18u
+MLN2 load2 s2 0 0 CMOSN W=0.9u L=0.18u
+MLP3 load3 s3 vdd vdd CMOSP W=1.8u L=0.18u
+MLN3 load3 s3 0 0 CMOSN W=0.9u L=0.18u
+MLP4 load4 s4 vdd vdd CMOSP W=1.8u L=0.18u
+MLN4 load4 s4 0 0 CMOSN W=0.9u L=0.18u
+MLP5 load5 s5 vdd vdd CMOSP W=1.8u L=0.18u
+MLN5 load5 s5 0 0 CMOSN W=0.9u L=0.18u
+MLP6 load6 s6 vdd vdd CMOSP W=1.8u L=0.18u
+MLN6 load6 s6 0 0 CMOSN W=0.9u L=0.18u
+MLP7 load7 s7 vdd vdd CMOSP W=1.8u L=0.18u
+MLN7 load7 s7 0 0 CMOSN W=0.9u L=0.18u
+MLP8 load8 cout vdd vdd CMOSP W=1.8u L=0.18u
+MLN8 load8 cout 0 0 CMOSN W=0.9u L=0.18u
+.temp 27
+.tran 2p 10.4n 0 2p
+.control
+run
+meas tran tphl TRIG v(cin) VAL=0.9 RISE=1 TARG v(s7) VAL=0.9 FALL=1
+meas tran tplh TRIG v(cin) VAL=0.9 FALL=1 TARG v(s7) VAL=0.9 RISE=1
+meas tran c_lh TRIG v(cin) VAL=0.9 RISE=1 TARG v(cout) VAL=0.9 RISE=1
+meas tran c_hl TRIG v(cin) VAL=0.9 FALL=1 TARG v(cout) VAL=0.9 FALL=1
+let tphl_ps=tphl*1e12
+let tplh_ps=tplh*1e12
+let c_lh_ps=c_lh*1e12
+let c_hl_ps=c_hl*1e12
+print tphl_ps tplh_ps c_lh_ps c_hl_ps
+let b0=(v(s0) gt 0.9)
+let b1=(v(s1) gt 0.9)
+let b2=(v(s2) gt 0.9)
+let b3=(v(s3) gt 0.9)
+let b4=(v(s4) gt 0.9)
+let b5=(v(s5) gt 0.9)
+let b6=(v(s6) gt 0.9)
+let b7=(v(s7) gt 0.9)
+let bc=(v(cout) gt 0.9)
+let result=1*b0+2*b1+4*b2+8*b3+16*b4+32*b5+64*b6+128*b7+256*bc
+let err=0
+meas tran out0 FIND result AT=0.25n
+let err=err+abs(out0-255)
+meas tran out1 FIND result AT=5n
+let err=err+abs(out1-256)
+meas tran out2 FIND result AT=10n
+let err=err+abs(out2-255)
+print err
+if (err lt 1e-6)
+ echo FUNCTIONAL TEST PASSED
+else
+ echo FUNCTIONAL TEST FAILED
+end
+set curplottitle="Navya-2025102017-cla8_base_slow_postlayout"
+plot v(cin) v(dut_c4) v(s3) v(s7) v(cout)
+plot result
+.endc
+.end
